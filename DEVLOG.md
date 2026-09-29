@@ -790,3 +790,51 @@ Applications of Machine Vision 美國案例（37 張）、四大領域（12 張�
   3. 單人練習頁仍是單選單元（那邊固定 10 題），使用者要的話再改。
   4. GitHub 上的 `questions/*.json` 與 `standalone.html` 仍可公開下載，見 `私有化-題庫.md` 第 1、2 步。
   5. EMBA 還缺 AI 簡介、Agentic AI、AI War 三個科目的教材。
+
+### 補正（同日）：版本字樣忘了跟著改
+
+- **問題**：v6.3 改完之後，`static/*.html`、`DEPLOY-Render.md`、`docs/*.html` 的版本字樣還停在 v6.2。
+  使用者回報「沒看到更新」—— 他是看右上角版本字樣判斷的，那個判斷方式本來就對，是我讓它失效。
+  **CLAUDE.md「版本字樣同時出現在這幾個檔案，要一起改」這條規則我自己漏掉了。**
+- **查證**（先證明東西到底有沒有上去，再動手）：
+  - GitHub 上 `app.py`／`multiplayer.py`／`gate.py`／`static/host.html` 的 md5 與本地完全一致。
+  - Render 實測：`/api/gate` 回 `{"enforced":true,"openable":true}`（代表 TEACH_CODE 已經設好了）；
+    `/api/categories` 帶 `group` 且未解鎖時不含課程主題；
+    用瀏覽器開 `https://pulse-quiz.onrender.com/host`，分頁是
+    `['課程（需解鎖)','通識','輕鬆','特別']`、題數按鈕是 `['5','10','15','20','25','30']`、
+    單元提示列存在。**部署其實是成功的，純粹是版本字樣沒改 + 瀏覽器快取。**
+- **修正**：五個檔案的 v6.2 全部改成 v6.3（共 11 處），重建 `standalone.html` 與 `docs/index.html`，
+  確認整個 `static/`、`docs/`、`DEPLOY-Render.md` 已經沒有殘留的 v6.2。
+- **待辦**：這次改完要再跑一次 `推上GitHub.bat`，Render 上的版本字樣才會變成 v6.3。
+
+---
+
+## 2026-09-29（二）修 bug：換主題時先前選的單元沒有清掉
+
+- **需求**：使用者回報「換主題時，先前選的 Section 應該要清掉」。
+- **做法**：先重現，確認是什麼壞了，再動手。
+- **重現**（改之前，瀏覽器實測）：
+  ```
+  在 AI 導論選了 : ['W1', 'W2', 'W3']
+  換成 Python 後 : ['W1', 'W2', 'W3']   ← 沒清掉
+  送出去的 unit_name: 導論與環境建置・變數與運算式・資料型別   ← 悄悄變成 Python 的週次名稱
+  ```
+- **根因**：`wireUnits()` 原本是用「這個 key 在新主題的單元清單裡存不存在」來過濾。
+  **但週次代號會撞名** —— AI 導論、Python、VBA 都有 W1、W2、W3，撞名的當然過濾不掉。
+  更糟的是畫面上的單元名稱會跟著換成新主題的週次名，老師不會發現自己考錯東西了。
+  地理／歷史／人文的地區代號（TW、CN…）也是同一個問題。
+- **修正**：在 `pick` 上多記一個 `unit_topic`，`wireUnits()` 開頭比對
+  `pick.unit_topic !== pick.category` 就把 `unit` 與 `unit_name` 一起清空。
+  放在函式開頭（早於「沒有單元就提前 return」那一段），所以切到沒有單元的主題也會清乾淨。
+  用「記住上次是哪個主題」而不是在點擊事件裡清，是因為設定畫面有好幾條路會重新 render
+  （解鎖後、切分頁、回到設定頁），在事件裡清會漏掉其中幾條。
+- **產出**：改 `static/host.html`；新增 `tests/t_unitswitch.py`。
+  `standalone.html` 與 `docs/index.html` 不用重建 —— 單機版是從 `static/index.html` 出的，沒有主持台。
+- **驗證**：`tests/t_unitswitch.py` **10 項全過**，包含：
+  - AI 導論 → Python：撞名的 W1–W3 清掉，`unit`、`unit_name` 都空，提示回到預設
+  - Python → EMBA（代號完全不同）：一樣清空
+  - 地理 → 歷史：地區代號同樣撞名，也清空
+  - **切分頁再切回來：同一個主題的選擇要留著**（這不算換主題，不能一起清掉）
+  - 無 JS 錯誤
+  其他套件重跑：`t_ui.py` 18 項、`t_gate.py` 29 項、`t_multi.py` 15 項全過。
+- **待辦**：跑 `推上GitHub.bat`。

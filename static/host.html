@@ -92,7 +92,7 @@ async function setup(msg = ''){
   const [cats, lock] = await Promise.all([getJSON('/api/categories'), getJSON('/api/gate')]);
   if (!cats || !cats.length){
     $app.innerHTML = `<div class="masthead"><div><h1>主持台<span class="seal">試</span></h1>
-        <p class="sub">連不上題庫　<span style="opacity:.6">v6.2</span></p></div>
+        <p class="sub">連不上題庫　<span style="opacity:.6">v6.3</span></p></div>
         <a class="back" href="/">← 回首頁</a></div>
       <div class="mp-card"><h3>讀不到主題清單</h3>
         <p>伺服器可能還在啟動（題庫有三千多題，第一次要幾秒），或是已經停掉了。
@@ -119,7 +119,7 @@ async function setup(msg = ''){
   // 選中的主題如果不在這一頁（例如課程被鎖回去了），就退回綜合挑戰
   if (!cats.some(c => c.key === pick.category)) pick.category = 'mix';
   $app.innerHTML = `<div class="masthead"><div><h1>主持台<span class="seal">試</span></h1>
-      <p class="sub">開一間考坊，學生用手機輸入房號一起搶答　<span style="opacity:.6">v6.2</span></p></div>
+      <p class="sub">開一間考坊，學生用手機輸入房號一起搶答　<span style="opacity:.6">v6.3</span></p></div>
       <a class="back" href="/">← 回首頁</a></div>
     <div class="seg" id="grp" style="margin:0 0 14px">${tabs.map(t =>
       `<button data-g="${t.key}" aria-pressed="${t.key === pick.group}">${esc(t.name)}${t.locked ? (noCode ? '（未設定）' : '（需解鎖）') : ''}</button>`).join('')}</div>
@@ -517,6 +517,11 @@ function shareText(count, k){
 }
 
 async function wireUnits(box, hint, pick, save){
+  /* 換主題就把已選的單元清掉。
+     不能只靠「這個 key 在新主題裡存不存在」來過濾 —— 週次代號會撞名：
+     AI 導論和 Python 都有 W1、W2、W3，從 AI 導論切到 Python 時那三個會被留下來，
+     而且畫面上的單元名稱會悄悄變成 Python 的週次，老師不會發現自己考錯東西了。 */
+  if (pick.unit_topic !== pick.category){ pick.unit = []; pick.unit_name = ''; pick.unit_topic = pick.category; }
   const list = (await getJSON('/api/units?topic=' + encodeURIComponent(pick.category), 3)) || [];
   pick.unit = asUnits(pick.unit);
   if (!list.length){
