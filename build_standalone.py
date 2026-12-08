@@ -18,7 +18,7 @@ from app import BANK, REGION_ORDER, REGION_TOPICS, TOPICS
 
 HERE = Path(__file__).parent
 # 公開版要藏起來的主題(課程教材)
-PRIVATE = ("python", "pytorch", "vba", "ai", "emba")
+PRIVATE = ("python", "pytorch", "vba", "ai", "ml", "emba")
 
 html = (HERE / "static" / "index.html").read_text(encoding="utf-8")
 css = (HERE / "static" / "style.css").read_text(encoding="utf-8")
@@ -54,8 +54,20 @@ def build(hide=()):
     inject = ("<script>window.EMBEDDED_BANK = " + json.dumps(bank, ensure_ascii=False) +
               ";\nwindow.EMBEDDED_CATS = " + json.dumps(cats, ensure_ascii=False) + ";</script>\n")
     out = html.replace("<script>", inject + "<script>", 1)
-    for k in hide:                      # 排行榜的分類籤是寫死在前端的,一併拿掉
-        out = out.replace(f"'{k}', ", "", 1)
+    # 排行榜的分類籤是寫死在前端的,要藏起來的主題一併拿掉。
+    # 原本是對整份網頁做 out.replace(f"'{k}', ", "", 1) —— 那是在賭「'ai', 」這種字串
+    # 在整個檔案裡只出現一次。現在改成只重寫 const cats 那一行,不會誤砍別的地方。
+    def drop_from_cats(m):
+        # 只把要藏的那幾個 key 拿掉,其餘原樣保留 ——
+        # 這一行裡有 ...(LOCAL ? [] : ['news']),整個重建會把那個條件式弄不見,
+        # 單機版就會多出一個永遠沒資料的「即時新聞」籤。
+        body = m.group(2)
+        for k in hide:
+            body = re.sub(r"'%s'\s*,\s*" % re.escape(k), "", body)
+            body = re.sub(r",\s*'%s'" % re.escape(k), "", body)
+        return m.group(1) + body + m.group(3)
+    out, n = re.subn(r"(const cats = \[)(.*?)(\];)", drop_from_cats, out, count=1, flags=re.S)
+    assert n == 1, "找不到排行榜的 const cats,前端改過了就要同步改這裡"
     # 首頁副標列出的主題名稱也要跟著換
     names = "・".join(c["name"] for c in cats if c["key"] != "mix")
     out = SUB.sub(lambda m: m.group(1) + names + m.group(2), out, count=1)

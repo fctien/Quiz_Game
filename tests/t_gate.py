@@ -161,7 +161,7 @@ try:
     op = client()
     s, cats = call(op, "GET", "/api/categories")
     keys = [c["key"] for c in cats]
-    check("14 個主題全部都在", len(cats) == 14, len(cats))
+    check("15 個主題全部都在（含還在準備中的機器學習）", len(cats) == 15, len(cats))
     s, d = call(op, "POST", "/api/start", {"category": "ai"})
     check("課程題目直接玩得到,不用解鎖", s == 200, f"得到 {s}")
     s, d = call(op, "POST", "/api/mp/create", {"category": "pytorch", "count": 10, "time": 20})

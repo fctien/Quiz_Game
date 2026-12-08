@@ -418,6 +418,18 @@ body[data-topic="ai"] .cat .sealbox{background:rgba(27,98,201,.13);color:#1B62C9
 }
 :root[data-theme="dark"] body[data-topic="ai"]{--ground:#0A1426}
 
+/* 機器學習：靛青與赭 —— 散點與決策邊界的意象,和 Deep Learning 的紫青、AI 導論的電路藍都分得開 */
+body[data-topic="ml"]{--blue:#15707F; --blue-soft:#DFEEF0; --cinnabar:#B0541E; --cinnabar-soft:#F8E8DC;
+  --pattern:radial-gradient(circle 2.5px at 12px 16px,rgba(21,112,127,.16),transparent),
+            radial-gradient(circle 2.5px at 34px 40px,rgba(176,84,30,.14),transparent),
+            repeating-linear-gradient(26deg,rgba(21,112,127,.05) 0 1px,transparent 1px 30px);}
+body[data-topic="ml"] .masthead h1,body[data-topic="ml"] .lbhead h1{color:#15707F}
+body[data-topic="ml"] .cat .sealbox{background:rgba(21,112,127,.13);color:#15707F}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]) body[data-topic="ml"]{--ground:#071A1D}
+}
+:root[data-theme="dark"] body[data-topic="ml"]{--ground:#071A1D}
+
 /* EMBA：墨綠與金 —— 高階班,沉穩一點 */
 body[data-topic="emba"]{--blue:#1F5A4C; --blue-soft:#E2EFEB; --cinnabar:#B08430; --cinnabar-soft:#F8F0DC;
   --pattern:repeating-linear-gradient(45deg,rgba(31,90,76,.05) 0 1px,transparent 1px 18px),
@@ -487,8 +499,8 @@ window.EMBEDDED_CATS = [{"key": "geo", "name": "地理", "seal": "輿", "group":
  * ============================================================ */
 const LIVES = 3;
 const TIME_LIMIT = {choice: 15, order: 25};
-const SEAL = {python:'蟒', pytorch:'深', vba:'巨', geo:'輿', history:'史', human:'文', tech:'科', star:'星', fun:'奇', tt:'桌', news:'聞', mix:'雜'};
-const CAT_NAME = {python:'Python', pytorch:'Deep Learning', vba:'VBA', geo:'地理', history:'歷史', human:'人文', tech:'科技', star:'娛樂', fun:'趣聞', tt:'桌球', news:'即時新聞', mix:'綜合挑戰'};
+const SEAL = {python:'蟒', ai:'導', ml:'習', pytorch:'深', vba:'巨', emba:'商', geo:'輿', history:'史', human:'文', tech:'科', star:'星', fun:'奇', tt:'桌', news:'聞', mix:'雜'};
+const CAT_NAME = {python:'Python', ai:'AI 導論', ml:'機器學習', pytorch:'Deep Learning', vba:'VBA', emba:'EMBA', geo:'地理', history:'歷史', human:'人文', tech:'科技', star:'娛樂', fun:'趣聞', tt:'桌球', news:'即時新聞', mix:'綜合挑戰'};
 const TOP3 = ['滿格', '高峰', '躍升'];
 const $app = document.getElementById('app');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -681,7 +693,7 @@ async function home(){
       <li>答得越快分數越高；連中 3 題 ×1.5、連中 5 題 ×2</li>
       <li>每局各有一次道具：刪去兩個選項、跳過此題、加時 10 秒</li>
       <li>依正確率評級：滿格、高峰、躍升、穩定、起跳；留下代號就能登上脈衝榜</li>
-    </ul><p class="sub" style="font-size:.78rem;margin-top:10px">脈衝 PULSE v6.3</p></div></div>
+    </ul><p class="sub" style="font-size:.78rem;margin-top:10px">脈衝 PULSE v6.5</p></div></div>
     <div id="multi" class="mp-panel" ${mode === 'multi' ? '' : 'hidden'}>${LOCAL ? `
       <div class="mp-card"><h3>多人對戰</h3><p>多人同場搶答需要執行 Python 伺服器版（app.py），這個單機版只能單人闖關。</p></div>` : `
       <form class="mp-card" id="joinf"><h3>加入考坊</h3><p>輸入主持人畫面上的四位數房號</p>

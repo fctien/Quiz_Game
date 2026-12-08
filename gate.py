@@ -28,7 +28,7 @@ import time
 from itsdangerous import BadSignature, SignatureExpired, URLSafeTimedSerializer
 
 # 這幾個主題的題目是課程教材
-COURSE_TOPICS = ("python", "pytorch", "ai", "vba", "emba")
+COURSE_TOPICS = ("python", "pytorch", "ai", "ml", "vba", "emba")
 
 COOKIE = "pulse_teach"
 MAX_AGE = 12 * 60 * 60            # 解鎖後 12 小時內不用再輸入

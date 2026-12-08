@@ -17,6 +17,7 @@ from werkzeug.middleware.proxy_fix import ProxyFix
 
 import classroom
 import gate
+import i18n
 import leaderboard
 import multiplayer
 import news
@@ -46,20 +47,21 @@ GROUPS = [
     {"key": "extra",  "name": "特別"},
 ]
 TOPICS = {
-    "python":  {"name": "Python",   "seal": "蟒", "group": "course"},
-    "pytorch": {"name": "Deep Learning", "seal": "深", "group": "course"},
-    "ai":      {"name": "AI 導論",  "seal": "導", "group": "course"},
-    "vba":     {"name": "VBA",      "seal": "巨", "group": "course"},
-    "emba":    {"name": "EMBA",     "seal": "商", "group": "course"},
-    "geo":     {"name": "地理",     "seal": "輿", "group": "known"},
-    "history": {"name": "歷史",     "seal": "史", "group": "known"},
-    "human":   {"name": "人文",     "seal": "文", "group": "known"},
-    "tech":    {"name": "科技",     "seal": "科", "group": "known"},
-    "star":    {"name": "娛樂",     "seal": "星", "group": "light"},
-    "fun":     {"name": "趣聞",     "seal": "奇", "group": "light"},
-    "tt":      {"name": "桌球",     "seal": "桌", "group": "light"},
-    "news":    {"name": "即時新聞", "seal": "聞", "group": "extra"},
-    "mix":     {"name": "綜合挑戰", "seal": "雜", "group": "extra"},
+    "python":  {"name": "Python",   "seal": "蟒", "group": "course", "name_en": "Python"},
+    "ai":      {"name": "AI 導論",  "seal": "導", "group": "course", "name_en": "Intro to AI"},
+    "ml":      {"name": "機器學習", "seal": "習", "group": "course", "name_en": "Machine Learning"},
+    "pytorch": {"name": "Deep Learning", "seal": "深", "group": "course", "name_en": "Deep Learning"},
+    "vba":     {"name": "VBA",      "seal": "巨", "group": "course", "name_en": "VBA"},
+    "emba":    {"name": "EMBA",     "seal": "商", "group": "course", "name_en": "EMBA"},
+    "geo":     {"name": "地理",     "seal": "輿", "group": "known", "name_en": "Geography"},
+    "history": {"name": "歷史",     "seal": "史", "group": "known", "name_en": "History"},
+    "human":   {"name": "人文",     "seal": "文", "group": "known", "name_en": "Humanities"},
+    "tech":    {"name": "科技",     "seal": "科", "group": "known", "name_en": "Technology"},
+    "star":    {"name": "娛樂",     "seal": "星", "group": "light", "name_en": "Entertainment"},
+    "fun":     {"name": "趣聞",     "seal": "奇", "group": "light", "name_en": "Trivia"},
+    "tt":      {"name": "桌球",     "seal": "桌", "group": "light", "name_en": "Table Tennis"},
+    "news":    {"name": "即時新聞", "seal": "聞", "group": "extra", "name_en": "Today's News"},
+    "mix":     {"name": "綜合挑戰", "seal": "雜", "group": "extra", "name_en": "Mixed"},
 }
 CATEGORIES = TOPICS            # 舊名稱,保留相容
 # 題庫檔案 -> 這個檔的題目屬於哪個地區(顯示在題目上,也可以當篩選條件)
@@ -69,7 +71,7 @@ FILES = {"taiwan": "台灣", "china": "中國", "world": "世界", "poetry": "�
          "r_other": "中東・非洲・大洋洲",
          "stars": "娛樂", "fun": "趣聞", "tech": "科技", "python": "Python", "pytorch": "Deep Learning",
          "vba": "VBA", "pingpong": "桌球",
-         "ai": "AI 導論", "emba": "EMBA"}
+         "ai": "AI 導論", "emba": "EMBA", "ml": "機器學習"}
 # 地理、歷史、人文的題目再依地區分成幾個單元,主持台是「先選主題,再選地區」。
 # 地區直接用單元(unit)的機制,和 Python 的週次共用同一套,不必多一套東西。
 REGIONS = ["台灣", "中國", "日韓・東亞", "東南亞・南亞", "歐洲", "美洲",
@@ -85,9 +87,15 @@ COUNTS_MIN = 5                      # 一場最少 5 題,單元少於這個數�
 UNIT_ORDER = {
     "ai": [f"W{i}" for i in range(1, 17)] + ["MIX"],
     "emba": ["MV", "AOI", "AIINTRO", "AGENTIC", "AIWAR", "USCN", "TWNOW"],
+    # 機器學習:單元就是 W14_機器學習方法 底下的 11 個方法資料夾,順序照資料夾編號
+    "ml": ["KM", "DB", "KNN", "VQ", "REG", "DT", "SVM", "GMM", "HC", "LR", "MLP"],
 }
 # 各單元的中文名稱(題目裡也會寫,這裡是給還沒有題目時的對照與檢查用)
 UNIT_NAMES = {
+    "ml": {"KM": "01 K-means 分群", "DB": "02 DBSCAN 密度分群", "KNN": "03 KNN 最近鄰",
+           "VQ": "04 VQ 向量量化", "REG": "05 迴歸", "DT": "06 決策樹", "SVM": "07 支持向量機",
+           "GMM": "08 高斯混合模型", "HC": "09 階層式分群", "LR": "10 邏輯斯迴歸",
+           "MLP": "11 多層感知器"},
     "ai": {
         "W1": "W1 什麼是 AI", "W2": "W2 AI 術語地圖", "W3": "W3 AI 與神經網路簡史",
         "W4": "W4 什麼是機器學習", "W5": "W5 神經元與感知機", "W6": "W6 學習就是最佳化",
@@ -109,7 +117,13 @@ def load_all():
     """把各檔題庫讀進來,依 topic 分組(地區則放在每題的 region 欄位)"""
     bank = {k: [] for k in TOPICS if k not in ("news", "mix")}
     for f, region in FILES.items():
-        with open(QDIR / f"{f}.json", encoding="utf-8") as fp:
+        path = QDIR / f"{f}.json"
+        if not path.exists():
+            # 先開好主題、教材之後才補題目,是這個專案的常態(EMBA、機器學習都是這樣開始的)。
+            # 少一個題庫檔不該讓整台伺服器起不來 —— 那個主題顯示「準備中」就好。
+            print(f"（還沒有 questions/{f}.json,{region} 會顯示「準備中」）")
+            continue
+        with open(path, encoding="utf-8") as fp:
             for q in json.load(fp):
                 q.setdefault("region", region)
                 bank[q["topic"]].append(q)
@@ -148,14 +162,14 @@ def clean_units(v):
     return out[:MAX_UNITS]
 
 
-def units_of(topic):
+def units_of(topic, lang=i18n.DEFAULT):
     """回傳這個主題的單元清單(依題庫出現順序),例如 Python 的 W1~W16 週次"""
     out, seen = [], set()
     for q in BANK.get(topic, []):
         u = q.get("unit")
         if u and u not in seen:
             seen.add(u)
-            out.append({"key": u, "name": q.get("unit_name", u),
+            out.append({"key": u, "name": i18n.pick(q, "unit_name", lang) or u,
                         "count": len(active_bank(topic, None, u))})
     out = [u for u in out if u["count"] >= min(COUNTS_MIN, 5)]   # 題數太少的單元不顯示,免得一開場就湊不滿
     if topic in REGION_TOPICS:          # 地區按鈕固定照 REGION_ORDER 排,不受題庫檔順序影響
@@ -167,7 +181,7 @@ def units_of(topic):
     return out
 
 
-def unit_names(qs, units):
+def unit_names(qs, units, lang=i18n.DEFAULT):
     """這一場的單元名稱,複選時串起來給畫面顯示,例如「W1 甚麼是 AI・W2 …」"""
     if not units:
         return ""
@@ -176,7 +190,7 @@ def unit_names(qs, units):
         for q in qs:
             if q.get("unit") == u and u not in seen:
                 seen.add(u)
-                out.append(q.get("unit_name", u))
+                out.append(i18n.pick(q, "unit_name", lang) or u)
                 break
     return "・".join(out)
 
@@ -186,8 +200,8 @@ def unit_names(qs, units):
 GAMES = {}
 
 
-def new_game(cat, qs):
-    return {"cat": cat, "questions": qs, "i": 0, "created": time.time(),
+def new_game(cat, qs, lang=i18n.DEFAULT):
+    return {"cat": cat, "questions": qs, "lang": lang, "i": 0, "created": time.time(),
             "shown_at": None, "extra": 0,
             "lives": LIVES, "score": 0, "streak": 0, "best": 0,
             "right": 0, "answered": 0, "skipped": 0,
@@ -201,9 +215,11 @@ def cleanup():
         GAMES.pop(sid, None)
 
 
-def public_view(q):
-    """送到前端的題目:不含答案"""
-    return {k: v for k, v in q.items()
+def public_view(q, lang=i18n.DEFAULT):
+    """送到前端的題目:不含答案。lang='en' 時換成英文,沒翻的題目自動退回中文。
+    題組的共用前提(chain_intro)會留著 —— 學生每一題都要看得到,不然看不懂在問什麼。"""
+    loc = i18n.localize(q, lang)
+    return {k: v for k, v in loc.items()
             if k not in ("answer", "explanation", "fun_fact", "source", "expires")}
 
 
@@ -211,9 +227,51 @@ def public_view(q):
 DIFF_MIX = {1: 0.25, 2: 0.50, 3: 0.25}
 
 
+# ---------------------------------------------------------------- 題組（連續題）
+# 有些題目是一串的:第二題講「承上題」,第三題接著算下去。這種題目拆開出,
+# 學生會看不懂題目在問什麼。所以同一串給同一個 chain 代號,chain_no 是組內順序:
+#
+#   {"chain": "ml-KM-A", "chain_no": 2, "chain_intro": "以下兩題共用這組資料…"}
+#
+# 規則三條,缺一不可:
+#   1. 整組出,或整組不出 —— 絕不拆開(放不進剩下的名額就整組跳過)
+#   2. 組內順序固定,而且在考卷上連在一起
+#   3. chain_intro 會跟著「每一題」送到學生手機上,不是只有第一題
+#      —— 一次只顯示一題,學生翻不回去,共用的前提每題都要看得到
+
+
+def as_items(pool):
+    """把題庫切成『抽題單位』:單題自己一個,同一個 chain 的綁成一個不可分割的題組。"""
+    singles, chains = [], {}
+    for q in pool:
+        c = q.get("chain")
+        if c:
+            chains.setdefault(c, []).append(q)
+        else:
+            singles.append([q])
+    for members in chains.values():
+        members.sort(key=lambda q: q.get("chain_no", 0))
+    return singles + list(chains.values())
+
+
+def item_diff(item):
+    """題組的難度用成員的平均,這樣 25/50/25 的比例才還算得準"""
+    return min(3, max(1, round(sum(q.get("difficulty", 2) for q in item) / len(item))))
+
+
+def flatten(items):
+    """排好序的抽題單位攤平成一份考卷:由易到難,題組整組連在一起、組內順序不動"""
+    out = []
+    for it in items:
+        out.extend(it)
+    return out
+
+
 def by_ratio(pool, n):
-    """依 DIFF_MIX 的比例抽 n 題;某一級題目不夠時,缺的份額由其他級補上。"""
-    buckets = {d: [q for q in pool if q.get("difficulty", 2) == d] for d in DIFF_MIX}
+    """依 DIFF_MIX 的比例抽 n 題;某一級題目不夠時,缺的份額由其他級補上。
+    以『抽題單位』為單位抽 —— 題組算一個單位,所以不會被拆開。"""
+    items = as_items(pool)
+    buckets = {d: [it for it in items if item_diff(it) == d] for d in DIFF_MIX}
     for b in buckets.values():
         random.shuffle(b)
     # 最大餘數法:先取整數部分,剩下的名額給小數最大的那一級
@@ -225,17 +283,32 @@ def by_ratio(pool, n):
         if sum(want.values()) >= n:
             break
         want[d] += 1
-    chosen = []
+
+    chosen, used = [], 0
     for d in (1, 2, 3):
-        chosen += buckets[d][:want[d]]
-    # 有哪一級題目不夠,就從剩下的題目補滿
-    if len(chosen) < n:
-        taken = {id(q) for q in chosen}
-        rest = [q for q in pool if id(q) not in taken]
+        got = 0
+        for it in buckets[d]:
+            if got + len(it) > want[d]:
+                continue                       # 這一組放不進這一級剩下的名額,整組跳過
+            chosen.append(it)
+            got += len(it)
+            used += len(it)
+            if got >= want[d]:
+                break
+    # 有哪一級題目不夠,就從剩下的抽題單位補滿(一樣整組進出,不硬塞半組)
+    if used < n:
+        taken = {id(it) for it in chosen}
+        rest = [it for it in items if id(it) not in taken]
         random.shuffle(rest)
-        chosen += rest[:n - len(chosen)]
-    chosen.sort(key=lambda q: q.get("difficulty", 2))   # 由易到難
-    return chosen
+        for it in rest:
+            if used + len(it) > n:
+                continue
+            chosen.append(it)
+            used += len(it)
+            if used >= n:
+                break
+    chosen.sort(key=item_diff)                 # 由易到難
+    return flatten(chosen)
 
 
 def by_units(cat, n, region, units, only_choice=False):
@@ -274,10 +347,12 @@ def by_units(cat, n, region, units, only_choice=False):
     chosen = []
     for u in units:
         chosen += by_ratio(pools[u], share[u])
-    # 由易到難,但同一個難度裡面要打散 —— 不然三個單元會整段整段黏在一起
-    random.shuffle(chosen)
-    chosen.sort(key=lambda q: q.get("difficulty", 2))
-    return chosen
+    # 由易到難,但同一個難度裡面要打散 —— 不然三個單元會整段整段黏在一起。
+    # 注意:打散的對象是「抽題單位」,不是單一題目 —— 直接 shuffle 題目會把題組拆開。
+    items = as_items(chosen)
+    random.shuffle(items)
+    items.sort(key=item_diff)
+    return flatten(items)
 
 
 def pick_questions(cat, n, region=None, unit=None, only_choice=False):
@@ -367,6 +442,7 @@ def class_page():
 @app.get("/api/categories")
 def categories():
     region = request.args.get("region") or None
+    lang = i18n.clean(request.args.get("lang"))
     show_course = gate.unlocked(request)
     out = []
     for k, v in TOPICS.items():
@@ -378,8 +454,8 @@ def categories():
             count = None
         else:
             count = len(active_bank(k, region))
-        out.append({"key": k, "name": v["name"], "seal": v["seal"],
-                    "group": v.get("group", "extra"), "count": count})
+        out.append({"key": k, "name": (v.get("name_en") if lang == "en" else None) or v["name"],
+                    "seal": v["seal"], "group": v.get("group", "extra"), "count": count})
     return jsonify(out)
 
 
@@ -423,7 +499,7 @@ def units():
         return jsonify([])
     if not gate.allow(topic, request):
         return jsonify([])
-    return jsonify(units_of(topic))
+    return jsonify(units_of(topic, i18n.clean(request.args.get("lang"))))
 
 
 @app.post("/api/start")
@@ -441,14 +517,15 @@ def start():
     if region and region not in REGIONS:
         return jsonify(error="沒有這個地區"), 400
     units = clean_units(body.get("unit"))
+    lang = i18n.clean(body.get("lang"))
     qs = pick_questions(cat, 10, region, units)
     if not qs:
         return jsonify(error="目前抓不到新聞,請稍後再試或先玩其他分類"), 503
     sid = secrets.token_urlsafe(12)
-    GAMES[sid] = new_game(cat, qs)
+    GAMES[sid] = new_game(cat, qs, lang)
     return jsonify(session=sid, total=len(qs), lives=LIVES, time_limit=TIME_LIMIT,
-                   unit_name=unit_names(qs, units),
-                   questions=[public_view(q) for q in qs])
+                   unit_name=unit_names(qs, units, lang), lang=lang,
+                   questions=[public_view(q, lang) for q in qs])
 
 
 @app.post("/api/show")
@@ -494,10 +571,12 @@ def answer():
         g["streak"] = 0
         g["lives"] -= 1
     advance(g)
+    lang = g.get("lang", i18n.DEFAULT)
     return jsonify(correct=correct, timed_out=timed_out, gained=gained,
-                   answer=q["answer"], explanation=q.get("explanation", ""),
-                   fun_fact=q.get("fun_fact", ""), source=q.get("source", ""),
-                   state=state(g))
+                   answer=q["answer"],
+                   explanation=i18n.pick(q, "explanation", lang) or "",
+                   fun_fact=i18n.pick(q, "fun_fact", lang) or "",
+                   source=q.get("source", ""), state=state(g))
 
 
 def check(q, given):

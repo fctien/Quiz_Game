@@ -40,6 +40,17 @@ const ls = {get(k){ try { return JSON.parse(localStorage.getItem(k)); } catch { 
 const params = new URLSearchParams(location.search);
 let P = null, es = null, deadline = 0, lastQ = -1, tick = null, sending = false;
 
+/* ---------- 語言 ----------
+   每個學生各看各的:推播本來就是一人一份,`answer` 存的是索引、兩種語言共用,
+   所以同一場可以有人看中文、有人看英文,計分完全不受影響。
+   介面文案目前還是中文,這一版先讓「題目」能切 —— 題目才是考試時真正在讀的東西。 */
+let LANG = ls.get('quiz_lang') || 'zh';
+
+async function switchLang(to){
+  LANG = to; ls.set('quiz_lang', to);
+  if (P) { try{ await post('/api/mp/lang', {...P, lang: to}); }catch(e){} }
+}
+
 /* ---------- 加入 ---------- */
 async function joinForm(msg = ''){
   const code = params.get('code') || '';
@@ -57,10 +68,20 @@ async function joinForm(msg = ''){
       ${hasRoster ? '<p class="sub">姓名與組別會依老師上傳的名單自動帶出。</p>' : `
       <div class="field"><label for="nick">${needSid ? '姓名' : '暱稱'}</label>
         <input class="textin" id="nick" maxlength="12" autocomplete="name" placeholder="最多 12 個字" value="${esc(ls.get('quiz_nick') || '')}" required></div>`}
-      <button class="btn" type="submit" id="go" style="width:100%">加入考坊</button>
+      <div class="field"><label for="lang">語言 / Language</label>
+        <div class="seg" id="lang" style="margin:0">
+          <button type="button" data-v="zh" aria-pressed="${LANG !== 'en'}">中文</button>
+          <button type="button" data-v="en" aria-pressed="${LANG === 'en'}">English</button></div>
+        <small class="sub">題目會用你選的語言顯示；還沒翻譯的題目會顯示中文。<br>
+          Questions appear in the language you pick. Items not yet translated show in Chinese.</small></div>
+      <button class="btn" type="submit" id="go" style="width:100%">加入考坊 / Join</button>
       <p class="err" id="err" ${msg ? '' : 'hidden'}>${esc(msg)}</p>
     </form>`;
   document.getElementById(code ? (needSid ? 'sid' : 'nick') : 'code').focus();
+  document.querySelectorAll('#lang button').forEach(b => b.onclick = () => {
+    LANG = b.dataset.v; ls.set('quiz_lang', LANG);
+    document.querySelectorAll('#lang button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  });
   document.getElementById('f').onsubmit = async e => {
     e.preventDefault();
     const code = document.getElementById('code').value.trim();
@@ -68,7 +89,7 @@ async function joinForm(msg = ''){
     const name = document.getElementById('nick')?.value.trim() || '';
     document.getElementById('go').disabled = true;
     try{
-      const r = await post('/api/mp/join', {code, sid, name});
+      const r = await post('/api/mp/join', {code, sid, name, lang: LANG});
       if (sid) ls.set('quiz_sid', sid);
       if (name) ls.set('quiz_nick', name);
       P = {code, pid: r.pid, token: r.token};
@@ -83,7 +104,7 @@ async function resume(){
   const code = params.get('code');
   const saved = code && ls.get('mp_' + code);
   if (!saved) return joinForm();
-  try{ await post('/api/mp/join', saved); P = saved; connect(); }
+  try{ await post('/api/mp/join', {...saved, lang: LANG}); P = saved; connect(); }
   catch{ ls.del('mp_' + code); joinForm(); }
 }
 
@@ -181,11 +202,14 @@ let lastKey = '';
    正在選答案的同學會看到按鈕閃一下,手指剛好按下去還會被吃掉。
    所以畫面骨架沒變時,只更新會動的那幾個字。 */
 function viewKey(v){
+  // 語言也要算進 key —— 不然學生按了切換語言，骨架沒變、畫面就不會重畫，
+  // 看起來像按鈕壞掉。(伺服器其實已經換好了，只是前端省略了重繪。)
+  const L = ':' + (v.lang || 'zh');
   if (v.state === 'lobby')    return 'lobby:' + (v.mode === 'team' && !v.team ? 'pick' : 'wait')
-                                    + ':' + (v.notice || '') + ':' + v.total + ':' + v.category;
-  if (v.state === 'question') return 'q' + v.q.index + ':' + (v.my_answer === null || v.my_answer === undefined ? 'open' : 'sent');
-  if (v.state === 'reveal')   return 'r' + v.q.index;
-  return v.state;
+                                    + ':' + (v.notice || '') + ':' + v.total + ':' + v.category + L;
+  if (v.state === 'question') return 'q' + v.q.index + ':' + (v.my_answer === null || v.my_answer === undefined ? 'open' : 'sent') + L;
+  if (v.state === 'reveal')   return 'r' + v.q.index + L;
+  return v.state + L;
 }
 function render(v){
   document.body.dataset.topic = v.topic || '';
@@ -244,9 +268,15 @@ function question(v, fresh){
   }
   $app.innerHTML = header(v) + `
     ${v.manual ? '<p class="sub center">搶答中，答對最快的人加 0.5 分</p>' : '<div class="timer" id="timer"><i></i></div>'}
-    <div class="meta"><span class="tag">第 ${q.index + 1} / ${q.total} 題</span>${q.double ? '<span class="double">分數加倍</span>' : ''}</div>
+    <div class="meta"><span class="tag">第 ${q.index + 1} / ${q.total} 題</span>${q.double ? '<span class="double">分數加倍</span>' : ''}
+      <button class="tag" id="langbtn" style="cursor:pointer;border:0">${LANG === 'en' ? '中文' : 'EN'}</button>
+      ${LANG === 'en' && q.shown_lang === 'zh' ? '<span class="tag">not translated yet</span>' : ''}</div>
+    ${q.chain_intro ? `<div class="mp-card" style="margin:0 0 10px;padding:12px 14px">
+      <div class="sub" style="margin:0 0 6px">題組 ${q.chain_no} / ${q.chain_len}　共用前提</div>
+      <div>${esc(q.chain_intro)}</div></div>` : ''}
     <div class="q">${esc(q.question)}</div>
     <div class="popts">${q.options.map((o, k) => `<button class="popt o${k}" data-k="${k}"><span class="n">${'ABCD'[k]}</span><span>${esc(o)}</span></button>`).join('')}</div>`;
+  document.getElementById('langbtn').onclick = () => switchLang(LANG === 'en' ? 'zh' : 'en');
   document.querySelectorAll('.popt').forEach(b => b.onclick = async () => {
     if (sending) return;
     sending = true;

@@ -17,7 +17,16 @@
   "answer": 0,
   "explanation": "簡報第 4 張指出唯一判準是「規則從哪裡來」：人寫入的是規則式，由資料歸納的才是本課程所稱的 AI。",
   "fun_fact": "",
-  "region": "AI 導論"
+  "region": "AI 導論",
+  "question_en": "In this course, what is the sole criterion for deciding whether a system counts as AI?",
+  "options_en": [
+   "Whether the rules were written in by people or learned from data",
+   "Whether the system computes faster than any human could",
+   "Whether the codebase is too large for people to maintain",
+   "Whether the system can run by itself with no operator"
+  ],
+  "explanation_en": "Slide 4 states that the only test is where the rules come from: rules written in by people make a rule-based system, while rules derived from data are what this course calls AI.",
+  "unit_name_en": "W1 What Is AI"
  },
  {
   "id": "ai-W1-02",
@@ -37,7 +46,16 @@
   "answer": 2,
   "explanation": "自動販賣機依人寫死的條件出貨，屬規則式系統；其餘三者的判斷規則都是由資料學得。",
   "fun_fact": "",
-  "region": "AI 導論"
+  "region": "AI 導論",
+  "question_en": "By this course's test, which of the following is NOT AI?",
+  "options_en": [
+   "A spam filter sorting incoming email",
+   "Face unlock on a phone",
+   "A vending machine dispensing an item",
+   "ChatGPT generating a reply"
+  ],
+  "explanation_en": "A vending machine dispenses according to conditions hard-coded by people, which makes it a rule-based system. In the other three cases the decision rules were learned from data.",
+  "unit_name_en": "W1 What Is AI"
  },
  {
   "id": "ai-W1-03",
@@ -57,7 +75,16 @@
   "answer": 0,
   "explanation": "簡報第 5 張引用 Lab 0 的定義：人工智慧是使電腦能執行原本需要人類智慧才能完成之工作的技術總稱。",
   "fun_fact": "",
-  "region": "AI 導論"
+  "region": "AI 導論",
+  "question_en": "How does Lab 0 define \"artificial intelligence\"?",
+  "options_en": [
+   "Technology that lets computers perform work that would otherwise require human intelligence",
+   "Technology that lets computers finish large volumes of numerical computation in the shortest possible time",
+   "Technology that lets computers keep running for long periods with no one monitoring them",
+   "Modeling technology that reproduces the physiological structure of the human brain in full"
+  ],
+  "explanation_en": "Slide 5 quotes the definition from Lab 0: artificial intelligence is the collective term for technology that lets computers perform work that would otherwise require human intelligence.",
+  "unit_name_en": "W1 What Is AI"
  },
  {
   "id": "ai-W1-04",
@@ -77,7 +104,16 @@
   "answer": 3,
   "explanation": "四層是由外而內的包含關係：深度學習⊂機器學習⊂人工智慧，反向則不成立。",
   "fun_fact": "",
-  "region": "AI 導論"
+  "region": "AI 導論",
+  "question_en": "Which statement about the four-layer scope diagram in the slides is correct?",
+  "options_en": [
+   "All machine learning is deep learning",
+   "Generative AI is not machine learning",
+   "All artificial intelligence is machine learning",
+   "All deep learning is machine learning"
+  ],
+  "explanation_en": "The four layers nest from the outside in: deep learning is a subset of machine learning, which is a subset of artificial intelligence. The reverse does not hold.",
+  "unit_name_en": "W1 What Is AI"
  },
  {
   "id": "ai-W1-05",
@@ -97,7 +133,16 @@
   "answer": 1,
   "explanation": "簡報第 7 張的範疇表把人工智慧的起始年代標為 1956 年。",
   "fun_fact": "",
-  "region": "AI 導論"
+  "region": "AI 導論",
+  "question_en": "In the table in the slides, which year is given as the start of artificial intelligence?",
+  "options_en": [
+   "1943",
+   "1956",
+   "1980",
+   "2012"
+  ],
+  "explanation_en": "The scope table on slide 7 gives 1956 as the start of artificial intelligence.",
+  "unit_name_en": "W1 What Is AI"
  },
  {
   "id": "ai-W1-06",
@@ -117,7 +162,16 @@
   "answer": 1,
   "explanation": "簡報第 3 張列出常見的錯誤判準，並以電梯調度為例指出「很複雜就是 AI」並不成立。",
   "fun_fact": "",
-  "region": "AI 導論"
+  "region": "AI 導論",
+  "question_en": "Which mistaken test do the slides refute with the point that elevator scheduling algorithms are not simple?",
+  "options_en": [
+   "\"Anything that does things on its own is AI\"",
+   "\"Anything complicated is AI\"",
+   "\"Anything that can answer questions is AI\"",
+   "\"Anything faster than a human is AI\""
+  ],
+  "explanation_en": "Slide 3 lists the common mistaken tests and uses elevator scheduling to show that \"anything complicated is AI\" does not hold.",
+  "unit_name_en": "W1 What Is AI"
  },
  {
   "id": "ai-W1-07",
@@ -137,7 +191,16 @@
   "answer": 2,
   "explanation": "簡報把 CNN、RNN、Transformer 列為深度學習的代表技術，起始年代標為 2012 年。",
   "fun_fact": "",
-  "region": "AI 導論"
+  "region": "AI 導論",
+  "question_en": "In the table in the slides, which group is listed as the representative techniques of deep learning?",
+  "options_en": [
+   "Search, planning, expert systems",
+   "Decision trees, SVM, random forests",
+   "CNN, RNN, Transformer",
+   "GPT, Diffusion, Sora"
+  ],
+  "explanation_en": "The slides list CNN, RNN and Transformer as the representative techniques of deep learning, with 2012 as its starting date.",
+  "unit_name_en": "W1 What Is AI"
  },
  {
   "id": "ai-W1-08",
@@ -157,7 +220,16 @@
   "answer": 3,
   "explanation": "簡報以「產生內容而非只做判斷」界定生成式 AI，與前三層著重判斷的任務區隔。",
   "fun_fact": "",
-  "region": "AI 導論"
+  "region": "AI 導論",
+  "question_en": "In the table in the slides, how is the scope of generative AI described?",
+  "options_en": [
+   "Getting computers to do things that require intelligence",
+   "Deriving rules from data",
+   "Learning features automatically with multi-layer networks",
+   "Producing content rather than only making judgments"
+  ],
+  "explanation_en": "The slides define generative AI as producing content rather than only making judgments, setting it apart from the three outer layers, whose tasks center on judgment.",
+  "unit_name_en": "W1 What Is AI"
  },
  {
   "id": "ai-W1-09",
@@ -177,7 +249,16 @@
   "answer": 3,
   "explanation": "簡報第 7 張的範疇表把機器學習的起始年代標為 1980 年代，比深度學習的起飛早了約三十年。",
   "fun_fact": "",
-  "region": "AI 導論"
+  "region": "AI 導論",
+  "question_en": "In the scope table in the slides, which layer is given a starting date in the 1980s?",
+  "options_en": [
+   "Artificial intelligence",
+   "Deep learning",
+   "Generative AI",
+   "Machine learning"
+  ],
+  "explanation_en": "The scope table on slide 7 gives the 1980s as the starting date of machine learning, roughly thirty years before deep learning took off.",
+  "unit_name_en": "W1 What Is AI"
  },
  {
   "id": "ai-W1-10",
@@ -197,7 +278,16 @@
   "answer": 0,
   "explanation": "簡報第 5 張強調最關鍵的是「不需要事先寫出規則」，這正是學習式系統的技術實現。",
   "fun_fact": "",
-  "region": "AI 導論"
+  "region": "AI 導論",
+  "question_en": "Of the four properties of neural networks given in the slides, which is treated as the most critical?",
+  "options_en": [
+   "Needing no rules to be written in advance",
+   "A parallel, distributed processor",
+   "A self-organizing system",
+   "An adaptive system"
+  ],
+  "explanation_en": "Slide 5 stresses that the most critical property is that no rules have to be written in advance, which is exactly how a learning-based system is realized in practice.",
+  "unit_name_en": "W1 What Is AI"
  },
  {
   "id": "ai-W1-11",
@@ -217,7 +307,16 @@
   "answer": 2,
   "explanation": "簡報第 5 張說明 ANN 的理論基礎橫跨心理學、神經科學、數學、物理學等八個學科。",
   "fun_fact": "",
-  "region": "AI 導論"
+  "region": "AI 導論",
+  "question_en": "According to the slides, how many academic disciplines does the theoretical basis of neural networks span?",
+  "options_en": [
+   "Three",
+   "Five",
+   "Eight",
+   "Twelve"
+  ],
+  "explanation_en": "Slide 5 explains that the theoretical basis of ANNs spans eight disciplines, including psychology, neuroscience, mathematics and physics.",
+  "unit_name_en": "W1 What Is AI"
  },
  {
   "id": "ai-W1-12",
@@ -237,7 +336,16 @@
   "answer": 1,
   "explanation": "簡報第 8 張的傳統流程為感測、前處理、特徵擷取、判定四個各自獨立的階段。",
   "fun_fact": "",
-  "region": "AI 導論"
+  "region": "AI 導論",
+  "question_en": "In the traditional pipeline shown in the slides, what is the order of the four stages?",
+  "options_en": [
+   "Sensing → feature extraction → preprocessing → decision",
+   "Sensing → preprocessing → feature extraction → decision",
+   "Preprocessing → sensing → decision → feature extraction",
+   "Preprocessing → feature extraction → sensing → decision"
+  ],
+  "explanation_en": "The traditional pipeline on slide 8 runs through four separate stages: sensing, preprocessing, feature extraction and decision.",
+  "unit_name_en": "W1 What Is AI"
  },
  {
   "id": "ai-W1-13",
@@ -257,7 +365,16 @@
   "answer": 2,
   "explanation": "簡報指出傳統方法的成敗取決於特徵擷取，而這一階段高度仰賴領域專家的經驗。",
   "fun_fact": "",
-  "region": "AI 導論"
+  "region": "AI 導論",
+  "question_en": "According to the slides, which stage mainly decides whether the traditional approach succeeds or fails?",
+  "options_en": [
+   "Sensing the signal",
+   "Preprocessing the data",
+   "Feature extraction",
+   "Setting the decision threshold"
+  ],
+  "explanation_en": "The slides state that the traditional approach succeeds or fails on feature extraction, a stage that depends heavily on the experience of domain experts.",
+  "unit_name_en": "W1 What Is AI"
  },
  {
   "id": "ai-W1-14",
@@ -277,7 +394,16 @@
   "answer": 3,
   "explanation": "簡報第 8 張說明前處理與特徵擷取由網路自行學得，人工只需提供資料與標記。",
   "fun_fact": "",
-  "region": "AI 導論"
+  "region": "AI 導論",
+  "question_en": "According to the slides, which two stages of the traditional pipeline do neural networks absorb into training?",
+  "options_en": [
+   "Sensing and preprocessing",
+   "Sensing and decision",
+   "Feature extraction and decision",
+   "Preprocessing and feature extraction"
+  ],
+  "explanation_en": "Slide 8 explains that preprocessing and feature extraction are learned by the network itself, so the only human work left is supplying data and labels.",
+  "unit_name_en": "W1 What Is AI"
  },
  {
   "id": "ai-W1-15",
@@ -297,7 +423,16 @@
   "answer": 0,
   "explanation": "簡報指出這即是第 8 週所稱的「表徵學習取代特徵工程」。",
   "fun_fact": "",
-  "region": "AI 導論"
+  "region": "AI 導論",
+  "question_en": "What do the slides call the shift that absorbs feature extraction into the training procedure?",
+  "options_en": [
+   "Representation learning replacing feature engineering",
+   "Data augmentation replacing manual labeling",
+   "Transfer learning replacing retraining",
+   "Model compression replacing hardware upgrades"
+  ],
+  "explanation_en": "The slides note that this is what week 8 calls representation learning replacing feature engineering.",
+  "unit_name_en": "W1 What Is AI"
  },
  {
   "id": "ai-W1-16",
@@ -317,7 +452,16 @@
   "answer": 1,
   "explanation": "簡報註明 model.fit() 執行完畢後，規則就存在於模型的參數之中。",
   "fun_fact": "",
-  "region": "AI 導論"
+  "region": "AI 導論",
+  "question_en": "In the learning-based spam filter example in the slides, which line is where the rules are produced?",
+  "options_en": [
+   "vectorizer.fit_transform(mails)",
+   "model.fit(X, y)",
+   "model.predict(new_mail)",
+   "MultinomialNB()"
+  ],
+  "explanation_en": "The slides note that once model.fit() has finished running, the rules reside in the parameters of the model.",
+  "unit_name_en": "W1 What Is AI"
  },
  {
   "id": "ai-W1-17",
@@ -337,7 +481,16 @@
   "answer": 0,
   "explanation": "簡報指出學習式寫法只需補上新的標記資料重新訓練，程式碼一行都不必改。",
   "fun_fact": "",
-  "region": "AI 導論"
+  "region": "AI 導論",
+  "question_en": "According to the slides, what should be done when a learning-based spam filter meets a new spamming trick?",
+  "options_en": [
+   "Add new labeled data and train the model again",
+   "Add one more decision rule to the program",
+   "Add the keywords of the new trick to a blacklist",
+   "Raise the decision threshold so that ordinary mail does not get filtered out by mistake"
+  ],
+  "explanation_en": "The slides state that a learning-based implementation only needs new labeled data and another round of training, without a single line of code being changed.",
+  "unit_name_en": "W1 What Is AI"
  },
  {
   "id": "ai-W1-18",
@@ -357,7 +510,16 @@
   "answer": 0,
   "explanation": "AlexNet 在 2012 年 ILSVRC 以大幅領先奪冠，被視為深度學習浪潮的起點。",
   "fun_fact": "",
-  "region": "AI 導論"
+  "region": "AI 導論",
+  "question_en": "Which model won ImageNet in 2012 and set off the deep learning boom?",
+  "options_en": [
+   "AlexNet",
+   "ResNet",
+   "LeNet",
+   "BERT"
+  ],
+  "explanation_en": "AlexNet won the 2012 ILSVRC by a wide margin and is regarded as the starting point of the deep learning wave.",
+  "unit_name_en": "W1 What Is AI"
  },
  {
   "id": "ai-W1-19",
@@ -377,7 +539,16 @@
   "answer": 2,
   "explanation": "這是「規則說不出來」的例子：隱性知識人人具備，卻難以形式化為程式規則。",
   "fun_fact": "",
-  "region": "AI 導論"
+  "region": "AI 導論",
+  "question_en": "The slides note that everyone can recognize handwritten digits yet no one can state the rules they are using. Which limitation does that illustrate?",
+  "options_en": [
+   "The rules are never finished",
+   "The rules go out of date",
+   "The rules cannot be put into words",
+   "The rules are hard to verify"
+  ],
+  "explanation_en": "This is a case of rules that cannot be put into words: everyone holds the tacit knowledge, but it is hard to formalise as program rules.",
+  "unit_name_en": "W1 What Is AI"
  },
  {
   "id": "ai-W1-20",
@@ -397,7 +568,16 @@
   "answer": 1,
   "explanation": "簡報指出規則明確、數量有限且不隨時間改變的問題（如所得稅計算）仍以規則式為佳。",
   "fun_fact": "",
-  "region": "AI 導論"
+  "region": "AI 導論",
+  "question_en": "According to the slides, which of the following can be handled by a rule-based method, with no machine learning needed?",
+  "options_en": [
+   "Deciding whether an email message is spam",
+   "Computing personal income tax from the rate brackets",
+   "Deciding from an image whether a product is defective",
+   "Identifying a user from an image of their face"
+  ],
+  "explanation_en": "The slides state that problems with clear, finite rules that do not change over time, such as income tax calculation, are still best handled by rule-based methods.",
+  "unit_name_en": "W1 What Is AI"
  },
  {
   "id": "ai-W1-21",
@@ -417,7 +597,16 @@
   "answer": 2,
   "explanation": "簡報指出目前所有模型皆為輸入對應輸出的函數，不具備目標與意圖。",
   "fun_fact": "",
-  "region": "AI 導論"
+  "region": "AI 導論",
+  "question_en": "How do the slides answer the claim that AI thinks for itself?",
+  "options_en": [
+   "Models hold goals but have no long-term memory",
+   "Models form intentions only during the training stage",
+   "Models are nothing more than functions mapping inputs to outputs",
+   "The thinking of a model can be reconstructed in full from its parameters"
+  ],
+  "explanation_en": "The slides state that every model in use today is a function mapping inputs to outputs, with no goals and no intentions.",
+  "unit_name_en": "W1 What Is AI"
  },
  {
   "id": "ai-W1-22",
@@ -437,7 +626,16 @@
   "answer": 3,
   "explanation": "簡報說明模型最佳化的是機率而非正確性，因此會產生流暢但錯誤的內容。",
   "fun_fact": "",
-  "region": "AI 導論"
+  "region": "AI 導論",
+  "question_en": "According to the slides, what is a model actually optimized for?",
+  "options_en": [
+   "The correctness of the content",
+   "The consistency of its answers",
+   "The satisfaction of the user",
+   "The probability of the output"
+  ],
+  "explanation_en": "The slides explain that a model is optimized for probability rather than correctness, which is why it can produce fluent but incorrect content.",
+  "unit_name_en": "W1 What Is AI"
  },
  {
   "id": "ai-W1-23",
@@ -457,7 +655,16 @@
   "answer": 1,
   "explanation": "簡報指出資料品質與代表性的影響大於數量，標記錯誤會直接被學進模型。",
   "fun_fact": "",
-  "region": "AI 導論"
+  "region": "AI 導論",
+  "question_en": "According to the slides, what matters more to a model's performance than the amount of data?",
+  "options_en": [
+   "The parameter count of the model",
+   "The quality and representativeness of the data",
+   "The hardware used for training",
+   "The choice of programming language"
+  ],
+  "explanation_en": "The slides state that data quality and representativeness matter more than quantity, and that labeling errors are learned directly into the model.",
+  "unit_name_en": "W1 What Is AI"
  },
  {
   "id": "ai-W1-24",
@@ -477,7 +684,16 @@
   "answer": 2,
   "explanation": "簡報第 11 張指出這三個誤解都源自把「表現得像有智慧」誤認為「具備智慧」。",
   "fun_fact": "",
-  "region": "AI 導論"
+  "region": "AI 導論",
+  "question_en": "According to the slides, what do the three common misconceptions all come from?",
+  "options_en": [
+   "Taking the results of machine learning for deep learning",
+   "Taking statistical correlation for causation",
+   "Taking behavior that looks intelligent for intelligence itself",
+   "Taking the degree of automation for computing power"
+  ],
+  "explanation_en": "Slide 11 states that all three misconceptions come from taking behavior that looks intelligent for intelligence itself.",
+  "unit_name_en": "W1 What Is AI"
  },
  {
   "id": "ai-W1-25",
@@ -497,7 +713,16 @@
   "answer": 0,
   "explanation": "簡報指出圖靈主張以外在表現作判準而不追究內在機制，這個立場本身即是爭論的起點。",
   "fun_fact": "",
-  "region": "AI 導論"
+  "region": "AI 導論",
+  "question_en": "The slides mention the test Turing proposed in 1950. What position does it take?",
+  "options_en": [
+   "Judge by outward performance, without asking about the inner mechanism",
+   "Judge by the structure of the code, without looking at the output",
+   "Judge by computing speed, without looking at the content of the answers",
+   "Judge by neural structure, without looking at outward behavior"
+  ],
+  "explanation_en": "The slides state that Turing argued for judging by outward performance without asking about the inner mechanism, and that this position is itself where the argument begins.",
+  "unit_name_en": "W1 What Is AI"
  },
  {
   "id": "ai-W1-26",
@@ -517,7 +742,16 @@
   "answer": 0,
   "explanation": "圖靈在〈Computing Machinery and Intelligence〉中稱之為 imitation game（模仿遊戲）。",
   "fun_fact": "",
-  "region": "AI 導論"
+  "region": "AI 導論",
+  "question_en": "What was the original name Turing gave this test in his 1950 paper?",
+  "options_en": [
+   "The imitation game",
+   "The Turing machine",
+   "The Chinese room",
+   "The mind test"
+  ],
+  "explanation_en": "In \"Computing Machinery and Intelligence\", Turing called it the imitation game.",
+  "unit_name_en": "W1 What Is AI"
  },
  {
   "id": "ai-W1-27",
@@ -537,7 +771,8 @@
   "answer": 1,
   "explanation": "簡報第 6 張註明影片為科普性質，用語與學術定義未必一致，須以本課程的判準檢視。",
   "fun_fact": "",
-  "region": "AI 導論"
+  "region": "AI 導論",
+  "unit_name_en": "W1 What Is AI"
  },
  {
   "id": "ai-W1-28",
@@ -557,7 +792,16 @@
   "answer": 1,
   "explanation": "簡報指出 1980 年代的專家系統由人類寫入大量規則，當時亦被稱為人工智慧，可見名詞內涵會隨時代改變。",
   "fun_fact": "",
-  "region": "AI 導論"
+  "region": "AI 導論",
+  "question_en": "Why do the slides say the line between rule-based and learning-based systems is not strictly defined?",
+  "options_en": [
+   "Early machine learning in fact also needed rules written in by hand",
+   "The expert systems of the 1980s had their rules written in by people and were still called AI",
+   "Deep learning models today still have their parameters tuned by hand",
+   "Generative AI uses rules and learning at the same time"
+  ],
+  "explanation_en": "The slides state that the expert systems of the 1980s had large numbers of rules written in by people and were called artificial intelligence at the time, which shows that the meaning of the term shifts from era to era.",
+  "unit_name_en": "W1 What Is AI"
  },
  {
   "id": "ai-W1-29",
@@ -577,7 +821,16 @@
   "answer": 3,
   "explanation": "傳統教科書把機器學習分為監督式、非監督式與強化式學習三大類。",
   "fun_fact": "",
-  "region": "AI 導論"
+  "region": "AI 導論",
+  "question_en": "Traditional textbooks divide machine learning into which three main kinds of learning?",
+  "options_en": [
+   "Supervised, unsupervised, rule-based",
+   "Classification, regression and clustering",
+   "Training, validation and testing",
+   "Supervised, unsupervised, reinforcement"
+  ],
+  "explanation_en": "Traditional textbooks divide machine learning into three main kinds: supervised, unsupervised and reinforcement learning.",
+  "unit_name_en": "W1 What Is AI"
  },
  {
   "id": "ai-W1-30",
@@ -597,7 +850,16 @@
   "answer": 3,
   "explanation": "簡報結論：AI 的核心不在於寫出更多規則，而在於由程式從資料中歸納出規則。",
   "fun_fact": "",
-  "region": "AI 導論"
+  "region": "AI 導論",
+  "question_en": "In the closing summary for this week, where do the slides locate the core of AI?",
+  "options_en": [
+   "People writing out a more complete set of rules",
+   "Computers coming to hold a consciousness of their own",
+   "Computers calculating faster and using less power",
+   "Programs deriving the rules from data"
+  ],
+  "explanation_en": "The conclusion in the slides: the core of AI is not writing more rules, but having the program derive the rules from data.",
+  "unit_name_en": "W1 What Is AI"
  },
  {
   "id": "ai-W2-01",

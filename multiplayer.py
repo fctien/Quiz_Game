@@ -23,6 +23,7 @@ from flask import Blueprint, Response, jsonify, request
 
 import classroom
 import gate
+import i18n
 
 clean_units = None          # 由 init() 從 app.py 注入
 MAX_UNITS = 3
@@ -245,12 +246,39 @@ class Room:
         self.bump()
 
     # ---------- 各角色看到的畫面資料 ----------
-    def public_question(self):
+    def public_question(self, lang=i18n.DEFAULT):
+        """學生看到的題目。一次只有當前這一題,不帶 id、不帶答案、不帶解析。
+        lang='en' 時換成英文;這一題還沒翻的話自動退回中文,並用 shown_lang 標出來。"""
         q = self.questions[self.qi]
-        return {"index": self.qi, "total": len(self.questions), "question": q["question"],
-                "options": q["options"], "category": q.get("category", ""),
-                "region": q.get("region", ""), "difficulty": q.get("difficulty", 1),
-                "double": self.is_double()}
+        out = {"index": self.qi, "total": len(self.questions),
+               "question": i18n.pick(q, "question", lang),
+               "options": i18n.pick(q, "options", lang),
+               "category": i18n.pick(q, "unit_name", lang) or q.get("category", ""),
+               "region": q.get("region", ""), "difficulty": q.get("difficulty", 1),
+               "shown_lang": "en" if (lang == "en" and i18n.has_en(q)) else "zh",
+               "double": self.is_double()}
+        # 題組:共用前提每一題都要送,而且告訴學生這是第幾題之幾。
+        # 一次只顯示一題、翻不回去,所以不能只在第一題給前提。
+        if q.get("chain"):
+            same = [x for x in self.questions if x.get("chain") == q["chain"]]
+            out["chain_intro"] = i18n.pick(q, "chain_intro", lang) or ""
+            out["chain_no"] = q.get("chain_no", 1)
+            out["chain_len"] = len(same)
+        return out
+
+    def unit_label(self, lang=i18n.DEFAULT):
+        """這一場的單元名稱。英文模式下從題目的 unit_name_en 組出來,
+        組不出來就用老師在主持台填的那一份(中文)。"""
+        if lang != "en" or not self.unit:
+            return self.unit_name
+        seen, out = set(), []
+        for u in self.unit:
+            for q in self.questions:
+                if q.get("unit") == u and u not in seen:
+                    seen.add(u)
+                    out.append(q.get("unit_name_en") or q.get("unit_name") or u)
+                    break
+        return " / ".join(out) or self.unit_name
 
     def board(self, n=None, with_pid=False):
         rows = [{**({"pid": k} if with_pid else {}),
@@ -260,22 +288,33 @@ class Room:
         return rows[:n] if n else rows
 
     def view(self, pid):
+        # 主持台一律中文 —— 題目會投影在大螢幕上,那一面固定用中文。
+        # 學生則各看各的:推播本來就是一人一份,所以同一場可以有人看中文、有人看英文。
+        lang = i18n.DEFAULT if pid == "host" else self.players.get(pid, {}).get("lang", i18n.DEFAULT)
+        cat_meta = categories.get(self.category, {})
         v = {"code": self.code, "state": "closed" if self.closed else self.state,
-             "topic": self.category,
-             "category": categories.get(self.category, {}).get("name", self.category),
-             "region": self.region or "", "unit": list(self.unit or []), "unit_name": self.unit_name,
+             "topic": self.category, "lang": lang,
+             "category": ((cat_meta.get("name_en") if lang == "en" else None)
+                          or cat_meta.get("name", self.category)),
+             "region": self.region or "", "unit": list(self.unit or []),
+             "unit_name": self.unit_label(lang),
              "mode": self.mode, "teams": self.teams,
              "class_code": self.class_code, "has_roster": bool(self.roster),
              "notice": self.notice, "count": self.count,
              "players": len(self.players), "limit": self.limit, "total": len(self.questions)}
         if self.state in ("question", "reveal"):
-            v["q"] = self.public_question()
+            v["q"] = self.public_question(lang)
             v["remaining"] = max(0.0, round(self.deadline - time.time(), 2)) if self.limit else None
             v["elapsed"] = round(time.time() - self.q_started, 1)
             v["manual"] = not self.limit
             v["answered"] = len(self.answers)
         if self.state == "reveal":
             v["reveal"] = self.reveal
+            if lang == "en" and self.reveal:
+                q = self.questions[self.qi]
+                v["reveal"] = {**self.reveal,
+                               "explanation": i18n.pick(q, "explanation", lang) or "",
+                               "fun_fact": i18n.pick(q, "fun_fact", lang) or ""}
             v["last_q"] = self.qi == len(self.questions) - 1
         if self.mode == "team" and self.state in ("lobby", "reveal", "final"):
             v["team_board"] = self.team_board()
@@ -739,6 +778,8 @@ def join():
             return err("找不到這個房號,請再確認一次", 404)
         # 斷線重連:帶著原本的 pid + token 就回到原位
         _, pid = _player(b)
+        if pid and pid in r.players and b.get("lang"):
+            r.players[pid]["lang"] = i18n.clean(b.get("lang"))
         if pid:
             p = r.players[pid]
             return jsonify(pid=pid, token=p["token"], name=p["name"], team=p.get("team", ""))
@@ -785,10 +826,26 @@ def join():
             team = ""                                   # 之後在選隊畫面挑
         pid = secrets.token_hex(4)
         r.players[pid] = {"name": name, "sid": sid, "team": team, "token": secrets.token_urlsafe(12),
+                          "lang": i18n.clean(b.get("lang")),   # 每個學生各看各的語言
                           "score": 0, "streak": 0, "right": 0, "bonus": 0.0, "last": None,
                           "online": False, "conns": 0, "conn_gen": 0, "joined": time.time()}
         r.bump()
-    return jsonify(pid=pid, token=r.players[pid]["token"], name=name, team=r.players[pid]["team"])
+    return jsonify(pid=pid, token=r.players[pid]["token"], name=name,
+                   team=r.players[pid]["team"], lang=r.players[pid].get("lang", i18n.DEFAULT))
+
+
+@bp.post("/api/mp/lang")
+def set_lang():
+    """學生中途換語言。只影響他自己 —— 答案存的是索引,兩種語言共用,
+    所以計分、分布圖、排行榜都不受影響。"""
+    b = _body()
+    with rooms_lock:
+        r, pid = _player(b)
+        if not pid or pid == "host":
+            return err("請重新加入考坊", 403)
+        r.players[pid]["lang"] = i18n.clean(b.get("lang"))
+        r.bump()                                  # 馬上推一份新的畫面給他
+        return jsonify(ok=True, lang=r.players[pid]["lang"])
 
 
 @bp.post("/api/mp/kick")

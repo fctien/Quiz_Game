@@ -400,6 +400,18 @@ body[data-topic="ai"] .cat .sealbox{background:rgba(27,98,201,.13);color:#1B62C9
 }
 :root[data-theme="dark"] body[data-topic="ai"]{--ground:#0A1426}
 
+/* 機器學習：靛青與赭 —— 散點與決策邊界的意象,和 Deep Learning 的紫青、AI 導論的電路藍都分得開 */
+body[data-topic="ml"]{--blue:#15707F; --blue-soft:#DFEEF0; --cinnabar:#B0541E; --cinnabar-soft:#F8E8DC;
+  --pattern:radial-gradient(circle 2.5px at 12px 16px,rgba(21,112,127,.16),transparent),
+            radial-gradient(circle 2.5px at 34px 40px,rgba(176,84,30,.14),transparent),
+            repeating-linear-gradient(26deg,rgba(21,112,127,.05) 0 1px,transparent 1px 30px);}
+body[data-topic="ml"] .masthead h1,body[data-topic="ml"] .lbhead h1{color:#15707F}
+body[data-topic="ml"] .cat .sealbox{background:rgba(21,112,127,.13);color:#15707F}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]) body[data-topic="ml"]{--ground:#071A1D}
+}
+:root[data-theme="dark"] body[data-topic="ml"]{--ground:#071A1D}
+
 /* EMBA：墨綠與金 —— 高階班,沉穩一點 */
 body[data-topic="emba"]{--blue:#1F5A4C; --blue-soft:#E2EFEB; --cinnabar:#B08430; --cinnabar-soft:#F8F0DC;
   --pattern:repeating-linear-gradient(45deg,rgba(31,90,76,.05) 0 1px,transparent 1px 18px),
