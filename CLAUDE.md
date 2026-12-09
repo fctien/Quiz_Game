@@ -17,6 +17,8 @@ docs/                GitHub Pages 目錄 + 兩份列印用小抄
 ## 題庫規則
 - 每題：`id / topic / unit / unit_name / category / difficulty(1-3) / type / question /
   options / answer(索引) / explanation / fun_fact`，`region` 由 `FILES` 依檔名帶入。
+  選用欄位：`chain / chain_no / chain_intro`（題組，見下）、`excl`（互斥組，見下）、
+  `*_en`（英文版欄位，見 `i18n.py`）。
 - `topic` 見 `app.py` 的 `TOPICS`；`unit` 是單元：Python/DL/VBA 用**週次**（W1、L0、V1…），
   地理/歷史/人文用**地區代碼**（見 `REGION_ORDER`），課程主題用 `UNIT_ORDER` 裡定好的代碼。
 - 課程主題（`ai`、`ml`、`emba`）的單元順序寫在 `app.py` 的 `UNIT_ORDER`，中文名稱對照在 `UNIT_NAMES`。
@@ -34,13 +36,35 @@ docs/                GitHub Pages 目錄 + 兩份列印用小抄
   `chain_intro` 跟著**每一題**送到學生手機（一次只顯示一題、學生翻不回去，只給第一題沒有用）。
   抽題一律以「抽題單位」為單位（`as_items`）—— 任何新的抽題或排序邏輯都不可以直接
   `shuffle` 題目列表，那會把題組拆散。`tests/t_chain.py` 就是在盯這件事。
+- **互斥組（excl）**：問同一件事的正反面（「浙江的省會是？」／「杭州是哪一省的省會？」），
+  或一題的 `explanation` 會洩漏另一題的答案（「詩佛是誰」／「七絕聖手是誰」），
+  用同一個 `excl` 代號標起來 —— 抽題時**同一組一場最多出一題**。
+  這是為了保留這類題目（它們難度不同，能拉開難易分布），同時避免同場送分。
+  實作在 `app.py` 的 `item_excl()` 與 `by_ratio()`，單機版在 `static/index.html` 的 `start()`。
+  三個限制要記住：(1) 只在**同一個抽題池**內生效，複選單元時各單元各自抽，跨單元不處理
+  （所以要跨單元互斥的，只有在老師選「不分單元」時才會生效）；
+  (2) 一組只有一題等於沒標，`tests/t_excl.py` 會抓出來；
+  (3) **互斥是偏好，不是硬規則** —— 池子小到湊不滿題數時會讓步。
+  這一條是上線前抓到的缺陷：EMBA 三個新單元剛好各 30 題，老師要考 30 題，
+  嚴格互斥讓一場只剩 23 題。少七題是老師看得見的損失，同場多一題正反問法只是少賺一點。
+  所以 `by_ratio()` 最後會再補一輪、忽略 excl；單機版 `start()` 同一條規則。
+  **新單元的題數要留餘裕**：如果一個單元剛好等於最大場次題數（30），又標了互斥組，
+  互斥就等於沒作用。想讓互斥真的生效，單元題數要明顯大於 30。
+  既有題庫也可以補標（`questions/r_china.json` 的 `geo-CN-002`、
+  `questions/poetry.json` 的 `po-024`、`questions/emba.json` 的 `emba-MV-11` 就是回頭補的）。
 - **出題與查核要分開**：寫完的題目一定要由另一個獨立的查核流程逐題比對權威來源，
-  再把發現的問題逐條修掉。
+  再把發現的問題逐條修掉。查核員要被明確告知「你的工作是找錯，不是誇它」，
+  而且**不可以採信題目自己的 `explanation`** —— 解說本身也會錯（這次 180 題裡答案全對，
+  但解說與 fun_fact 有 11 處事實錯誤，還有一個錯字「滯州西澗」直接印在題幹上）。
 
 ## 開發慣例
 - Python 3，不引入付費服務；Render 免費方案（0.1 CPU / 512 MB）是效能基準線。
 - 改完一定要跑過 `scratchpad` 裡的回歸測試（多人、60 人壓測、中斷換題、清名單、
   重複加入、殭屍連線、固定入口、自動公布），以及各單元的判分一致性測試。
+  repo 裡的 `tests/` 也要全跑：`t_gate`、`t_ui`、`t_multi`、`t_unitswitch`、`t_lang`、
+  `t_chain`、`t_excl`。
+- **測試不要寫死會成長的數字**（題數、主題個數）。`t_ui.py` 就因為寫死「五個課程主題」，
+  在加了機器學習之後變成假失敗；現在改成從 `app.TOPICS` 讀出來比對。
 - 改題庫或前端後要重跑 `python build_standalone.py`。
 - 版本字樣同時出現在 `static/*.html`、`DEPLOY-Render.md`、`docs/*.html`，要一起改。
 - **公開版（docs/）不可含任何課程題庫**，見 `build_standalone.py` 的 `PRIVATE`。

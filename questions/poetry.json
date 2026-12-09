@@ -1,1514 +1,2731 @@
 [
- {
-  "id": "po-001",
-  "category": "接句",
-  "difficulty": 1,
-  "type": "choice",
-  "question": "「床前明月光，疑是地上霜」的下一句是？",
-  "options": [
-   "明月幾時有",
-   "低頭思故鄉",
-   "月落烏啼霜滿天",
-   "舉頭望明月"
-  ],
-  "answer": 3,
-  "explanation": "出自李白〈靜夜思〉：床前明月光，疑是地上霜。舉頭望明月，低頭思故鄉。",
-  "fun_fact": "這裡的「床」，有學者認為指的是井邊的欄杆。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-002",
-  "category": "接句",
-  "difficulty": 1,
-  "type": "choice",
-  "question": "「白日依山盡，黃河入海流」的下一句是？",
-  "options": [
-   "孤帆遠影碧空盡",
-   "欲窮千里目",
-   "春風不度玉門關",
-   "更上一層樓"
-  ],
-  "answer": 1,
-  "explanation": "出自王之渙〈登鸛雀樓〉：欲窮千里目，更上一層樓。",
-  "fun_fact": "鸛雀樓位在今天的山西永濟。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-003",
-  "category": "接句",
-  "difficulty": 1,
-  "type": "choice",
-  "question": "「野火燒不盡」的下一句是？",
-  "options": [
-   "離離原上草",
-   "春風吹又生",
-   "遠芳侵古道",
-   "一歲一枯榮"
-  ],
-  "answer": 1,
-  "explanation": "出自白居易〈賦得古原草送別〉。",
-  "fun_fact": "傳說白居易年輕時靠這首詩讓前輩顧況刮目相看。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-004",
-  "category": "作者",
-  "difficulty": 1,
-  "type": "choice",
-  "question": "「春眠不覺曉，處處聞啼鳥」的作者是？",
-  "options": [
-   "杜甫",
-   "孟浩然",
-   "王維",
-   "李白"
-  ],
-  "answer": 1,
-  "explanation": "出自孟浩然〈春曉〉。",
-  "fun_fact": "孟浩然是唐代山水田園詩的代表人物之一。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-005",
-  "category": "作者",
-  "difficulty": 1,
-  "type": "choice",
-  "question": "「誰知盤中飧，粒粒皆辛苦」的作者是？",
-  "options": [
-   "李商隱",
-   "白居易",
-   "杜牧",
-   "李紳"
-  ],
-  "answer": 3,
-  "explanation": "出自李紳〈憫農〉。",
-  "fun_fact": "「飧」讀作「ㄙㄨㄣ」，指熟食、飯菜。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-006",
-  "category": "作者",
-  "difficulty": 1,
-  "type": "choice",
-  "question": "「慈母手中線，遊子身上衣」出自哪一首詩？",
-  "options": [
-   "靜夜思",
-   "春曉",
-   "遊子吟",
-   "相思"
-  ],
-  "answer": 2,
-  "explanation": "出自孟郊〈遊子吟〉。",
-  "fun_fact": "孟郊五十歲才當上小官，這首詩寫於迎接母親同住之時。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-007",
-  "category": "作者",
-  "difficulty": 2,
-  "type": "choice",
-  "question": "被後人稱為「詩聖」的是哪一位詩人？",
-  "options": [
-   "白居易",
-   "杜甫",
-   "李白",
-   "王維"
-  ],
-  "answer": 1,
-  "explanation": "杜甫被稱為詩聖，李白是詩仙，王維是詩佛。",
-  "fun_fact": "李賀因為詩風奇詭，被稱為「詩鬼」。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-008",
-  "category": "作者",
-  "difficulty": 2,
-  "type": "choice",
-  "question": "「海內存知己，天涯若比鄰」的作者是？",
-  "options": [
-   "王維",
-   "王昌齡",
-   "王之渙",
-   "王勃"
-  ],
-  "answer": 3,
-  "explanation": "出自王勃〈送杜少府之任蜀州〉。",
-  "fun_fact": "王勃也寫了名篇〈滕王閣序〉，卻在二十多歲就英年早逝。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-009",
-  "category": "作者",
-  "difficulty": 2,
-  "type": "choice",
-  "question": "「大江東去，浪淘盡，千古風流人物」是誰的詞？",
-  "options": [
-   "柳永",
-   "辛棄疾",
-   "李清照",
-   "蘇軾"
-  ],
-  "answer": 3,
-  "explanation": "出自蘇軾〈念奴嬌・赤壁懷古〉。",
-  "fun_fact": "蘇軾也是美食家，「東坡肉」就是以他的名號命名的。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-010",
-  "category": "作者",
-  "difficulty": 3,
-  "type": "choice",
-  "question": "「人生自古誰無死，留取丹心照汗青」的作者是？",
-  "options": [
-   "岳飛",
-   "于謙",
-   "陸游",
-   "文天祥"
-  ],
-  "answer": 3,
-  "explanation": "出自南宋文天祥〈過零丁洋〉。",
-  "fun_fact": "「汗青」指史冊，古代在竹簡上寫字前要先烤出水分，好像出汗一樣。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-011",
-  "category": "情境",
-  "difficulty": 1,
-  "type": "choice",
-  "question": "「但願人長久，千里共嬋娟」最常在哪一個節日被引用？",
-  "options": [
-   "中秋節",
-   "清明節",
-   "端午節",
-   "春節"
-  ],
-  "answer": 0,
-  "explanation": "出自蘇軾〈水調歌頭〉，寫於中秋，「嬋娟」指月亮。",
-  "fun_fact": "這首詞是蘇軾思念弟弟蘇轍時寫的。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-012",
-  "category": "情境",
-  "difficulty": 2,
-  "type": "choice",
-  "question": "「獨在異鄉為異客，每逢佳節倍思親」寫的是哪個節日？",
-  "options": [
-   "重陽節",
-   "元宵節",
-   "七夕",
-   "中秋節"
-  ],
-  "answer": 0,
-  "explanation": "出自王維〈九月九日憶山東兄弟〉，九月九日是重陽節。",
-  "fun_fact": "詩中「遍插茱萸少一人」，插茱萸正是重陽習俗。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-013",
-  "category": "情境",
-  "difficulty": 2,
-  "type": "choice",
-  "question": "杜甫「會當凌絕頂，一覽眾山小」描寫的是哪一座山？",
-  "options": [
-   "廬山",
-   "泰山",
-   "華山",
-   "黃山"
-  ],
-  "answer": 1,
-  "explanation": "出自杜甫〈望嶽〉，「嶽」指東嶽泰山。",
-  "fun_fact": "這是杜甫年輕時的作品，充滿壯志。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-014",
-  "category": "情境",
-  "difficulty": 3,
-  "type": "choice",
-  "question": "于謙〈石灰吟〉「粉身碎骨渾不怕，要留清白在人間」歌詠的是什麼？",
-  "options": [
-   "石灰",
-   "玉石",
-   "白雪",
-   "白梅"
-  ],
-  "answer": 0,
-  "explanation": "這首詩以石灰自比，表達不怕犧牲、堅守清白的志節。",
-  "fun_fact": "石灰要經過開採、火燒、化成粉，正好對應詩中的過程。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-015",
-  "category": "冷知識",
-  "difficulty": 2,
-  "type": "choice",
-  "question": "《唐詩三百首》是唐朝人編選的。",
-  "options": [
-   "對",
-   "錯"
-  ],
-  "answer": 1,
-  "explanation": "《唐詩三百首》是清代的蘅塘退士（孫洙）編選的。",
-  "fun_fact": "書中實際收錄的詩超過三百首。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-016",
-  "category": "冷知識",
-  "difficulty": 2,
-  "type": "order",
-  "question": "請依年代先後排出這些文人：",
-  "options": [
-   "屈原",
-   "陶淵明",
-   "李白",
-   "蘇軾"
-  ],
-  "answer": [
-   0,
-   1,
-   2,
-   3
-  ],
-  "explanation": "屈原（戰國）→ 陶淵明（東晉）→ 李白（唐）→ 蘇軾（北宋）。",
-  "fun_fact": "陶淵明的「採菊東籬下，悠然見南山」是田園詩的經典。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-017",
-  "category": "接句",
-  "difficulty": 1,
-  "type": "choice",
-  "question": "「兩個黃鸝鳴翠柳」的下一句是？",
-  "options": [
-   "窗含西嶺千秋雪",
-   "門泊東吳萬里船",
-   "一行白鷺上青天",
-   "孤帆遠影碧空盡"
-  ],
-  "answer": 2,
-  "explanation": "出自杜甫〈絕句〉：兩個黃鸝鳴翠柳，一行白鷺上青天。窗含西嶺千秋雪，門泊東吳萬里船。",
-  "fun_fact": "這是杜甫住在成都草堂時所寫〈絕句四首〉中的一首。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-018",
-  "category": "接句",
-  "difficulty": 1,
-  "type": "choice",
-  "question": "「紅豆生南國」的下一句是？",
-  "options": [
-   "此物最相思",
-   "春風又綠江南岸",
-   "人面桃花相映紅",
-   "春來發幾枝"
-  ],
-  "answer": 3,
-  "explanation": "出自王維〈相思〉：紅豆生南國，春來發幾枝。以紅豆寄託相思之情。（此句以通行本為準，另有版本作「秋來發故枝」。）",
-  "fun_fact": "紅豆又被稱為「相思子」。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-019",
-  "category": "接句",
-  "difficulty": 1,
-  "type": "choice",
-  "question": "「少小離家老大回」的下一句是？",
-  "options": [
-   "兒童相見不相識",
-   "近鄉情更怯",
-   "鄉音無改鬢毛衰",
-   "笑問客從何處來"
-  ],
-  "answer": 2,
-  "explanation": "出自賀知章〈回鄉偶書〉：少小離家老大回，鄉音無改鬢毛衰。寫久別返鄉的感慨。（此句以通行本為準，「衰」另有版本作「催」。）",
-  "fun_fact": "賀知章八十多歲才辭官回鄉，他也是稱李白為「謫仙人」的人。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-020",
-  "category": "接句",
-  "difficulty": 1,
-  "type": "choice",
-  "question": "「朝辭白帝彩雲間」的下一句是？",
-  "options": [
-   "千里江陵一日還",
-   "煙花三月下揚州",
-   "兩岸猿聲啼不住",
-   "輕舟已過萬重山"
-  ],
-  "answer": 0,
-  "explanation": "出自李白〈早發白帝城〉：朝辭白帝彩雲間，千里江陵一日還。寫順江而下的輕快。",
-  "fun_fact": "一般認為此詩寫於李白被流放夜郎途中遇赦東歸之時，難怪心情如此輕快。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-021",
-  "category": "接句",
-  "difficulty": 1,
-  "type": "choice",
-  "question": "「千山鳥飛絕」的下一句是？",
-  "options": [
-   "野渡無人舟自橫",
-   "獨釣寒江雪",
-   "孤舟蓑笠翁",
-   "萬徑人蹤滅"
-  ],
-  "answer": 3,
-  "explanation": "出自柳宗元〈江雪〉：千山鳥飛絕，萬徑人蹤滅。孤舟蓑笠翁，獨釣寒江雪。",
-  "fun_fact": "把四句的第一個字連起來，正好是「千萬孤獨」。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-022",
-  "category": "接句",
-  "difficulty": 2,
-  "type": "choice",
-  "question": "「在天願作比翼鳥」的下一句是？",
-  "options": [
-   "在地願為連理枝",
-   "七月七日長生殿",
-   "此恨綿綿無絕期",
-   "天長地久有時盡"
-  ],
-  "answer": 0,
-  "explanation": "出自白居易〈長恨歌〉，寫唐玄宗與楊貴妃的誓言。",
-  "fun_fact": "傳說比翼鳥只有一隻眼睛、一邊翅膀，必須兩隻並肩才能飛。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-023",
-  "category": "接句",
-  "difficulty": 2,
-  "type": "choice",
-  "question": "「勸君更盡一杯酒」的下一句是？",
-  "options": [
-   "客舍青青柳色新",
-   "西出陽關無故人",
-   "一片冰心在玉壺",
-   "春風不度玉門關"
-  ],
-  "answer": 1,
-  "explanation": "出自王維〈送元二使安西〉：勸君更盡一杯酒，西出陽關無故人。是送別詩的經典。",
-  "fun_fact": "這首詩後來被譜成琴曲〈陽關三疊〉，流傳至今。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-024",
-  "category": "接句",
-  "difficulty": 2,
-  "type": "choice",
-  "question": "「姑蘇城外寒山寺」的下一句是？",
-  "options": [
-   "夜半鐘聲到客船",
-   "江楓漁火對愁眠",
-   "煙籠寒水月籠沙",
-   "月落烏啼霜滿天"
-  ],
-  "answer": 0,
-  "explanation": "出自張繼〈楓橋夜泊〉：姑蘇城外寒山寺，夜半鐘聲到客船。寫旅人夜泊的愁思。",
-  "fun_fact": "「姑蘇」就是今天的蘇州，寒山寺因這首詩而名揚天下。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-025",
-  "category": "接句",
-  "difficulty": 2,
-  "type": "choice",
-  "question": "「山重水複疑無路」的下一句是？",
-  "options": [
-   "柳暗花明又一村",
-   "衣冠簡樸古風存",
-   "豐年留客足雞豚",
-   "行到水窮處"
-  ],
-  "answer": 0,
-  "explanation": "出自陸游〈遊山西村〉：山重水複疑無路，柳暗花明又一村。常用來比喻困境中出現轉機。",
-  "fun_fact": "詩中的「山西村」位在陸游的家鄉浙江紹興一帶，不是山西省。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-026",
-  "category": "接句",
-  "difficulty": 3,
-  "type": "choice",
-  "question": "辛棄疾〈破陣子〉「醉裡挑燈看劍」的下一句是？",
-  "options": [
-   "氣吞萬里如虎",
-   "沙場秋點兵",
-   "可憐白髮生",
-   "夢回吹角連營"
-  ],
-  "answer": 3,
-  "explanation": "出自辛棄疾〈破陣子・為陳同甫賦壯詞以寄之〉：醉裡挑燈看劍，夢回吹角連營。抒發報國壯志。",
-  "fun_fact": "詞中「馬作的盧飛快」的「的盧」，正是三國時劉備騎過的名馬。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-027",
-  "category": "接句",
-  "difficulty": 1,
-  "type": "order",
-  "question": "請依正確順序排出李白〈贈汪倫〉的四句：",
-  "options": [
-   "不及汪倫送我情",
-   "桃花潭水深千尺",
-   "忽聞岸上踏歌聲",
-   "李白乘舟將欲行"
-  ],
-  "answer": [
-   3,
-   2,
-   1,
-   0
-  ],
-  "explanation": "李白〈贈汪倫〉：李白乘舟將欲行，忽聞岸上踏歌聲。桃花潭水深千尺，不及汪倫送我情。",
-  "fun_fact": "桃花潭位在今天的安徽涇縣。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-028",
-  "category": "接句",
-  "difficulty": 3,
-  "type": "order",
-  "question": "請依正確順序排出王翰〈涼州詞〉的四句：",
-  "options": [
-   "欲飲琵琶馬上催",
-   "葡萄美酒夜光杯",
-   "古來征戰幾人回",
-   "醉臥沙場君莫笑"
-  ],
-  "answer": [
-   1,
-   0,
-   3,
-   2
-  ],
-  "explanation": "王翰〈涼州詞〉：葡萄美酒夜光杯，欲飲琵琶馬上催。醉臥沙場君莫笑，古來征戰幾人回？",
-  "fun_fact": "「涼州詞」其實是曲調名，王之渙也寫過同題的「羌笛何須怨楊柳」。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-029",
-  "category": "作者",
-  "difficulty": 1,
-  "type": "choice",
-  "question": "「飛流直下三千尺，疑是銀河落九天」的作者是？",
-  "options": [
-   "李白",
-   "白居易",
-   "杜甫",
-   "王維"
-  ],
-  "answer": 0,
-  "explanation": "出自李白〈望廬山瀑布〉，以誇張手法寫瀑布的氣勢。",
-  "fun_fact": "首句「日照香爐生紫煙」的「香爐」，指的是廬山的香爐峰。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-030",
-  "category": "作者",
-  "difficulty": 1,
-  "type": "choice",
-  "question": "「國破山河在，城春草木深」的作者是？",
-  "options": [
-   "杜牧",
-   "李白",
-   "陸游",
-   "杜甫"
-  ],
-  "answer": 3,
-  "explanation": "出自杜甫〈春望〉，寫安史之亂時長安殘破的景象。",
-  "fun_fact": "同一首詩的「烽火連三月，家書抵萬金」也是千古名句。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-031",
-  "category": "作者",
-  "difficulty": 1,
-  "type": "choice",
-  "question": "「天生我材必有用，千金散盡還復來」是李白的詩句。",
-  "options": [
-   "對",
-   "錯"
-  ],
-  "answer": 0,
-  "explanation": "出自李白〈將進酒〉，展現他豪放自信的個性。",
-  "fun_fact": "「將進酒」的「將」讀作「ㄑㄧㄤ」，是「請」的意思。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-032",
-  "category": "作者",
-  "difficulty": 2,
-  "type": "choice",
-  "question": "「尋尋覓覓，冷冷清清，淒淒慘慘戚戚」是哪位詞人的作品？",
-  "options": [
-   "辛棄疾",
-   "李清照",
-   "蘇軾",
-   "柳永"
-  ],
-  "answer": 1,
-  "explanation": "出自李清照〈聲聲慢〉，寫國破家亡、晚年孤苦的愁緒。",
-  "fun_fact": "開頭一口氣連用了十四個疊字，歷來被視為神來之筆。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-033",
-  "category": "作者",
-  "difficulty": 2,
-  "type": "choice",
-  "question": "「但使龍城飛將在，不教胡馬度陰山」的作者是？",
-  "options": [
-   "王之渙",
-   "岑參",
-   "高適",
-   "王昌齡"
-  ],
-  "answer": 3,
-  "explanation": "出自王昌齡〈出塞〉，「飛將」一般認為指漢代名將李廣。（「龍城」為通行本寫法，清人閻若璩主張應作「盧城」。）",
-  "fun_fact": "據明代王世貞《藝苑卮言》記載，李攀龍認為唐人絕句應以這首「秦時明月漢時關」為壓卷之作。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-034",
-  "category": "作者",
-  "difficulty": 2,
-  "type": "choice",
-  "question": "「王師北定中原日，家祭無忘告乃翁」的作者是？",
-  "options": [
-   "岳飛",
-   "辛棄疾",
-   "文天祥",
-   "陸游"
-  ],
-  "answer": 3,
-  "explanation": "出自陸游〈示兒〉，是他臨終前寫給兒子的詩，至死不忘收復中原。",
-  "fun_fact": "陸游現存詩作九千多首，是存詩最多的古代詩人之一。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-035",
-  "category": "作者",
-  "difficulty": 2,
-  "type": "choice",
-  "question": "「停車坐愛楓林晚，霜葉紅於二月花」出自哪一首詩？",
-  "options": [
-   "山行",
-   "楓橋夜泊",
-   "江雪",
-   "秋夕"
-  ],
-  "answer": 0,
-  "explanation": "出自杜牧〈山行〉，描寫秋天山中楓葉比春花還紅豔。",
-  "fun_fact": "句中的「坐」不是坐下，而是「因為」的意思。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-036",
-  "category": "作者",
-  "difficulty": 3,
-  "type": "choice",
-  "question": "「身無彩鳳雙飛翼，心有靈犀一點通」的作者是？",
-  "options": [
-   "李賀",
-   "溫庭筠",
-   "杜牧",
-   "李商隱"
-  ],
-  "answer": 3,
-  "explanation": "出自李商隱〈無題〉（昨夜星辰昨夜風），寫戀人心意相通。",
-  "fun_fact": "李商隱寫了許多以〈無題〉為名的詩，詩意隱晦，至今仍眾說紛紜。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-037",
-  "category": "作者",
-  "difficulty": 3,
-  "type": "choice",
-  "question": "「楊柳岸，曉風殘月」出自哪位詞人的作品？",
-  "options": [
-   "柳永",
-   "秦觀",
-   "李清照",
-   "晏殊"
-  ],
-  "answer": 0,
-  "explanation": "出自柳永〈雨霖鈴〉：今宵酒醒何處？楊柳岸，曉風殘月。寫離別的淒涼。",
-  "fun_fact": "柳永的詞流行到「凡有井水飲處，即能歌柳詞」。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-038",
-  "category": "作者",
-  "difficulty": 3,
-  "type": "choice",
-  "question": "「老驥伏櫪，志在千里」的作者是？",
-  "options": [
-   "劉備",
-   "曹植",
-   "曹操",
-   "諸葛亮"
-  ],
-  "answer": 2,
-  "explanation": "出自曹操〈龜雖壽〉：老驥伏櫪，志在千里；烈士暮年，壯心不已。",
-  "fun_fact": "「驥」是千里馬，「櫪」是馬槽，比喻年老仍懷壯志。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-039",
-  "category": "情境",
-  "difficulty": 1,
-  "type": "choice",
-  "question": "王安石〈元日〉「爆竹聲中一歲除，春風送暖入屠蘇」描寫的是哪個節日？",
-  "options": [
-   "清明節",
-   "端午節",
-   "春節",
-   "元宵節"
-  ],
-  "answer": 2,
-  "explanation": "「元日」就是農曆正月初一，詩中寫放爆竹、喝屠蘇酒的過年景象。",
-  "fun_fact": "詩末「總把新桃換舊符」的「桃符」，就是春聯的前身。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-040",
-  "category": "情境",
-  "difficulty": 1,
-  "type": "choice",
-  "question": "楊萬里「接天蓮葉無窮碧，映日荷花別樣紅」描寫的是哪個季節？",
-  "options": [
-   "冬天",
-   "春天",
-   "秋天",
-   "夏天"
-  ],
-  "answer": 3,
-  "explanation": "出自楊萬里〈曉出淨慈寺送林子方〉，寫農曆六月西湖荷花盛開的景色。",
-  "fun_fact": "前兩句是「畢竟西湖六月中，風光不與四時同」。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-041",
-  "category": "情境",
-  "difficulty": 1,
-  "type": "choice",
-  "question": "杜甫「好雨知時節，當春乃發生」描寫的是什麼？",
-  "options": [
-   "秋霜",
-   "夏日雷陣雨",
-   "春雨",
-   "冬雪"
-  ],
-  "answer": 2,
-  "explanation": "出自杜甫〈春夜喜雨〉，讚美春雨適時而來、滋潤萬物。",
-  "fun_fact": "同一首詩的「隨風潛入夜，潤物細無聲」也常被用來形容默默付出。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-042",
-  "category": "情境",
-  "difficulty": 2,
-  "type": "choice",
-  "question": "秦觀「金風玉露一相逢，便勝卻人間無數」描寫的是哪個節日？",
-  "options": [
-   "元宵節",
-   "中秋節",
-   "重陽節",
-   "七夕"
-  ],
-  "answer": 3,
-  "explanation": "出自秦觀〈鵲橋仙〉，寫牛郎織女七夕相會。",
-  "fun_fact": "同一首詞的結尾「兩情若是久長時，又豈在朝朝暮暮」是著名的愛情名句。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-043",
-  "category": "情境",
-  "difficulty": 2,
-  "type": "choice",
-  "question": "辛棄疾「東風夜放花千樹，更吹落、星如雨」描寫的是哪個節日？",
-  "options": [
-   "元宵節",
-   "中秋節",
-   "春節",
-   "端午節"
-  ],
-  "answer": 0,
-  "explanation": "出自辛棄疾〈青玉案・元夕〉，「元夕」就是元宵夜，詞中描寫滿城花燈。",
-  "fun_fact": "同一首詞的「燈火闌珊處」，「闌珊」是燈火稀落的意思。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-044",
-  "category": "情境",
-  "difficulty": 2,
-  "type": "choice",
-  "question": "岑參「北風捲地白草折，胡天八月即飛雪」描寫的是哪種地方？",
-  "options": [
-   "江南水鄉",
-   "東南海濱",
-   "西北邊塞",
-   "京城宮殿"
-  ],
-  "answer": 2,
-  "explanation": "出自岑參〈白雪歌送武判官歸京〉，寫邊塞農曆八月就下雪的奇寒。",
-  "fun_fact": "同一首詩「忽如一夜春風來，千樹萬樹梨花開」是把雪比作梨花。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-045",
-  "category": "情境",
-  "difficulty": 2,
-  "type": "choice",
-  "question": "李白〈月下獨酌〉「舉杯邀明月，對影成三人」主要表達什麼心情？",
-  "options": [
-   "戰爭悲憤",
-   "孤獨寂寞",
-   "離別不捨",
-   "思念家鄉"
-  ],
-  "answer": 1,
-  "explanation": "前兩句是「花間一壺酒，獨酌無相親」，只能邀月亮和影子作伴，寫出詩人的孤獨。",
-  "fun_fact": "〈月下獨酌〉共有四首，這是其中第一首。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-046",
-  "category": "情境",
-  "difficulty": 3,
-  "type": "choice",
-  "question": "《詩經》〈蒹葭〉「蒹葭蒼蒼，白露為霜」描寫的是哪個季節？",
-  "options": [
-   "秋天",
-   "冬天",
-   "春天",
-   "夏天"
-  ],
-  "answer": 0,
-  "explanation": "出自《詩經・秦風・蒹葭》，露水凝結成霜，是深秋景象。",
-  "fun_fact": "「蒹葭」是蘆荻、蘆葦一類的水草。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-047",
-  "category": "冷知識",
-  "difficulty": 3,
-  "type": "choice",
-  "question": "「青蓮居士」是哪一位詩人的別號？",
-  "options": [
-   "杜甫",
-   "白居易",
-   "王維",
-   "李白"
-  ],
-  "answer": 3,
-  "explanation": "李白自號青蓮居士，由來有兩說：一說取自佛典中象徵清淨的青蓮花（他曾在詩中自比維摩詰）；另一說與他少年時居住的四川清廉鄉（今江油市青蓮鎮）有關。",
-  "fun_fact": "白居易號香山居士，杜甫自稱少陵野老。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-048",
-  "category": "冷知識",
-  "difficulty": 3,
-  "type": "choice",
-  "question": "成語「青梅竹馬」出自哪一位詩人的作品？",
-  "options": [
-   "白居易",
-   "李白",
-   "王維",
-   "杜甫"
-  ],
-  "answer": 1,
-  "explanation": "出自李白〈長干行〉：郎騎竹馬來，遶床弄青梅。形容男女童年時天真的情誼。",
-  "fun_fact": "同一首詩的「同居長干里，兩小無嫌猜」也衍生出成語「兩小無猜」。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-049",
-  "category": "冷知識",
-  "difficulty": 2,
-  "type": "choice",
-  "question": "「春蠶到死絲方盡，蠟炬成灰淚始乾」原本是一首歌頌老師無私奉獻的詩。",
-  "options": [
-   "對",
-   "錯"
-  ],
-  "answer": 1,
-  "explanation": "出自李商隱〈無題〉（相見時難別亦難），原本是表達堅貞不渝的愛情。",
-  "fun_fact": "後人才借用這兩句來比喻老師的奉獻。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-050",
-  "category": "冷知識",
-  "difficulty": 2,
-  "type": "choice",
-  "question": "宋詞原本是可以配合音樂演唱的歌詞。",
-  "options": [
-   "對",
-   "錯"
-  ],
-  "answer": 0,
-  "explanation": "詞起源於隋唐的曲子詞，依曲調填寫，所以作詞又叫「填詞」。",
-  "fun_fact": "〈水調歌頭〉、〈念奴嬌〉這類「詞牌」其實是曲調名，不是題目。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-051",
-  "category": "冷知識",
-  "difficulty": 2,
-  "type": "order",
-  "question": "請依年代先後排出這些文人：",
-  "options": [
-   "馬致遠",
-   "曹植",
-   "辛棄疾",
-   "王昌齡"
-  ],
-  "answer": [
-   1,
-   3,
-   2,
-   0
-  ],
-  "explanation": "曹植（三國魏）→ 王昌齡（唐）→ 辛棄疾（南宋）→ 馬致遠（元）。",
-  "fun_fact": "馬致遠的〈天淨沙・秋思〉被譽為「秋思之祖」。",
-  "topic": "human",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-052",
-  "topic": "human",
-  "category": "文言文名篇",
-  "difficulty": 1,
-  "type": "choice",
-  "question": "「先天下之憂而憂，後天下之樂而樂」出自哪一篇文章？",
-  "options": [
-   "出師表",
-   "醉翁亭記",
-   "岳陽樓記",
-   "桃花源記"
-  ],
-  "answer": 2,
-  "explanation": "出自北宋范仲淹〈岳陽樓記〉，表達士人以天下為己任的胸襟。",
-  "fun_fact": "范仲淹寫這篇文章時人並不在岳陽，是應好友滕子京之請、看著寄來的圖畫寫成的。",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-053",
-  "topic": "human",
-  "category": "書法文房",
-  "difficulty": 1,
-  "type": "choice",
-  "question": "傳統所說的「文房四寶」是指哪四樣東西？",
-  "options": [
-   "筆、墨、紙、硯",
-   "琴、棋、書、畫",
-   "詩、書、禮、樂",
-   "梅、蘭、竹、菊"
-  ],
-  "answer": 0,
-  "explanation": "文房四寶是書房中最基本的四種用具：毛筆、墨、紙、硯台。",
-  "fun_fact": "文人講究「湖筆、徽墨、宣紙、端硯」，各自來自不同的名產地。",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-054",
-  "topic": "human",
-  "category": "傳統節慶",
-  "difficulty": 1,
-  "type": "choice",
-  "question": "端午節吃粽子、划龍舟，最普遍的說法是為了紀念哪一位人物？",
-  "options": [
-   "介之推",
-   "屈原",
-   "伍子胥",
-   "文天祥"
-  ],
-  "answer": 1,
-  "explanation": "相傳戰國楚國詩人屈原於農曆五月五日投汨羅江，百姓划船打撈、投粽入江，形成端午習俗。",
-  "fun_fact": "介之推的故事對應的是另一個節日——寒食節。",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-055",
-  "topic": "human",
-  "category": "文言文名篇",
-  "difficulty": 1,
-  "type": "choice",
-  "question": "描寫漁人誤入世外桃源的〈桃花源記〉，作者是誰？",
-  "options": [
-   "陶淵明",
-   "王羲之",
-   "柳宗元",
-   "歐陽脩"
-  ],
-  "answer": 0,
-  "explanation": "〈桃花源記〉是東晉陶淵明的作品，描繪一個沒有戰亂、與世隔絕的理想社會。",
-  "fun_fact": "「世外桃源」「豁然開朗」這兩個常用詞，都是從這篇文章來的。",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-056",
-  "topic": "human",
-  "category": "四書五經",
-  "difficulty": 1,
-  "type": "choice",
-  "question": "「學而時習之，不亦說乎」出自下列哪一部經典？",
-  "options": [
-   "《孟子》",
-   "《大學》",
-   "《論語》",
-   "《中庸》"
-  ],
-  "answer": 2,
-  "explanation": "這是《論語・學而》的開篇第一章，記錄孔子的言論。",
-  "fun_fact": "句中的「說」要讀作「ㄩㄝˋ」，同「悅」，是高興的意思。",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-057",
-  "topic": "human",
-  "category": "二十四節氣",
-  "difficulty": 1,
-  "type": "choice",
-  "question": "在北半球，一年當中白天最長、黑夜最短的節氣是？",
-  "options": [
-   "冬至",
-   "夏至",
-   "春分",
-   "立夏"
-  ],
-  "answer": 1,
-  "explanation": "夏至這天太陽直射北回歸線，北半球白晝最長；冬至則相反，是白晝最短的一天。",
-  "fun_fact": "台灣嘉義、花蓮一帶有北回歸線標誌，夏至正午時分幾乎看不到影子。",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-058",
-  "topic": "human",
-  "category": "成語典故",
-  "difficulty": 1,
-  "type": "choice",
-  "question": "成語「破釜沉舟」講的是哪一位人物的故事？",
-  "options": [
-   "韓信",
-   "勾踐",
-   "劉邦",
-   "項羽"
-  ],
-  "answer": 3,
-  "explanation": "項羽在鉅鹿之戰渡河後砸破鍋子、鑿沉船隻，斷絕退路以示決一死戰。",
-  "fun_fact": "勾踐的故事對應的是另一個成語「臥薪嘗膽」。",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-059",
-  "topic": "human",
-  "category": "文言文名篇",
-  "difficulty": 1,
-  "type": "choice",
-  "question": "「臣本布衣，躬耕於南陽」出自〈出師表〉，這篇文章的作者是？",
-  "options": [
-   "曹操",
-   "周瑜",
-   "司馬懿",
-   "諸葛亮"
-  ],
-  "answer": 3,
-  "explanation": "〈出師表〉是諸葛亮北伐前上呈蜀漢後主劉禪的奏章。",
-  "fun_fact": "文中「鞠躬盡瘁」後來與「死而後已」連用，成為形容盡忠職守的成語。",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-060",
-  "topic": "human",
-  "category": "文言文名篇",
-  "difficulty": 2,
-  "type": "choice",
-  "question": "「醉翁之意不在酒，在乎山水之間也」出自〈醉翁亭記〉，作者是誰？",
-  "options": [
-   "蘇軾",
-   "王安石",
-   "范仲淹",
-   "歐陽脩"
-  ],
-  "answer": 3,
-  "explanation": "〈醉翁亭記〉是歐陽脩貶官滁州時所作，「醉翁」正是他的自號。",
-  "fun_fact": "歐陽脩晚年又自號「六一居士」，指藏書一萬卷、金石一千卷、琴一張、棋一局、酒一壺，加上他自己一個老翁。",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-061",
-  "topic": "human",
-  "category": "文言文名篇",
-  "difficulty": 2,
-  "type": "choice",
-  "question": "「山不在高，有仙則名；水不在深，有龍則靈」出自哪一篇？",
-  "options": [
-   "愛蓮說",
-   "陋室銘",
-   "師說",
-   "阿房宮賦"
-  ],
-  "answer": 1,
-  "explanation": "出自唐代劉禹錫〈陋室銘〉，全篇藉簡陋居室表明主人品德高潔。",
-  "fun_fact": "文章最後一句「孔子云：何陋之有」，是引用《論語》來收尾。",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-062",
-  "topic": "human",
-  "category": "文言文名篇",
-  "difficulty": 2,
-  "type": "choice",
-  "question": "「師者，所以傳道、受業、解惑也」出自〈師說〉，作者是唐宋八大家中的哪一位？",
-  "options": [
-   "柳宗元",
-   "韓愈",
-   "蘇洵",
-   "曾鞏"
-  ],
-  "answer": 1,
-  "explanation": "〈師說〉是韓愈為勉勵學生李蟠而作，強調從師問學的重要。",
-  "fun_fact": "文中「弟子不必不如師，師不必賢於弟子」，是很早就出現的教學相長觀念。",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-063",
-  "topic": "human",
-  "category": "成語典故",
-  "difficulty": 2,
-  "type": "choice",
-  "question": "農夫守著樹樁等兔子撞上來——成語「守株待兔」的寓言出自哪一部先秦典籍？",
-  "options": [
-   "《莊子》",
-   "《孟子》",
-   "《韓非子》",
-   "《左傳》"
-  ],
-  "answer": 2,
-  "explanation": "出自《韓非子・五蠹》，韓非用這個故事諷刺一味守舊、不知變通的人。",
-  "fun_fact": "韓非是法家代表人物，主張治國要因時制宜，不能死守古法。",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-064",
-  "topic": "human",
-  "category": "四書五經",
-  "difficulty": 2,
-  "type": "choice",
-  "question": "「四書」除了《論語》和《孟子》，還包括哪兩部？",
-  "options": [
-   "《大學》、《中庸》",
-   "《詩經》、《尚書》",
-   "《荀子》、《墨子》",
-   "《易經》、《春秋》"
-  ],
-  "answer": 0,
-  "explanation": "四書指《大學》、《中庸》、《論語》、《孟子》，由南宋朱熹合編並作注。",
-  "fun_fact": "《大學》和《中庸》原本是《禮記》中的兩篇，被朱熹抽出來單獨成書。",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-065",
-  "topic": "human",
-  "category": "二十四節氣",
-  "difficulty": 2,
-  "type": "choice",
-  "question": "二十四節氣中，緊接在「清明」之後的節氣是？",
-  "options": [
-   "立夏",
-   "小滿",
-   "穀雨",
-   "芒種"
-  ],
-  "answer": 2,
-  "explanation": "春季六個節氣依序是立春、雨水、驚蟄、春分、清明、穀雨，穀雨之後才進入立夏。",
-  "fun_fact": "「穀雨」得名於此時雨水增多、有利穀物生長，台灣茶農也講究採「雨前茶」。",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-066",
-  "topic": "human",
-  "category": "對聯常識",
-  "difficulty": 2,
-  "type": "choice",
-  "question": "依傳統貼春聯的方式，面對大門時，上聯應該貼在哪裡？",
-  "options": [
-   "面對大門的右邊",
-   "面對大門的左邊",
-   "門楣的正中央",
-   "門框的最下方"
-  ],
-  "answer": 0,
-  "explanation": "傳統橫批由右至左書寫，因此上聯貼在面對大門的右手邊，下聯在左。（若橫批改為由左至右書寫，則左右相反。）",
-  "fun_fact": "分辨上下聯還有一個訣竅：上聯最後一字多為仄聲，下聯最後一字多為平聲。",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-067",
-  "topic": "human",
-  "category": "書法文房",
-  "difficulty": 2,
-  "type": "choice",
-  "question": "被譽為「天下第一行書」的〈蘭亭集序〉，出自哪位書法家之手？",
-  "options": [
-   "顏真卿",
-   "王羲之",
-   "柳公權",
-   "歐陽詢"
-  ],
-  "answer": 1,
-  "explanation": "〈蘭亭集序〉是東晉王羲之所書，他也被後世尊稱為「書聖」。",
-  "fun_fact": "相傳〈蘭亭集序〉的真跡被唐太宗帶進了陵墓，今天看到的都是摹本。",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-068",
-  "topic": "human",
-  "category": "元曲戲劇",
-  "difficulty": 2,
-  "type": "choice",
-  "question": "元代雜劇名作《竇娥冤》的作者是誰？",
-  "options": [
-   "王實甫",
-   "白樸",
-   "馬致遠",
-   "關漢卿"
-  ],
-  "answer": 3,
-  "explanation": "《竇娥冤》是關漢卿的代表作，寫竇娥蒙冤受刑、血濺白練、六月飛雪的故事。",
-  "fun_fact": "俗語「六月雪」用來形容天大的冤情，典故正是出自這齣戲。",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-069",
-  "topic": "human",
-  "category": "諸子百家",
-  "difficulty": 2,
-  "type": "choice",
-  "question": "主張「兼愛」、「非攻」，反對厚葬與奢侈的是先秦哪一家？",
-  "options": [
-   "儒家",
-   "道家",
-   "法家",
-   "墨家"
-  ],
-  "answer": 3,
-  "explanation": "墨子創立墨家，主張不分親疏地愛人（兼愛）、反對侵略戰爭（非攻），並提倡節用節葬。",
-  "fun_fact": "「墨守成規」原本是稱讚墨家守城技術高明，後來詞義才轉為貶義。",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-070",
-  "topic": "human",
-  "category": "文言文名篇",
-  "difficulty": 3,
-  "type": "choice",
-  "question": "「寄蜉蝣於天地，渺滄海之一粟」出自哪一篇文章？",
-  "options": [
-   "赤壁賦",
-   "岳陽樓記",
-   "滕王閣序",
-   "阿房宮賦"
-  ],
-  "answer": 0,
-  "explanation": "出自蘇軾〈前赤壁賦〉，以蜉蝣、米粒形容人在天地間的渺小短暫。",
-  "fun_fact": "蘇軾遊的黃州赤壁（赤鼻磯），其實與三國赤壁之戰的戰場並非同一處。",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-071",
-  "topic": "human",
-  "category": "成語典故",
-  "difficulty": 3,
-  "type": "choice",
-  "question": "成語「洛陽紙貴」是因為哪一部作品太受歡迎、大家爭相抄寫？",
-  "options": [
-   "左思〈三都賦〉",
-   "曹植〈洛神賦〉",
-   "班固〈兩都賦〉",
-   "張衡〈二京賦〉"
-  ],
-  "answer": 0,
-  "explanation": "據《晉書・左思傳》，左思〈三都賦〉問世後豪門競相傳抄，使得洛陽的紙價因此上漲。",
-  "fun_fact": "左思為了寫〈三都賦〉構思了十年，據說家中處處放著紙筆，想到一句就馬上記下來。",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-072",
-  "topic": "human",
-  "category": "文人軼事",
-  "difficulty": 3,
-  "type": "choice",
-  "question": "為了「僧敲月下門」該用「推」還是「敲」而反覆斟酌，留下「推敲」典故的詩人是？",
-  "options": [
-   "孟郊",
-   "賈島",
-   "李賀",
-   "盧仝"
-  ],
-  "answer": 1,
-  "explanation": "相傳賈島騎驢苦思用字，衝撞了韓愈的儀仗，韓愈建議用「敲」字，後人便以「推敲」比喻斟酌字句。",
-  "fun_fact": "賈島與孟郊詩風都清冷瘦硬，蘇軾因此有「郊寒島瘦」的評語。",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-073",
-  "topic": "human",
-  "category": "諸子百家",
-  "difficulty": 3,
-  "type": "choice",
-  "question": "與孟子「性善說」針鋒相對，主張「人之性惡」的先秦儒家思想家是？",
-  "options": [
-   "墨子",
-   "莊子",
-   "荀子",
-   "董仲舒"
-  ],
-  "answer": 2,
-  "explanation": "荀子在〈性惡〉篇主張人性本惡，必須靠後天的禮義教化與學習來矯正。",
-  "fun_fact": "「青出於藍而勝於藍」就出自荀子〈勸學〉，正好呼應他重視學習的立場。",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-074",
-  "topic": "human",
-  "category": "二十四節氣",
-  "difficulty": 3,
-  "type": "choice",
-  "question": "二十四節氣是依據什麼來劃分的？",
-  "options": [
-   "月亮的圓缺週期",
-   "北斗七星的方位",
-   "太陽的週年位置",
-   "海水潮汐的漲落"
-  ],
-  "answer": 2,
-  "explanation": "節氣是依太陽在黃道上的位置（每十五度一個節氣）劃分，屬於陽曆的性質，所以對應的國曆日期每年幾乎固定。",
-  "fun_fact": "清明大多落在國曆四月四日或五日，冬至多在十二月二十一至二十三日之間，就是這個道理。",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- },
- {
-  "id": "po-075",
-  "topic": "human",
-  "category": "書法文房",
-  "difficulty": 3,
-  "type": "choice",
-  "question": "書畫家愛用、以耐久不蛀著稱的「宣紙」，原產地在哪一省？",
-  "options": [
-   "浙江",
-   "江蘇",
-   "湖南",
-   "安徽"
-  ],
-  "answer": 3,
-  "explanation": "宣紙因產於唐代宣州（今安徽宣城一帶，以涇縣最著名）而得名。",
-  "fun_fact": "宣紙有「紙壽千年」之稱，主要原料是青檀樹皮與稻草。",
-  "unit": "POEM",
-  "unit_name": "古典詩詞",
-  "region": "古典詩詞"
- }
+  {
+    "id": "po-001",
+    "category": "接句",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "「床前明月光，疑是地上霜」的下一句是？",
+    "options": [
+      "明月幾時有",
+      "低頭思故鄉",
+      "月落烏啼霜滿天",
+      "舉頭望明月"
+    ],
+    "answer": 3,
+    "explanation": "出自李白〈靜夜思〉：床前明月光，疑是地上霜。舉頭望明月，低頭思故鄉。",
+    "fun_fact": "這裡的「床」，有學者認為指的是井邊的欄杆。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-002",
+    "category": "接句",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "「白日依山盡，黃河入海流」的下一句是？",
+    "options": [
+      "孤帆遠影碧空盡",
+      "欲窮千里目",
+      "春風不度玉門關",
+      "更上一層樓"
+    ],
+    "answer": 1,
+    "explanation": "出自王之渙〈登鸛雀樓〉：欲窮千里目，更上一層樓。",
+    "fun_fact": "鸛雀樓位在今天的山西永濟。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-003",
+    "category": "接句",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "「野火燒不盡」的下一句是？",
+    "options": [
+      "離離原上草",
+      "春風吹又生",
+      "遠芳侵古道",
+      "一歲一枯榮"
+    ],
+    "answer": 1,
+    "explanation": "出自白居易〈賦得古原草送別〉。",
+    "fun_fact": "傳說白居易年輕時靠這首詩讓前輩顧況刮目相看。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-004",
+    "category": "作者",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "「春眠不覺曉，處處聞啼鳥」的作者是？",
+    "options": [
+      "杜甫",
+      "孟浩然",
+      "王維",
+      "李白"
+    ],
+    "answer": 1,
+    "explanation": "出自孟浩然〈春曉〉。",
+    "fun_fact": "孟浩然是唐代山水田園詩的代表人物之一。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-005",
+    "category": "作者",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "「誰知盤中飧，粒粒皆辛苦」的作者是？",
+    "options": [
+      "李商隱",
+      "白居易",
+      "杜牧",
+      "李紳"
+    ],
+    "answer": 3,
+    "explanation": "出自李紳〈憫農〉。",
+    "fun_fact": "「飧」讀作「ㄙㄨㄣ」，指熟食、飯菜。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-006",
+    "category": "作者",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "「慈母手中線，遊子身上衣」出自哪一首詩？",
+    "options": [
+      "靜夜思",
+      "春曉",
+      "遊子吟",
+      "相思"
+    ],
+    "answer": 2,
+    "explanation": "出自孟郊〈遊子吟〉。",
+    "fun_fact": "孟郊五十歲才當上小官，這首詩寫於迎接母親同住之時。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-007",
+    "category": "作者",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "被後人稱為「詩聖」的是哪一位詩人？",
+    "options": [
+      "白居易",
+      "杜甫",
+      "李白",
+      "王維"
+    ],
+    "answer": 1,
+    "explanation": "杜甫被稱為詩聖，李白是詩仙，王維是詩佛。",
+    "fun_fact": "李賀因為詩風奇詭，被稱為「詩鬼」。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-008",
+    "category": "作者",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「海內存知己，天涯若比鄰」的作者是？",
+    "options": [
+      "王維",
+      "王昌齡",
+      "王之渙",
+      "王勃"
+    ],
+    "answer": 3,
+    "explanation": "出自王勃〈送杜少府之任蜀州〉。",
+    "fun_fact": "王勃也寫了名篇〈滕王閣序〉，卻在二十多歲就英年早逝。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-009",
+    "category": "作者",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「大江東去，浪淘盡，千古風流人物」是誰的詞？",
+    "options": [
+      "柳永",
+      "辛棄疾",
+      "李清照",
+      "蘇軾"
+    ],
+    "answer": 3,
+    "explanation": "出自蘇軾〈念奴嬌・赤壁懷古〉。",
+    "fun_fact": "蘇軾也是美食家，「東坡肉」就是以他的名號命名的。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-010",
+    "category": "作者",
+    "difficulty": 3,
+    "type": "choice",
+    "question": "「人生自古誰無死，留取丹心照汗青」的作者是？",
+    "options": [
+      "岳飛",
+      "于謙",
+      "陸游",
+      "文天祥"
+    ],
+    "answer": 3,
+    "explanation": "出自南宋文天祥〈過零丁洋〉。",
+    "fun_fact": "「汗青」指史冊，古代在竹簡上寫字前要先烤出水分，好像出汗一樣。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-011",
+    "category": "情境",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "「但願人長久，千里共嬋娟」最常在哪一個節日被引用？",
+    "options": [
+      "中秋節",
+      "清明節",
+      "端午節",
+      "春節"
+    ],
+    "answer": 0,
+    "explanation": "出自蘇軾〈水調歌頭〉，寫於中秋，「嬋娟」指月亮。",
+    "fun_fact": "這首詞是蘇軾思念弟弟蘇轍時寫的。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-012",
+    "category": "情境",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「獨在異鄉為異客，每逢佳節倍思親」寫的是哪個節日？",
+    "options": [
+      "重陽節",
+      "元宵節",
+      "七夕",
+      "中秋節"
+    ],
+    "answer": 0,
+    "explanation": "出自王維〈九月九日憶山東兄弟〉，九月九日是重陽節。",
+    "fun_fact": "詩中「遍插茱萸少一人」，插茱萸正是重陽習俗。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-013",
+    "category": "情境",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "杜甫「會當凌絕頂，一覽眾山小」描寫的是哪一座山？",
+    "options": [
+      "廬山",
+      "泰山",
+      "華山",
+      "黃山"
+    ],
+    "answer": 1,
+    "explanation": "出自杜甫〈望嶽〉，「嶽」指東嶽泰山。",
+    "fun_fact": "這是杜甫年輕時的作品，充滿壯志。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-014",
+    "category": "情境",
+    "difficulty": 3,
+    "type": "choice",
+    "question": "于謙〈石灰吟〉「粉身碎骨渾不怕，要留清白在人間」歌詠的是什麼？",
+    "options": [
+      "石灰",
+      "玉石",
+      "白雪",
+      "白梅"
+    ],
+    "answer": 0,
+    "explanation": "這首詩以石灰自比，表達不怕犧牲、堅守清白的志節。",
+    "fun_fact": "石灰要經過開採、火燒、化成粉，正好對應詩中的過程。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-015",
+    "category": "冷知識",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "《唐詩三百首》是唐朝人編選的。",
+    "options": [
+      "對",
+      "錯"
+    ],
+    "answer": 1,
+    "explanation": "《唐詩三百首》是清代的蘅塘退士（孫洙）編選的。",
+    "fun_fact": "書中實際收錄的詩超過三百首。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-016",
+    "category": "冷知識",
+    "difficulty": 2,
+    "type": "order",
+    "question": "請依年代先後排出這些文人：",
+    "options": [
+      "屈原",
+      "陶淵明",
+      "李白",
+      "蘇軾"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "屈原（戰國）→ 陶淵明（東晉）→ 李白（唐）→ 蘇軾（北宋）。",
+    "fun_fact": "陶淵明的「採菊東籬下，悠然見南山」是田園詩的經典。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-017",
+    "category": "接句",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "「兩個黃鸝鳴翠柳」的下一句是？",
+    "options": [
+      "窗含西嶺千秋雪",
+      "門泊東吳萬里船",
+      "一行白鷺上青天",
+      "孤帆遠影碧空盡"
+    ],
+    "answer": 2,
+    "explanation": "出自杜甫〈絕句〉：兩個黃鸝鳴翠柳，一行白鷺上青天。窗含西嶺千秋雪，門泊東吳萬里船。",
+    "fun_fact": "這是杜甫住在成都草堂時所寫〈絕句四首〉中的一首。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-018",
+    "category": "接句",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "「紅豆生南國」的下一句是？",
+    "options": [
+      "此物最相思",
+      "春風又綠江南岸",
+      "人面桃花相映紅",
+      "春來發幾枝"
+    ],
+    "answer": 3,
+    "explanation": "出自王維〈相思〉：紅豆生南國，春來發幾枝。以紅豆寄託相思之情。（此句以通行本為準，另有版本作「秋來發故枝」。）",
+    "fun_fact": "紅豆又被稱為「相思子」。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-019",
+    "category": "接句",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "「少小離家老大回」的下一句是？",
+    "options": [
+      "兒童相見不相識",
+      "近鄉情更怯",
+      "鄉音無改鬢毛衰",
+      "笑問客從何處來"
+    ],
+    "answer": 2,
+    "explanation": "出自賀知章〈回鄉偶書〉：少小離家老大回，鄉音無改鬢毛衰。寫久別返鄉的感慨。（此句以通行本為準，「衰」另有版本作「催」。）",
+    "fun_fact": "賀知章八十多歲才辭官回鄉，他也是稱李白為「謫仙人」的人。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-020",
+    "category": "接句",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "「朝辭白帝彩雲間」的下一句是？",
+    "options": [
+      "千里江陵一日還",
+      "煙花三月下揚州",
+      "兩岸猿聲啼不住",
+      "輕舟已過萬重山"
+    ],
+    "answer": 0,
+    "explanation": "出自李白〈早發白帝城〉：朝辭白帝彩雲間，千里江陵一日還。寫順江而下的輕快。",
+    "fun_fact": "一般認為此詩寫於李白被流放夜郎途中遇赦東歸之時，難怪心情如此輕快。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-021",
+    "category": "接句",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "「千山鳥飛絕」的下一句是？",
+    "options": [
+      "野渡無人舟自橫",
+      "獨釣寒江雪",
+      "孤舟蓑笠翁",
+      "萬徑人蹤滅"
+    ],
+    "answer": 3,
+    "explanation": "出自柳宗元〈江雪〉：千山鳥飛絕，萬徑人蹤滅。孤舟蓑笠翁，獨釣寒江雪。",
+    "fun_fact": "把四句的第一個字連起來，正好是「千萬孤獨」。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-022",
+    "category": "接句",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「在天願作比翼鳥」的下一句是？",
+    "options": [
+      "在地願為連理枝",
+      "七月七日長生殿",
+      "此恨綿綿無絕期",
+      "天長地久有時盡"
+    ],
+    "answer": 0,
+    "explanation": "出自白居易〈長恨歌〉，寫唐玄宗與楊貴妃的誓言。",
+    "fun_fact": "傳說比翼鳥只有一隻眼睛、一邊翅膀，必須兩隻並肩才能飛。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-023",
+    "category": "接句",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「勸君更盡一杯酒」的下一句是？",
+    "options": [
+      "客舍青青柳色新",
+      "西出陽關無故人",
+      "一片冰心在玉壺",
+      "春風不度玉門關"
+    ],
+    "answer": 1,
+    "explanation": "出自王維〈送元二使安西〉：勸君更盡一杯酒，西出陽關無故人。是送別詩的經典。",
+    "fun_fact": "這首詩後來被譜成琴曲〈陽關三疊〉，流傳至今。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-024",
+    "category": "接句",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「姑蘇城外寒山寺」的下一句是？",
+    "options": [
+      "夜半鐘聲到客船",
+      "江楓漁火對愁眠",
+      "煙籠寒水月籠沙",
+      "月落烏啼霜滿天"
+    ],
+    "answer": 0,
+    "explanation": "出自張繼〈楓橋夜泊〉：姑蘇城外寒山寺，夜半鐘聲到客船。寫旅人夜泊的愁思。",
+    "fun_fact": "「姑蘇」就是今天的蘇州，寒山寺因這首詩而名揚天下。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞",
+    "excl": "fengqiao"
+  },
+  {
+    "id": "po-025",
+    "category": "接句",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「山重水複疑無路」的下一句是？",
+    "options": [
+      "柳暗花明又一村",
+      "衣冠簡樸古風存",
+      "豐年留客足雞豚",
+      "行到水窮處"
+    ],
+    "answer": 0,
+    "explanation": "出自陸游〈遊山西村〉：山重水複疑無路，柳暗花明又一村。常用來比喻困境中出現轉機。",
+    "fun_fact": "詩中的「山西村」位在陸游的家鄉浙江紹興一帶，不是山西省。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-026",
+    "category": "接句",
+    "difficulty": 3,
+    "type": "choice",
+    "question": "辛棄疾〈破陣子〉「醉裡挑燈看劍」的下一句是？",
+    "options": [
+      "氣吞萬里如虎",
+      "沙場秋點兵",
+      "可憐白髮生",
+      "夢回吹角連營"
+    ],
+    "answer": 3,
+    "explanation": "出自辛棄疾〈破陣子・為陳同甫賦壯詞以寄之〉：醉裡挑燈看劍，夢回吹角連營。抒發報國壯志。",
+    "fun_fact": "詞中「馬作的盧飛快」的「的盧」，正是三國時劉備騎過的名馬。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-027",
+    "category": "接句",
+    "difficulty": 1,
+    "type": "order",
+    "question": "請依正確順序排出李白〈贈汪倫〉的四句：",
+    "options": [
+      "不及汪倫送我情",
+      "桃花潭水深千尺",
+      "忽聞岸上踏歌聲",
+      "李白乘舟將欲行"
+    ],
+    "answer": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "explanation": "李白〈贈汪倫〉：李白乘舟將欲行，忽聞岸上踏歌聲。桃花潭水深千尺，不及汪倫送我情。",
+    "fun_fact": "桃花潭位在今天的安徽涇縣。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-028",
+    "category": "接句",
+    "difficulty": 3,
+    "type": "order",
+    "question": "請依正確順序排出王翰〈涼州詞〉的四句：",
+    "options": [
+      "欲飲琵琶馬上催",
+      "葡萄美酒夜光杯",
+      "古來征戰幾人回",
+      "醉臥沙場君莫笑"
+    ],
+    "answer": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "explanation": "王翰〈涼州詞〉：葡萄美酒夜光杯，欲飲琵琶馬上催。醉臥沙場君莫笑，古來征戰幾人回？",
+    "fun_fact": "「涼州詞」其實是曲調名，王之渙也寫過同題的「羌笛何須怨楊柳」。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-029",
+    "category": "作者",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "「飛流直下三千尺，疑是銀河落九天」的作者是？",
+    "options": [
+      "李白",
+      "白居易",
+      "杜甫",
+      "王維"
+    ],
+    "answer": 0,
+    "explanation": "出自李白〈望廬山瀑布〉，以誇張手法寫瀑布的氣勢。",
+    "fun_fact": "首句「日照香爐生紫煙」的「香爐」，指的是廬山的香爐峰。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-030",
+    "category": "作者",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "「國破山河在，城春草木深」的作者是？",
+    "options": [
+      "杜牧",
+      "李白",
+      "陸游",
+      "杜甫"
+    ],
+    "answer": 3,
+    "explanation": "出自杜甫〈春望〉，寫安史之亂時長安殘破的景象。",
+    "fun_fact": "同一首詩的「烽火連三月，家書抵萬金」也是千古名句。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-031",
+    "category": "作者",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "「天生我材必有用，千金散盡還復來」是李白的詩句。",
+    "options": [
+      "對",
+      "錯"
+    ],
+    "answer": 0,
+    "explanation": "出自李白〈將進酒〉，展現他豪放自信的個性。",
+    "fun_fact": "「將進酒」的「將」讀作「ㄑㄧㄤ」，是「請」的意思。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-032",
+    "category": "作者",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「尋尋覓覓，冷冷清清，淒淒慘慘戚戚」是哪位詞人的作品？",
+    "options": [
+      "辛棄疾",
+      "李清照",
+      "蘇軾",
+      "柳永"
+    ],
+    "answer": 1,
+    "explanation": "出自李清照〈聲聲慢〉，寫國破家亡、晚年孤苦的愁緒。",
+    "fun_fact": "開頭一口氣連用了十四個疊字，歷來被視為神來之筆。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-033",
+    "category": "作者",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「但使龍城飛將在，不教胡馬度陰山」的作者是？",
+    "options": [
+      "王之渙",
+      "岑參",
+      "高適",
+      "王昌齡"
+    ],
+    "answer": 3,
+    "explanation": "出自王昌齡〈出塞〉，「飛將」一般認為指漢代名將李廣。（「龍城」為通行本寫法，清人閻若璩主張應作「盧城」。）",
+    "fun_fact": "據明代王世貞《藝苑卮言》記載，李攀龍認為唐人絕句應以這首「秦時明月漢時關」為壓卷之作。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-034",
+    "category": "作者",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「王師北定中原日，家祭無忘告乃翁」的作者是？",
+    "options": [
+      "岳飛",
+      "辛棄疾",
+      "文天祥",
+      "陸游"
+    ],
+    "answer": 3,
+    "explanation": "出自陸游〈示兒〉，是他臨終前寫給兒子的詩，至死不忘收復中原。",
+    "fun_fact": "陸游現存詩作九千多首，是存詩最多的古代詩人之一。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-035",
+    "category": "作者",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「停車坐愛楓林晚，霜葉紅於二月花」出自哪一首詩？",
+    "options": [
+      "山行",
+      "楓橋夜泊",
+      "江雪",
+      "秋夕"
+    ],
+    "answer": 0,
+    "explanation": "出自杜牧〈山行〉，描寫秋天山中楓葉比春花還紅豔。",
+    "fun_fact": "句中的「坐」不是坐下，而是「因為」的意思。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-036",
+    "category": "作者",
+    "difficulty": 3,
+    "type": "choice",
+    "question": "「身無彩鳳雙飛翼，心有靈犀一點通」的作者是？",
+    "options": [
+      "李賀",
+      "溫庭筠",
+      "杜牧",
+      "李商隱"
+    ],
+    "answer": 3,
+    "explanation": "出自李商隱〈無題〉（昨夜星辰昨夜風），寫戀人心意相通。",
+    "fun_fact": "李商隱寫了許多以〈無題〉為名的詩，詩意隱晦，至今仍眾說紛紜。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-037",
+    "category": "作者",
+    "difficulty": 3,
+    "type": "choice",
+    "question": "「楊柳岸，曉風殘月」出自哪位詞人的作品？",
+    "options": [
+      "柳永",
+      "秦觀",
+      "李清照",
+      "晏殊"
+    ],
+    "answer": 0,
+    "explanation": "出自柳永〈雨霖鈴〉：今宵酒醒何處？楊柳岸，曉風殘月。寫離別的淒涼。",
+    "fun_fact": "柳永的詞流行到「凡有井水飲處，即能歌柳詞」。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-038",
+    "category": "作者",
+    "difficulty": 3,
+    "type": "choice",
+    "question": "「老驥伏櫪，志在千里」的作者是？",
+    "options": [
+      "劉備",
+      "曹植",
+      "曹操",
+      "諸葛亮"
+    ],
+    "answer": 2,
+    "explanation": "出自曹操〈龜雖壽〉：老驥伏櫪，志在千里；烈士暮年，壯心不已。",
+    "fun_fact": "「驥」是千里馬，「櫪」是馬槽，比喻年老仍懷壯志。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-039",
+    "category": "情境",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "王安石〈元日〉「爆竹聲中一歲除，春風送暖入屠蘇」描寫的是哪個節日？",
+    "options": [
+      "清明節",
+      "端午節",
+      "春節",
+      "元宵節"
+    ],
+    "answer": 2,
+    "explanation": "「元日」就是農曆正月初一，詩中寫放爆竹、喝屠蘇酒的過年景象。",
+    "fun_fact": "詩末「總把新桃換舊符」的「桃符」，就是春聯的前身。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-040",
+    "category": "情境",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "楊萬里「接天蓮葉無窮碧，映日荷花別樣紅」描寫的是哪個季節？",
+    "options": [
+      "冬天",
+      "春天",
+      "秋天",
+      "夏天"
+    ],
+    "answer": 3,
+    "explanation": "出自楊萬里〈曉出淨慈寺送林子方〉，寫農曆六月西湖荷花盛開的景色。",
+    "fun_fact": "前兩句是「畢竟西湖六月中，風光不與四時同」。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-041",
+    "category": "情境",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "杜甫「好雨知時節，當春乃發生」描寫的是什麼？",
+    "options": [
+      "秋霜",
+      "夏日雷陣雨",
+      "春雨",
+      "冬雪"
+    ],
+    "answer": 2,
+    "explanation": "出自杜甫〈春夜喜雨〉，讚美春雨適時而來、滋潤萬物。",
+    "fun_fact": "同一首詩的「隨風潛入夜，潤物細無聲」也常被用來形容默默付出。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-042",
+    "category": "情境",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "秦觀「金風玉露一相逢，便勝卻人間無數」描寫的是哪個節日？",
+    "options": [
+      "元宵節",
+      "中秋節",
+      "重陽節",
+      "七夕"
+    ],
+    "answer": 3,
+    "explanation": "出自秦觀〈鵲橋仙〉，寫牛郎織女七夕相會。",
+    "fun_fact": "同一首詞的結尾「兩情若是久長時，又豈在朝朝暮暮」是著名的愛情名句。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-043",
+    "category": "情境",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "辛棄疾「東風夜放花千樹，更吹落、星如雨」描寫的是哪個節日？",
+    "options": [
+      "元宵節",
+      "中秋節",
+      "春節",
+      "端午節"
+    ],
+    "answer": 0,
+    "explanation": "出自辛棄疾〈青玉案・元夕〉，「元夕」就是元宵夜，詞中描寫滿城花燈。",
+    "fun_fact": "同一首詞的「燈火闌珊處」，「闌珊」是燈火稀落的意思。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-044",
+    "category": "情境",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "岑參「北風捲地白草折，胡天八月即飛雪」描寫的是哪種地方？",
+    "options": [
+      "江南水鄉",
+      "東南海濱",
+      "西北邊塞",
+      "京城宮殿"
+    ],
+    "answer": 2,
+    "explanation": "出自岑參〈白雪歌送武判官歸京〉，寫邊塞農曆八月就下雪的奇寒。",
+    "fun_fact": "同一首詩「忽如一夜春風來，千樹萬樹梨花開」是把雪比作梨花。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-045",
+    "category": "情境",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "李白〈月下獨酌〉「舉杯邀明月，對影成三人」主要表達什麼心情？",
+    "options": [
+      "戰爭悲憤",
+      "孤獨寂寞",
+      "離別不捨",
+      "思念家鄉"
+    ],
+    "answer": 1,
+    "explanation": "前兩句是「花間一壺酒，獨酌無相親」，只能邀月亮和影子作伴，寫出詩人的孤獨。",
+    "fun_fact": "〈月下獨酌〉共有四首，這是其中第一首。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-046",
+    "category": "情境",
+    "difficulty": 3,
+    "type": "choice",
+    "question": "《詩經》〈蒹葭〉「蒹葭蒼蒼，白露為霜」描寫的是哪個季節？",
+    "options": [
+      "秋天",
+      "冬天",
+      "春天",
+      "夏天"
+    ],
+    "answer": 0,
+    "explanation": "出自《詩經・秦風・蒹葭》，露水凝結成霜，是深秋景象。",
+    "fun_fact": "「蒹葭」是蘆荻、蘆葦一類的水草。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-047",
+    "category": "冷知識",
+    "difficulty": 3,
+    "type": "choice",
+    "question": "「青蓮居士」是哪一位詩人的別號？",
+    "options": [
+      "杜甫",
+      "白居易",
+      "王維",
+      "李白"
+    ],
+    "answer": 3,
+    "explanation": "李白自號青蓮居士，由來有兩說：一說取自佛典中象徵清淨的青蓮花（他曾在詩中自比維摩詰）；另一說與他少年時居住的四川清廉鄉（今江油市青蓮鎮）有關。",
+    "fun_fact": "白居易號香山居士，杜甫自稱少陵野老。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-048",
+    "category": "冷知識",
+    "difficulty": 3,
+    "type": "choice",
+    "question": "成語「青梅竹馬」出自哪一位詩人的作品？",
+    "options": [
+      "白居易",
+      "李白",
+      "王維",
+      "杜甫"
+    ],
+    "answer": 1,
+    "explanation": "出自李白〈長干行〉：郎騎竹馬來，遶床弄青梅。形容男女童年時天真的情誼。",
+    "fun_fact": "同一首詩的「同居長干里，兩小無嫌猜」也衍生出成語「兩小無猜」。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-049",
+    "category": "冷知識",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「春蠶到死絲方盡，蠟炬成灰淚始乾」原本是一首歌頌老師無私奉獻的詩。",
+    "options": [
+      "對",
+      "錯"
+    ],
+    "answer": 1,
+    "explanation": "出自李商隱〈無題〉（相見時難別亦難），原本是表達堅貞不渝的愛情。",
+    "fun_fact": "後人才借用這兩句來比喻老師的奉獻。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-050",
+    "category": "冷知識",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "宋詞原本是可以配合音樂演唱的歌詞。",
+    "options": [
+      "對",
+      "錯"
+    ],
+    "answer": 0,
+    "explanation": "詞起源於隋唐的曲子詞，依曲調填寫，所以作詞又叫「填詞」。",
+    "fun_fact": "〈水調歌頭〉、〈念奴嬌〉這類「詞牌」其實是曲調名，不是題目。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-051",
+    "category": "冷知識",
+    "difficulty": 2,
+    "type": "order",
+    "question": "請依年代先後排出這些文人：",
+    "options": [
+      "馬致遠",
+      "曹植",
+      "辛棄疾",
+      "王昌齡"
+    ],
+    "answer": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "explanation": "曹植（三國魏）→ 王昌齡（唐）→ 辛棄疾（南宋）→ 馬致遠（元）。",
+    "fun_fact": "馬致遠的〈天淨沙・秋思〉被譽為「秋思之祖」。",
+    "topic": "human",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-052",
+    "topic": "human",
+    "category": "文言文名篇",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "「先天下之憂而憂，後天下之樂而樂」出自哪一篇文章？",
+    "options": [
+      "出師表",
+      "醉翁亭記",
+      "岳陽樓記",
+      "桃花源記"
+    ],
+    "answer": 2,
+    "explanation": "出自北宋范仲淹〈岳陽樓記〉，表達士人以天下為己任的胸襟。",
+    "fun_fact": "范仲淹寫這篇文章時人並不在岳陽，是應好友滕子京之請、看著寄來的圖畫寫成的。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-053",
+    "topic": "human",
+    "category": "書法文房",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "傳統所說的「文房四寶」是指哪四樣東西？",
+    "options": [
+      "筆、墨、紙、硯",
+      "琴、棋、書、畫",
+      "詩、書、禮、樂",
+      "梅、蘭、竹、菊"
+    ],
+    "answer": 0,
+    "explanation": "文房四寶是書房中最基本的四種用具：毛筆、墨、紙、硯台。",
+    "fun_fact": "文人講究「湖筆、徽墨、宣紙、端硯」，各自來自不同的名產地。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-054",
+    "topic": "human",
+    "category": "傳統節慶",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "端午節吃粽子、划龍舟，最普遍的說法是為了紀念哪一位人物？",
+    "options": [
+      "介之推",
+      "屈原",
+      "伍子胥",
+      "文天祥"
+    ],
+    "answer": 1,
+    "explanation": "相傳戰國楚國詩人屈原於農曆五月五日投汨羅江，百姓划船打撈、投粽入江，形成端午習俗。",
+    "fun_fact": "介之推的故事對應的是另一個節日——寒食節。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-055",
+    "topic": "human",
+    "category": "文言文名篇",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "描寫漁人誤入世外桃源的〈桃花源記〉，作者是誰？",
+    "options": [
+      "陶淵明",
+      "王羲之",
+      "柳宗元",
+      "歐陽脩"
+    ],
+    "answer": 0,
+    "explanation": "〈桃花源記〉是東晉陶淵明的作品，描繪一個沒有戰亂、與世隔絕的理想社會。",
+    "fun_fact": "「世外桃源」「豁然開朗」這兩個常用詞，都是從這篇文章來的。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-056",
+    "topic": "human",
+    "category": "四書五經",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "「學而時習之，不亦說乎」出自下列哪一部經典？",
+    "options": [
+      "《孟子》",
+      "《大學》",
+      "《論語》",
+      "《中庸》"
+    ],
+    "answer": 2,
+    "explanation": "這是《論語・學而》的開篇第一章，記錄孔子的言論。",
+    "fun_fact": "句中的「說」要讀作「ㄩㄝˋ」，同「悅」，是高興的意思。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-057",
+    "topic": "human",
+    "category": "二十四節氣",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "在北半球，一年當中白天最長、黑夜最短的節氣是？",
+    "options": [
+      "冬至",
+      "夏至",
+      "春分",
+      "立夏"
+    ],
+    "answer": 1,
+    "explanation": "夏至這天太陽直射北回歸線，北半球白晝最長；冬至則相反，是白晝最短的一天。",
+    "fun_fact": "台灣嘉義、花蓮一帶有北回歸線標誌，夏至正午時分幾乎看不到影子。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-058",
+    "topic": "human",
+    "category": "成語典故",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "成語「破釜沉舟」講的是哪一位人物的故事？",
+    "options": [
+      "韓信",
+      "勾踐",
+      "劉邦",
+      "項羽"
+    ],
+    "answer": 3,
+    "explanation": "項羽在鉅鹿之戰渡河後砸破鍋子、鑿沉船隻，斷絕退路以示決一死戰。",
+    "fun_fact": "勾踐的故事對應的是另一個成語「臥薪嘗膽」。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-059",
+    "topic": "human",
+    "category": "文言文名篇",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "「臣本布衣，躬耕於南陽」出自〈出師表〉，這篇文章的作者是？",
+    "options": [
+      "曹操",
+      "周瑜",
+      "司馬懿",
+      "諸葛亮"
+    ],
+    "answer": 3,
+    "explanation": "〈出師表〉是諸葛亮北伐前上呈蜀漢後主劉禪的奏章。",
+    "fun_fact": "文中「鞠躬盡瘁」後來與「死而後已」連用，成為形容盡忠職守的成語。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-060",
+    "topic": "human",
+    "category": "文言文名篇",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「醉翁之意不在酒，在乎山水之間也」出自〈醉翁亭記〉，作者是誰？",
+    "options": [
+      "蘇軾",
+      "王安石",
+      "范仲淹",
+      "歐陽脩"
+    ],
+    "answer": 3,
+    "explanation": "〈醉翁亭記〉是歐陽脩貶官滁州時所作，「醉翁」正是他的自號。",
+    "fun_fact": "歐陽脩晚年又自號「六一居士」，指藏書一萬卷、金石一千卷、琴一張、棋一局、酒一壺，加上他自己一個老翁。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-061",
+    "topic": "human",
+    "category": "文言文名篇",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「山不在高，有仙則名；水不在深，有龍則靈」出自哪一篇？",
+    "options": [
+      "愛蓮說",
+      "陋室銘",
+      "師說",
+      "阿房宮賦"
+    ],
+    "answer": 1,
+    "explanation": "出自唐代劉禹錫〈陋室銘〉，全篇藉簡陋居室表明主人品德高潔。",
+    "fun_fact": "文章最後一句「孔子云：何陋之有」，是引用《論語》來收尾。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-062",
+    "topic": "human",
+    "category": "文言文名篇",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「師者，所以傳道、受業、解惑也」出自〈師說〉，作者是唐宋八大家中的哪一位？",
+    "options": [
+      "柳宗元",
+      "韓愈",
+      "蘇洵",
+      "曾鞏"
+    ],
+    "answer": 1,
+    "explanation": "〈師說〉是韓愈為勉勵學生李蟠而作，強調從師問學的重要。",
+    "fun_fact": "文中「弟子不必不如師，師不必賢於弟子」，是很早就出現的教學相長觀念。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-063",
+    "topic": "human",
+    "category": "成語典故",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "農夫守著樹樁等兔子撞上來——成語「守株待兔」的寓言出自哪一部先秦典籍？",
+    "options": [
+      "《莊子》",
+      "《孟子》",
+      "《韓非子》",
+      "《左傳》"
+    ],
+    "answer": 2,
+    "explanation": "出自《韓非子・五蠹》，韓非用這個故事諷刺一味守舊、不知變通的人。",
+    "fun_fact": "韓非是法家代表人物，主張治國要因時制宜，不能死守古法。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-064",
+    "topic": "human",
+    "category": "四書五經",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「四書」除了《論語》和《孟子》，還包括哪兩部？",
+    "options": [
+      "《大學》、《中庸》",
+      "《詩經》、《尚書》",
+      "《荀子》、《墨子》",
+      "《易經》、《春秋》"
+    ],
+    "answer": 0,
+    "explanation": "四書指《大學》、《中庸》、《論語》、《孟子》，由南宋朱熹合編並作注。",
+    "fun_fact": "《大學》和《中庸》原本是《禮記》中的兩篇，被朱熹抽出來單獨成書。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-065",
+    "topic": "human",
+    "category": "二十四節氣",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "二十四節氣中，緊接在「清明」之後的節氣是？",
+    "options": [
+      "立夏",
+      "小滿",
+      "穀雨",
+      "芒種"
+    ],
+    "answer": 2,
+    "explanation": "春季六個節氣依序是立春、雨水、驚蟄、春分、清明、穀雨，穀雨之後才進入立夏。",
+    "fun_fact": "「穀雨」得名於此時雨水增多、有利穀物生長，台灣茶農也講究採「雨前茶」。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-066",
+    "topic": "human",
+    "category": "對聯常識",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "依傳統貼春聯的方式，面對大門時，上聯應該貼在哪裡？",
+    "options": [
+      "面對大門的右邊",
+      "面對大門的左邊",
+      "門楣的正中央",
+      "門框的最下方"
+    ],
+    "answer": 0,
+    "explanation": "傳統橫批由右至左書寫，因此上聯貼在面對大門的右手邊，下聯在左。（若橫批改為由左至右書寫，則左右相反。）",
+    "fun_fact": "分辨上下聯還有一個訣竅：上聯最後一字多為仄聲，下聯最後一字多為平聲。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-067",
+    "topic": "human",
+    "category": "書法文房",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "被譽為「天下第一行書」的〈蘭亭集序〉，出自哪位書法家之手？",
+    "options": [
+      "顏真卿",
+      "王羲之",
+      "柳公權",
+      "歐陽詢"
+    ],
+    "answer": 1,
+    "explanation": "〈蘭亭集序〉是東晉王羲之所書，他也被後世尊稱為「書聖」。",
+    "fun_fact": "相傳〈蘭亭集序〉的真跡被唐太宗帶進了陵墓，今天看到的都是摹本。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-068",
+    "topic": "human",
+    "category": "元曲戲劇",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "元代雜劇名作《竇娥冤》的作者是誰？",
+    "options": [
+      "王實甫",
+      "白樸",
+      "馬致遠",
+      "關漢卿"
+    ],
+    "answer": 3,
+    "explanation": "《竇娥冤》是關漢卿的代表作，寫竇娥蒙冤受刑、血濺白練、六月飛雪的故事。",
+    "fun_fact": "俗語「六月雪」用來形容天大的冤情，典故正是出自這齣戲。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-069",
+    "topic": "human",
+    "category": "諸子百家",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "主張「兼愛」、「非攻」，反對厚葬與奢侈的是先秦哪一家？",
+    "options": [
+      "儒家",
+      "道家",
+      "法家",
+      "墨家"
+    ],
+    "answer": 3,
+    "explanation": "墨子創立墨家，主張不分親疏地愛人（兼愛）、反對侵略戰爭（非攻），並提倡節用節葬。",
+    "fun_fact": "「墨守成規」原本是稱讚墨家守城技術高明，後來詞義才轉為貶義。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-070",
+    "topic": "human",
+    "category": "文言文名篇",
+    "difficulty": 3,
+    "type": "choice",
+    "question": "「寄蜉蝣於天地，渺滄海之一粟」出自哪一篇文章？",
+    "options": [
+      "赤壁賦",
+      "岳陽樓記",
+      "滕王閣序",
+      "阿房宮賦"
+    ],
+    "answer": 0,
+    "explanation": "出自蘇軾〈前赤壁賦〉，以蜉蝣、米粒形容人在天地間的渺小短暫。",
+    "fun_fact": "蘇軾遊的黃州赤壁（赤鼻磯），其實與三國赤壁之戰的戰場並非同一處。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-071",
+    "topic": "human",
+    "category": "成語典故",
+    "difficulty": 3,
+    "type": "choice",
+    "question": "成語「洛陽紙貴」是因為哪一部作品太受歡迎、大家爭相抄寫？",
+    "options": [
+      "左思〈三都賦〉",
+      "曹植〈洛神賦〉",
+      "班固〈兩都賦〉",
+      "張衡〈二京賦〉"
+    ],
+    "answer": 0,
+    "explanation": "據《晉書・左思傳》，左思〈三都賦〉問世後豪門競相傳抄，使得洛陽的紙價因此上漲。",
+    "fun_fact": "左思為了寫〈三都賦〉構思了十年，據說家中處處放著紙筆，想到一句就馬上記下來。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-072",
+    "topic": "human",
+    "category": "文人軼事",
+    "difficulty": 3,
+    "type": "choice",
+    "question": "為了「僧敲月下門」該用「推」還是「敲」而反覆斟酌，留下「推敲」典故的詩人是？",
+    "options": [
+      "孟郊",
+      "賈島",
+      "李賀",
+      "盧仝"
+    ],
+    "answer": 1,
+    "explanation": "相傳賈島騎驢苦思用字，衝撞了韓愈的儀仗，韓愈建議用「敲」字，後人便以「推敲」比喻斟酌字句。",
+    "fun_fact": "賈島與孟郊詩風都清冷瘦硬，蘇軾因此有「郊寒島瘦」的評語。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-073",
+    "topic": "human",
+    "category": "諸子百家",
+    "difficulty": 3,
+    "type": "choice",
+    "question": "與孟子「性善說」針鋒相對，主張「人之性惡」的先秦儒家思想家是？",
+    "options": [
+      "墨子",
+      "莊子",
+      "荀子",
+      "董仲舒"
+    ],
+    "answer": 2,
+    "explanation": "荀子在〈性惡〉篇主張人性本惡，必須靠後天的禮義教化與學習來矯正。",
+    "fun_fact": "「青出於藍而勝於藍」就出自荀子〈勸學〉，正好呼應他重視學習的立場。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-074",
+    "topic": "human",
+    "category": "二十四節氣",
+    "difficulty": 3,
+    "type": "choice",
+    "question": "二十四節氣是依據什麼來劃分的？",
+    "options": [
+      "月亮的圓缺週期",
+      "北斗七星的方位",
+      "太陽的週年位置",
+      "海水潮汐的漲落"
+    ],
+    "answer": 2,
+    "explanation": "節氣是依太陽在黃道上的位置（每十五度一個節氣）劃分，屬於陽曆的性質，所以對應的國曆日期每年幾乎固定。",
+    "fun_fact": "清明大多落在國曆四月四日或五日，冬至多在十二月二十一至二十三日之間，就是這個道理。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-075",
+    "topic": "human",
+    "category": "書法文房",
+    "difficulty": 3,
+    "type": "choice",
+    "question": "書畫家愛用、以耐久不蛀著稱的「宣紙」，原產地在哪一省？",
+    "options": [
+      "浙江",
+      "江蘇",
+      "湖南",
+      "安徽"
+    ],
+    "answer": 3,
+    "explanation": "宣紙因產於唐代宣州（今安徽宣城一帶，以涇縣最著名）而得名。",
+    "fun_fact": "宣紙有「紙壽千年」之稱，主要原料是青檀樹皮與稻草。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-076",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "「故人西辭黃鶴樓，煙花三月下揚州」的作者是？",
+    "options": [
+      "李白",
+      "崔顥",
+      "孟浩然",
+      "王維"
+    ],
+    "answer": 0,
+    "explanation": "這兩句出自李白〈送孟浩然之廣陵〉，是李白在黃鶴樓送別孟浩然時所寫。崔顥寫的是〈黃鶴樓〉本身，不是這首送別詩；孟浩然是被送的人，不是作者；王維沒有這首作品。",
+    "fun_fact": "下文「孤帆遠影碧空盡，惟見長江天際流」，全詩只寫景不寫情，離情卻全在江水裡。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-077",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「晴川歷歷漢陽樹，芳草萋萋鸚鵡洲」的作者是？",
+    "options": [
+      "李白",
+      "王之渙",
+      "祖詠",
+      "崔顥"
+    ],
+    "answer": 3,
+    "explanation": "出自崔顥〈黃鶴樓〉，是《唐詩三百首》七言律詩名篇。相傳李白登黃鶴樓見此詩而嘆服，因此李白並非作者；王之渙、祖詠都沒有寫黃鶴樓的詩。",
+    "fun_fact": "漢陽、鸚鵡洲都是黃鶴樓對岸的實景地名，至今仍在武漢。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-078",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「黃河遠上白雲間，一片孤城萬仞山」的作者是？",
+    "options": [
+      "王翰",
+      "王之渙",
+      "王昌齡",
+      "王建"
+    ],
+    "answer": 1,
+    "explanation": "這是王之渙〈出塞〉（一作〈涼州詞〉）的開頭，《唐詩三百首》題作〈出塞〉並注「又名《涼州詞》」。唐代另有王翰的〈涼州詞〉，寫的是「葡萄美酒夜光杯」那一首，同題而不同作者；王昌齡、王建都另有邊塞作品，不是這首。",
+    "fun_fact": "王之渙傳世的詩只有六首，卻靠〈登鸛雀樓〉和這首〈出塞〉名列唐代第一流。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞",
+    "excl": "chusai"
+  },
+  {
+    "id": "po-079",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "「明月松間照，清泉石上流」的作者是？",
+    "options": [
+      "孟浩然",
+      "韋應物",
+      "王維",
+      "劉長卿"
+    ],
+    "answer": 2,
+    "explanation": "出自王維〈山居秋暝〉。王維長於以畫入詩，這兩句是山水詩的典範。孟浩然、韋應物、劉長卿雖同屬山水田園一脈，但這首是王維的作品。",
+    "fun_fact": "蘇軾評王維「詩中有畫，畫中有詩」，講的正是這種寫法。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-080",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「獨憐幽草澗邊生，上有黃鸝深樹鳴」的作者是？",
+    "options": [
+      "柳宗元",
+      "劉長卿",
+      "王維",
+      "韋應物"
+    ],
+    "answer": 3,
+    "explanation": "出自韋應物〈滁州西澗〉，是他任滁州刺史時的作品；他後來官蘇州刺史，世稱「韋蘇州」。柳宗元、劉長卿、王維都另有山水之作，但這首與滁州有關，屬韋應物。",
+    "fun_fact": "這首詩的後兩句「春潮帶雨晚來急，野渡無人舟自橫」常被用來形容無人管束的自在。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞",
+    "excl": "chuzhou"
+  },
+  {
+    "id": "po-081",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「海上生明月，天涯共此時」的作者是？",
+    "options": [
+      "張若虛",
+      "張繼",
+      "張九齡",
+      "李白"
+    ],
+    "answer": 2,
+    "explanation": "出自張九齡〈望月懷遠〉。張若虛寫〈春江花月夜〉，其中是「海上明月共潮生」，字面相近但不是同一句；張繼以〈楓橋夜泊〉著名；李白寫月的名句另有多首。",
+    "fun_fact": "張九齡是唐玄宗開元年間的宰相，《唐詩三百首》開卷第一位作者就是他。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-082",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「前不見古人，後不見來者」的作者是？",
+    "options": [
+      "王勃",
+      "陳子昂",
+      "駱賓王",
+      "楊炯"
+    ],
+    "answer": 1,
+    "explanation": "出自陳子昂〈登幽州臺歌〉。王勃、駱賓王、楊炯是「初唐四傑」成員，風格與時代都和陳子昂這首蒼涼之作不同。",
+    "fun_fact": "陳子昂主張恢復「漢魏風骨」，反對六朝綺靡詩風，被視為唐詩革新的先聲。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-083",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「此情可待成追憶，只是當時已惘然」的作者是？",
+    "options": [
+      "杜牧",
+      "溫庭筠",
+      "李賀",
+      "李商隱"
+    ],
+    "answer": 3,
+    "explanation": "出自李商隱〈錦瑟〉的末二句。杜牧、溫庭筠同屬晚唐，李賀則早於他們，三人都沒有這首作品。",
+    "fun_fact": "〈錦瑟〉的主旨自宋代爭論至今，有悼亡、自傷、詠物等多種讀法。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-084",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「商女不知亡國恨，隔江猶唱後庭花」的作者是？",
+    "options": [
+      "李商隱",
+      "劉禹錫",
+      "白居易",
+      "杜牧"
+    ],
+    "answer": 3,
+    "explanation": "出自杜牧〈泊秦淮〉，借陳後主的亡國之曲諷刺晚唐的醉生夢死。李商隱、劉禹錫、白居易都寫過詠史諷諭之作，但這首是杜牧寫秦淮夜景。",
+    "fun_fact": "「後庭花」指〈玉樹後庭花〉，南朝陳後主所作，後世視為亡國之音。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-085",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「舊時王謝堂前燕，飛入尋常百姓家」的作者是？",
+    "options": [
+      "劉長卿",
+      "劉禹錫",
+      "元稹",
+      "柳宗元"
+    ],
+    "answer": 1,
+    "explanation": "出自劉禹錫〈烏衣巷〉，寫東晉王導、謝安兩大家族舊址的沒落。劉長卿、元稹、柳宗元都無此作；這首是劉禹錫〈金陵五題〉之一。",
+    "fun_fact": "烏衣巷在今南京，因東晉王謝子弟常穿黑衣而得名。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞",
+    "excl": "wuyi"
+  },
+  {
+    "id": "po-086",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「忽如一夜春風來，千樹萬樹梨花開」的作者是？",
+    "options": [
+      "高適",
+      "王昌齡",
+      "岑參",
+      "李益"
+    ],
+    "answer": 2,
+    "explanation": "出自岑參〈白雪歌送武判官歸京〉，用梨花比喻塞外大雪。高適同為邊塞詩代表但無此句；王昌齡以七絕見長；李益是中唐邊塞詩人，時代也晚於岑參。",
+    "fun_fact": "岑參兩度從軍西域，塞外的雪、風、沙都是他親眼所見。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-087",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 3,
+    "type": "choice",
+    "question": "「戰士軍前半死生，美人帳下猶歌舞」的作者是？",
+    "options": [
+      "岑參",
+      "王昌齡",
+      "高適",
+      "盧綸"
+    ],
+    "answer": 2,
+    "explanation": "出自高適〈燕歌行〉，以強烈對比批判將領的驕縱。岑參同為盛唐邊塞詩人，但〈燕歌行〉是高適的代表作；王昌齡、盧綸另有邊塞之作，非此篇。",
+    "fun_fact": "〈燕歌行〉是高適入選《唐詩三百首》樂府的唯一作品，也是唐代邊塞詩的代表作。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞",
+    "excl": "yange"
+  },
+  {
+    "id": "po-088",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「忽見陌頭楊柳色，悔教夫婿覓封侯」的作者是？",
+    "options": [
+      "王建",
+      "白居易",
+      "李益",
+      "王昌齡"
+    ],
+    "answer": 3,
+    "explanation": "出自王昌齡〈閨怨〉，寫少婦見柳色而悔送丈夫從軍。王建、白居易、李益都有閨怨題材作品，但這首七絕是王昌齡的名篇。",
+    "fun_fact": "全詩起句是「閨中少婦不知愁」，一個「悔」字把前面的「不知愁」整個翻轉過來。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-089",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「出師未捷身先死，長使英雄淚滿襟」的作者是？",
+    "options": [
+      "杜牧",
+      "李商隱",
+      "劉禹錫",
+      "杜甫"
+    ],
+    "answer": 3,
+    "explanation": "出自杜甫〈蜀相〉，是他在成都武侯祠憑弔諸葛亮之作。杜牧、李商隱、劉禹錫都寫過詠史詩，但〈蜀相〉出於杜甫寓居蜀中的時期。",
+    "fun_fact": "「三顧頻煩天下計，兩朝開濟老臣心」也是這首詩的名句。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-090",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "「同是天涯淪落人，相逢何必曾相識」的作者是？",
+    "options": [
+      "白居易",
+      "元稹",
+      "杜甫",
+      "劉禹錫"
+    ],
+    "answer": 0,
+    "explanation": "出自白居易〈琵琶行〉，他把被貶江州的自身遭遇和琵琶女的身世連在一起。元稹是他的至交，但〈琵琶行〉是白居易所作；杜甫、劉禹錫都無此篇。",
+    "fun_fact": "全詩末句「座中泣下誰最多，江州司馬青衫濕」，青衫是當時低階官員的服色。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-091",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「故人具雞黍，邀我至田家」的作者是？",
+    "options": [
+      "孟浩然",
+      "王維",
+      "白居易",
+      "柳宗元"
+    ],
+    "answer": 0,
+    "explanation": "出自孟浩然〈過故人莊〉，寫農家待客的樸素情味。王維同屬山水田園一脈，但這首是孟浩然的代表作；白居易、柳宗元都無此篇。",
+    "fun_fact": "「雞黍」是殺雞、煮黃米飯，唐代農家待客最實在的規格。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-092",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 3,
+    "type": "choice",
+    "question": "「寥落古行宮，宮花寂寞紅」的作者是？",
+    "options": [
+      "白居易",
+      "張祜",
+      "元稹",
+      "王建"
+    ],
+    "answer": 2,
+    "explanation": "出自元稹〈行宮〉，只用二十字寫盡宮人老去與王朝盛衰。白居易、張祜、王建都寫過宮怨宮詞，但這首五絕是元稹所作。",
+    "fun_fact": "後兩句「白頭宮女在，閒坐說玄宗」，說故事的人自己就是故事。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-093",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "「長風破浪會有時，直掛雲帆濟滄海」的作者是？",
+    "options": [
+      "李白",
+      "杜甫",
+      "高適",
+      "岑參"
+    ],
+    "answer": 0,
+    "explanation": "出自李白〈行路難〉其一，全詩在抑鬱之後以這兩句翻出豪氣。杜甫、高適、岑參均無此作。",
+    "fun_fact": "這兩句今天常被用在畢業典禮和勵志場合，原詩寫的卻是求官受挫。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-094",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 3,
+    "type": "choice",
+    "question": "「城上高樓接大荒，海天愁思正茫茫」的作者是？",
+    "options": [
+      "劉禹錫",
+      "柳宗元",
+      "韓愈",
+      "劉長卿"
+    ],
+    "answer": 1,
+    "explanation": "出自柳宗元〈登柳州城樓寄漳汀封連四州刺史〉，他被貶柳州時寫給同遭貶謫的四位友人。劉禹錫是同案被貶者之一，但這首是柳宗元寄出的；韓愈、劉長卿無此作。",
+    "fun_fact": "柳宗元最後病逝柳州，後人因此稱他「柳柳州」。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-095",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「嫦娥應悔偷靈藥，碧海青天夜夜心」的作者是？",
+    "options": [
+      "李商隱",
+      "李白",
+      "杜牧",
+      "溫庭筠"
+    ],
+    "answer": 0,
+    "explanation": "出自李商隱〈嫦娥〉，《唐詩三百首》收在七言絕句。李白詠月名句雖多，卻無此首；杜牧、溫庭筠也無這首詠嫦娥之作。",
+    "fun_fact": "詩中借嫦娥的孤寂寫人間的孤寂，是李商隱最常用的手法。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-096",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「獨坐幽篁裡，彈琴復長嘯」的作者是？",
+    "options": [
+      "孟浩然",
+      "李白",
+      "韋應物",
+      "王維"
+    ],
+    "answer": 3,
+    "explanation": "出自王維〈竹里館〉，是他輞川別業組詩之一。孟浩然、李白、韋應物都無此篇；「幽篁」指幽深的竹林，正是輞川的景物。",
+    "fun_fact": "〈竹里館〉全詩二十字，後兩句是「深林人不知，明月來相照」。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-097",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「正是江南好風景，落花時節又逢君」的作者是？",
+    "options": [
+      "白居易",
+      "杜甫",
+      "劉禹錫",
+      "韋應物"
+    ],
+    "answer": 1,
+    "explanation": "出自杜甫〈江南逢李龜年〉，寫他晚年在潭州偶遇開元年間的名樂師。白居易、劉禹錫、韋應物都無此作。",
+    "fun_fact": "李龜年是唐玄宗宮廷樂師，兩人重逢時盛唐已成追憶。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-098",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「抽刀斷水水更流，舉杯消愁愁更愁」的作者是？",
+    "options": [
+      "杜甫",
+      "李賀",
+      "白居易",
+      "李白"
+    ],
+    "answer": 3,
+    "explanation": "出自李白〈宣州謝朓樓餞別校書叔雲〉。杜甫、李賀、白居易皆無此句；詩中登的謝朓樓在宣州，是李白晚年漫遊之地。「消」一作「銷」，早期刻本多作「舉杯銷愁」。",
+    "fun_fact": "同一首詩的「俱懷逸興壯思飛，欲上青天攬明月」也常被單獨引用。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-099",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 3,
+    "type": "choice",
+    "question": "「綠蟻新醅酒，紅泥小火爐」的作者是？",
+    "options": [
+      "元稹",
+      "韋應物",
+      "白居易",
+      "孟浩然"
+    ],
+    "answer": 2,
+    "explanation": "出自白居易〈問劉十九〉，是邀友人雪天共飲的小詩。元稹、韋應物、孟浩然都無此作。",
+    "fun_fact": "「綠蟻」是新釀未濾的酒面浮渣，看起來像綠色的小螞蟻。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-100",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "「雲想衣裳花想容，春風拂檻露華濃」的作者是？",
+    "options": [
+      "李白",
+      "白居易",
+      "李商隱",
+      "杜牧"
+    ],
+    "answer": 0,
+    "explanation": "出自李白〈清平調〉其一，相傳是奉唐玄宗之命為楊貴妃所作。白居易寫楊貴妃的是〈長恨歌〉；李商隱、杜牧也各有詠史之作，但都不是這首。",
+    "fun_fact": "〈清平調〉共三首，當時由樂師譜曲在宮中演唱。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-101",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「露從今夜白，月是故鄉明」的作者是？",
+    "options": [
+      "李白",
+      "杜甫",
+      "王維",
+      "白居易"
+    ],
+    "answer": 1,
+    "explanation": "出自杜甫〈月夜憶舍弟〉，寫安史之亂中與兄弟離散的思念。李白、王維、白居易皆無此句；「露從今夜白」與白露節氣相應，正是杜甫寫作的時令。",
+    "fun_fact": "這首詩寫於秦州，當時杜甫的弟弟們散在河南、山東戰區，書信不通。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-102",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "賈島〈尋隱者不遇〉「松下問童子」的下一句是？",
+    "options": [
+      "返景入深林",
+      "波撼岳陽城",
+      "言師採藥去",
+      "寒梅著花未"
+    ],
+    "answer": 2,
+    "explanation": "〈尋隱者不遇〉第二句是「言師採藥去」，一問一答之間，隱者始終沒有出現。另三句分別出自王維〈鹿柴〉、孟浩然〈臨洞庭贈張丞相〉、王維〈雜詩〉，都不屬於這首詩。",
+    "fun_fact": "《唐詩三百首》把這首詩收在五言絕句、題為賈島作，另有一說作者是孫革，題作〈訪羊尊師〉。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-103",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「朱雀橋邊野草花」的下一句是？",
+    "options": [
+      "寒食東風御柳斜",
+      "二十四橋明月夜",
+      "烏衣巷口夕陽斜",
+      "芳草萋萋鸚鵡洲"
+    ],
+    "answer": 2,
+    "explanation": "出自劉禹錫〈烏衣巷〉，第二句是「烏衣巷口夕陽斜」。「寒食東風御柳斜」是韓翃〈寒食〉、「二十四橋明月夜」是杜牧〈寄揚州韓綽判官〉、「芳草萋萋鸚鵡洲」是崔顥〈黃鶴樓〉。",
+    "fun_fact": "朱雀橋與烏衣巷相鄰，一座橋、一條巷就把六朝的繁華寫完了。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞",
+    "excl": "wuyi"
+  },
+  {
+    "id": "po-104",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「君問歸期未有期」的下一句是？",
+    "options": [
+      "巴山夜雨漲秋池",
+      "夜泊秦淮近酒家",
+      "平明送客楚山孤",
+      "受降城外月如霜"
+    ],
+    "answer": 0,
+    "explanation": "出自李商隱〈夜雨寄北〉，第二句是「巴山夜雨漲秋池」。另三句分別出自杜牧〈泊秦淮〉、王昌齡〈芙蓉樓送辛漸〉、李益〈夜上受降城聞笛〉。",
+    "fun_fact": "全詩四句出現兩次「巴山夜雨」，是刻意的重複，不是失誤。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-105",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「相見時難別亦難」的下一句是？",
+    "options": [
+      "東風無力百花殘",
+      "碧海青天夜夜心",
+      "一片冰心在玉壺",
+      "海天愁思正茫茫"
+    ],
+    "answer": 0,
+    "explanation": "出自李商隱〈無題〉，第二句是「東風無力百花殘」。「碧海青天夜夜心」雖也是李商隱的句子，卻出自〈嫦娥〉；另兩句分別是王昌齡、柳宗元所作。",
+    "fun_fact": "李商隱以〈無題〉為篇名的詩有多首，歷來有愛情、干謁、政治等不同讀法。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-106",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "杜牧〈赤壁〉「東風不與周郎便」的下一句是？",
+    "options": [
+      "銅雀春深鎖二喬",
+      "隔江猶唱後庭花",
+      "長使英雄淚滿襟",
+      "千樹萬樹梨花開"
+    ],
+    "answer": 0,
+    "explanation": "〈赤壁〉末句是「銅雀春深鎖二喬」，用假設語氣翻轉赤壁之戰的結果。「隔江猶唱後庭花」同是杜牧之作，但出自〈泊秦淮〉；另兩句分屬杜甫〈蜀相〉與岑參〈白雪歌〉。",
+    "fun_fact": "銅雀臺是曹操所建，「二喬」指大喬、小喬，分別是孫策與周瑜之妻。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-107",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「銀燭秋光冷畫屏」的下一句是？",
+    "options": [
+      "美人帳下猶歌舞",
+      "玉人何處教吹簫",
+      "輕羅小扇撲流螢",
+      "上有黃鸝深樹鳴"
+    ],
+    "answer": 2,
+    "explanation": "出自杜牧〈秋夕〉，第二句是「輕羅小扇撲流螢」。「玉人何處教吹簫」同為杜牧所作，但出自〈寄揚州韓綽判官〉；另兩句分屬高適〈燕歌行〉與韋應物〈滁州西澗〉。",
+    "fun_fact": "深秋還拿著輕羅小扇，一個細節就寫出宮女被遺忘的處境。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞",
+    "excl": "yange"
+  },
+  {
+    "id": "po-108",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "王維〈鹿柴〉「空山不見人」的下一句是？",
+    "options": [
+      "日暮客愁新",
+      "坐看雲起時",
+      "但聞人語響",
+      "天涯共此時"
+    ],
+    "answer": 2,
+    "explanation": "〈鹿柴〉第二句是「但聞人語響」，先說不見人、再說聞人語，空山才顯得更空。「坐看雲起時」雖也是王維的句子，卻出自〈終南別業〉；另兩句分屬孟浩然〈宿建德江〉與張九齡〈望月懷遠〉。",
+    "fun_fact": "「鹿柴」的「柴」此處讀作ㄓㄞˋ，指用木柵圍起的地方。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-109",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "王維〈雜詩〉「君自故鄉來」的下一句是？",
+    "options": [
+      "妾住在橫塘",
+      "應知故鄉事",
+      "紅泥小火爐",
+      "江流石不轉"
+    ],
+    "answer": 1,
+    "explanation": "〈雜詩〉第二句是「應知故鄉事」，接著才問「寒梅著花未」。另三句分別出自崔顥〈長干行〉、白居易〈問劉十九〉、杜甫〈八陣圖〉。",
+    "fun_fact": "千里相逢只問一株梅花開了沒有，鄉愁反而更重。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-110",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "孟浩然〈宿建德江〉「移舟泊煙渚」的下一句是？",
+    "options": [
+      "但聞人語響",
+      "宮花寂寞紅",
+      "驅車登古原",
+      "日暮客愁新"
+    ],
+    "answer": 3,
+    "explanation": "〈宿建德江〉第二句是「日暮客愁新」，先寫舟泊、再點出客愁。另三句分別出自王維〈鹿柴〉、元稹〈行宮〉、李商隱〈登樂遊原〉。",
+    "fun_fact": "全詩末句「江清月近人」，把孤寂寫成一種溫柔。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-111",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 3,
+    "type": "choice",
+    "question": "杜甫〈八陣圖〉「功蓋三分國」的下一句是？",
+    "options": [
+      "名成八陣圖",
+      "清泉石上流",
+      "後不見來者",
+      "邀我至田家"
+    ],
+    "answer": 0,
+    "explanation": "〈八陣圖〉第二句是「名成八陣圖」，與首句形成「功」與「名」的對舉。另三句分別出自王維〈山居秋暝〉、陳子昂〈登幽州臺歌〉、孟浩然〈過故人莊〉。",
+    "fun_fact": "八陣圖相傳是諸葛亮在長江邊以石堆成的練兵遺跡。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-112",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "杜甫〈登高〉「風急天高猿嘯哀」的下一句是？",
+    "options": [
+      "煙花三月下揚州",
+      "渚清沙白鳥飛迴",
+      "芳草萋萋鸚鵡洲",
+      "一夜征人盡望鄉"
+    ],
+    "answer": 1,
+    "explanation": "〈登高〉第二句是「渚清沙白鳥飛迴」，與首句並列寫秋江景象。另三句分別出自李白〈送孟浩然之廣陵〉、崔顥〈黃鶴樓〉、李益〈夜上受降城聞笛〉。",
+    "fun_fact": "〈登高〉八句全部對仗，被視為唐人七律的極致。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-113",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「白日放歌須縱酒」的下一句是？",
+    "options": [
+      "青春作伴好還鄉",
+      "直掛雲帆濟滄海",
+      "春風不度玉門關",
+      "飛入尋常百姓家"
+    ],
+    "answer": 0,
+    "explanation": "出自杜甫〈聞官軍收河南河北〉，下一句是「青春作伴好還鄉」。另三句分別出自李白〈行路難〉、王之渙〈出塞〉、劉禹錫〈烏衣巷〉。",
+    "fun_fact": "這是杜甫詩中難得一見的狂喜之作，聽到叛亂將平就想立刻啟程回家。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞",
+    "excl": "wuyi"
+  },
+  {
+    "id": "po-114",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "王之渙〈出塞〉（一作〈涼州詞〉）「羌笛何須怨楊柳」的下一句是？",
+    "options": [
+      "一夜征人盡望鄉",
+      "春風不度玉門關",
+      "美人帳下猶歌舞",
+      "千樹萬樹梨花開"
+    ],
+    "answer": 1,
+    "explanation": "〈出塞〉末句是「春風不度玉門關」，用春風不到來寫邊地的荒遠。另三句分別出自李益〈夜上受降城聞笛〉、高適〈燕歌行〉、岑參〈白雪歌〉。",
+    "fun_fact": "〈折楊柳〉是唐代送別曲，所以羌笛吹楊柳等於吹離別。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞",
+    "excl": "chusai"
+  },
+  {
+    "id": "po-115",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "王昌齡〈芙蓉樓送辛漸〉「寒雨連江夜入吳」的下一句是？",
+    "options": [
+      "平明送客楚山孤",
+      "煙籠寒水月籠沙",
+      "巴山夜雨漲秋池",
+      "雙袖龍鍾淚不乾"
+    ],
+    "answer": 0,
+    "explanation": "〈芙蓉樓送辛漸〉第二句是「平明送客楚山孤」。另三句分別出自杜牧〈泊秦淮〉、李商隱〈夜雨寄北〉、岑參〈逢入京使〉。",
+    "fun_fact": "全詩末句「一片冰心在玉壺」，是王昌齡託友人向洛陽親友傳達的自白。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-116",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 3,
+    "type": "choice",
+    "question": "岑參〈逢入京使〉「故園東望路漫漫」的下一句是？",
+    "options": [
+      "落花時節又逢君",
+      "海天愁思正茫茫",
+      "雙袖龍鍾淚不乾",
+      "隔江猶唱後庭花"
+    ],
+    "answer": 2,
+    "explanation": "〈逢入京使〉第二句是「雙袖龍鍾淚不乾」，「龍鍾」形容淚濕浸潤的樣子。另三句分別出自杜甫〈江南逢李龜年〉、柳宗元〈登柳州城樓〉、杜牧〈泊秦淮〉。",
+    "fun_fact": "後兩句「馬上相逢無紙筆，憑君傳語報平安」，是唐代版的口頭簡訊。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-117",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "韋應物〈滁州西澗〉「春潮帶雨晚來急」的下一句是？",
+    "options": [
+      "野渡無人舟自橫",
+      "輕羅小扇撲流螢",
+      "不盡長江滾滾來",
+      "寒食東風御柳斜"
+    ],
+    "answer": 0,
+    "explanation": "〈滁州西澗〉末句是「野渡無人舟自橫」。另三句分別出自杜牧〈秋夕〉、杜甫〈登高〉、韓翃〈寒食〉。",
+    "fun_fact": "「舟自橫」三字常被引為一種無人干涉、各安其位的狀態。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞",
+    "excl": "chuzhou"
+  },
+  {
+    "id": "po-118",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "王維〈終南別業〉「行到水窮處」的下一句是？",
+    "options": [
+      "返景入深林",
+      "江清月近人",
+      "寒梅著花未",
+      "坐看雲起時"
+    ],
+    "answer": 3,
+    "explanation": "〈終南別業〉中「行到水窮處」的下一句是「坐看雲起時」。「返景入深林」與「寒梅著花未」同是王維的句子，卻分別出自〈鹿柴〉與〈雜詩〉；「江清月近人」是孟浩然〈宿建德江〉。",
+    "fun_fact": "「行到水窮處，坐看雲起時」常被用來說走到盡頭未必是絕路。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-119",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 3,
+    "type": "choice",
+    "question": "韓翃〈寒食〉「春城無處不飛花」的下一句是？",
+    "options": [
+      "寒食東風御柳斜",
+      "煙花三月下揚州",
+      "烏衣巷口夕陽斜",
+      "春風拂檻露華濃"
+    ],
+    "answer": 0,
+    "explanation": "〈寒食〉第二句是「寒食東風御柳斜」，「御柳」指宮苑中的柳樹。另三句分別出自李白〈送孟浩然之廣陵〉、劉禹錫〈烏衣巷〉、李白〈清平調〉。",
+    "fun_fact": "寒食節禁火，所以後兩句「日暮漢宮傳蠟燭」特別刺眼：禁火的日子只有宮裡有火。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞",
+    "excl": "wuyi"
+  },
+  {
+    "id": "po-120",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 3,
+    "type": "choice",
+    "question": "李益〈夜上受降城聞笛〉「不知何處吹蘆管」的下一句是？",
+    "options": [
+      "春風不度玉門關",
+      "一夜征人盡望鄉",
+      "夜半鐘聲到客船",
+      "無邊落木蕭蕭下"
+    ],
+    "answer": 1,
+    "explanation": "〈夜上受降城聞笛〉末句是「一夜征人盡望鄉」。另三句分別出自王之渙〈出塞〉、張繼〈楓橋夜泊〉、杜甫〈登高〉。",
+    "fun_fact": "一聲笛子讓全城戍卒同時回頭，是唐代邊塞詩裡最安靜的一種震動。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞",
+    "excl": "fengqiao"
+  },
+  {
+    "id": "po-121",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 3,
+    "type": "choice",
+    "question": "崔顥〈長干行〉「君家何處住」的下一句是？",
+    "options": [
+      "妾住在橫塘",
+      "應知故鄉事",
+      "日暮客愁新",
+      "紅泥小火爐"
+    ],
+    "answer": 0,
+    "explanation": "〈長干行〉其一第二句是「妾住在橫塘」，一問一答全用口語。另三句分別出自王維〈雜詩〉、孟浩然〈宿建德江〉、白居易〈問劉十九〉。",
+    "fun_fact": "橫塘在今南京南郊，長干里一帶是六朝以來的船家聚落。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-122",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "被後人稱為「詩佛」的唐代詩人是誰？",
+    "options": [
+      "王昌齡",
+      "孟浩然",
+      "王維",
+      "韋應物"
+    ],
+    "answer": 2,
+    "explanation": "王維晚年篤信佛教，詩中禪意濃厚，故稱「詩佛」。另外三位各有自己的稱號或專長，但都不是「詩佛」。",
+    "fun_fact": "王維字摩詰，「維摩詰」正是佛經中一位居士的名字。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞",
+    "excl": "nickname"
+  },
+  {
+    "id": "po-123",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "被後人稱為「詩鬼」的唐代詩人是誰？",
+    "options": [
+      "李商隱",
+      "李賀",
+      "李益",
+      "李頎"
+    ],
+    "answer": 1,
+    "explanation": "李賀詩風奇詭、多寫神鬼幽冥，又只活到二十七歲，因此有「詩鬼」之稱。李商隱、李益、李頎都沒有這個稱號。",
+    "fun_fact": "李賀的作品並未被選入《唐詩三百首》，蘅塘退士的選詩標準偏向平正。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-124",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "被白居易稱為「詩豪」的唐代詩人是誰？",
+    "options": [
+      "劉長卿",
+      "柳宗元",
+      "劉禹錫",
+      "韓愈"
+    ],
+    "answer": 2,
+    "explanation": "白居易在〈劉白唱和集解〉中稱劉禹錫為「詩豪」，讚他詩風豪健。劉長卿有「五言長城」之譽；柳宗元、韓愈各以文名與奇險詩風著稱，但「詩豪」專指劉禹錫。",
+    "fun_fact": "劉禹錫兩度被貶、前後二十餘年，詩裡卻幾乎沒有自憐。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-125",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "被稱為「七絕聖手」的唐代詩人是誰？",
+    "options": [
+      "王之渙",
+      "王維",
+      "王勃",
+      "王昌齡"
+    ],
+    "answer": 3,
+    "explanation": "王昌齡七言絕句數量多、格調高，後世稱「七絕聖手」。王之渙傳世詩極少；王維以山水詩見長；王勃屬初唐四傑，時代更早，三人都不是這個稱號的所指。",
+    "fun_fact": "王昌齡另有「詩家夫子」之稱，可見當時人對他的推重。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞",
+    "excl": "nickname"
+  },
+  {
+    "id": "po-126",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "晚年自號「香山居士」的唐代詩人是誰？",
+    "options": [
+      "元稹",
+      "杜牧",
+      "白居易",
+      "李商隱"
+    ],
+    "answer": 2,
+    "explanation": "白居易晚年居洛陽香山，自號「香山居士」。元稹、杜牧、李商隱各有自己的別號，都不是「香山居士」。",
+    "fun_fact": "白居易又有「詩魔」之稱，出自他自述作詩成癖的說法。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞",
+    "excl": "nickname"
+  },
+  {
+    "id": "po-127",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "晚唐並稱「小李杜」的是哪兩位詩人？",
+    "options": [
+      "李白與杜甫",
+      "李商隱與杜牧",
+      "李賀與杜牧",
+      "李商隱與溫庭筠"
+    ],
+    "answer": 1,
+    "explanation": "「小李杜」指晚唐的李商隱與杜牧，是相對於盛唐「李杜」而說。李白與杜甫就是那個被對照的「李杜」；李賀早於兩人；李商隱與溫庭筠雖同屬晚唐並以辭采著稱，卻不是「小李杜」。",
+    "fun_fact": "杜牧是西晉名將杜預之後，和杜甫同出京兆杜氏。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-128",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 3,
+    "type": "choice",
+    "question": "蘇軾說的「郊寒島瘦」，評的是哪兩位唐代詩人？",
+    "options": [
+      "孟浩然與賈島",
+      "孟郊與韓愈",
+      "孟浩然與王維",
+      "孟郊與賈島"
+    ],
+    "answer": 3,
+    "explanation": "蘇軾〈祭柳子玉文〉有「元輕白俗，郊寒島瘦」，「郊」指孟郊、「島」指賈島，兩人都是以苦吟著稱的中唐詩人。孟浩然是盛唐山水詩人，不在此評之內；韓愈雖提拔過孟郊，但不是「島」。",
+    "fun_fact": "同一句話的前半是「元輕白俗」，一併評了另外兩位詩人。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-129",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "「初唐四傑」中與楊炯、盧照鄰、駱賓王並列的是哪一位？",
+    "options": [
+      "王維",
+      "王之渙",
+      "王勃",
+      "王昌齡"
+    ],
+    "answer": 2,
+    "explanation": "初唐四傑是王勃、楊炯、盧照鄰、駱賓王。王維、王之渙、王昌齡都是盛唐詩人，時代比四傑晚了數十年。",
+    "fun_fact": "王勃二十餘歲就溺水而亡，〈滕王閣序〉是他南下途中所作。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-130",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 3,
+    "type": "choice",
+    "question": "最早稱李白為「謫仙人」的唐代詩人是誰？",
+    "options": [
+      "杜甫",
+      "賀知章",
+      "孟浩然",
+      "張九齡"
+    ],
+    "answer": 1,
+    "explanation": "李白初到長安時由賀知章引薦，賀知章讀其詩而驚呼「謫仙人」。杜甫寫過許多贈李白的詩但未首創此稱；孟浩然是李白的友人；張九齡則是更早的宰相詩人。",
+    "fun_fact": "賀知章與李白同列「飲中八仙」，杜甫〈飲中八仙歌〉裡兩人都在。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞",
+    "excl": "nickname"
+  },
+  {
+    "id": "po-131",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "與高適並稱「高岑」、同為盛唐邊塞詩代表的是誰？",
+    "options": [
+      "王昌齡",
+      "岑參",
+      "李益",
+      "王翰"
+    ],
+    "answer": 1,
+    "explanation": "「高岑」指高適與岑參，兩人都長期在邊塞幕府任職。王昌齡、王翰、李益也寫邊塞題材，但與高適並稱的是岑參。",
+    "fun_fact": "岑參去過安西、北庭，所寫的雪與風沙是唐代詩人中最具體的。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-132",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "與白居易共同推動「新樂府運動」、並稱「元白」的是誰？",
+    "options": [
+      "元結",
+      "韓愈",
+      "張籍",
+      "元稹"
+    ],
+    "answer": 3,
+    "explanation": "元稹與白居易共倡新樂府，主張詩歌反映時事，並稱「元白」。元結年代較早；韓愈領導的是古文運動；張籍雖寫樂府詩，但並稱「元白」的是元稹。",
+    "fun_fact": "元稹在大和五年（831）病逝，比白居易早十五年去世，白居易為他撰寫了墓誌銘。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-133",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "與王維並稱「王孟」、同屬山水田園詩派的是誰？",
+    "options": [
+      "韋應物",
+      "柳宗元",
+      "劉長卿",
+      "孟浩然"
+    ],
+    "answer": 3,
+    "explanation": "「王孟」指王維與孟浩然，是盛唐山水田園詩的兩大代表。韋應物、柳宗元常合稱「韋柳」，風格承接王孟但不在這個並稱裡；劉長卿以五言著稱。",
+    "fun_fact": "孟浩然一生大半隱居襄陽鹿門山，是唐代少數幾乎沒做過官的名詩人。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-134",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "與劉禹錫並稱「劉柳」的唐代詩人是誰？",
+    "options": [
+      "韓愈",
+      "劉長卿",
+      "元稹",
+      "柳宗元"
+    ],
+    "answer": 3,
+    "explanation": "柳宗元與劉禹錫同年進士、同因永貞革新被貶，詩文相互唱和，並稱「劉柳」。韓愈與柳宗元並稱的是古文上的「韓柳」；劉長卿、元稹都不在此並稱中。",
+    "fun_fact": "柳宗元死後，劉禹錫為他編定遺稿，並撫養其子。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞"
+  },
+  {
+    "id": "po-135",
+    "topic": "human",
+    "category": "古典詩詞",
+    "difficulty": 3,
+    "type": "choice",
+    "question": "唐代詩人李商隱的別號是什麼？",
+    "options": [
+      "樊川居士",
+      "玉溪生",
+      "香山居士",
+      "四明狂客"
+    ],
+    "answer": 1,
+    "explanation": "李商隱號玉溪生，又號樊南生。另外三個別號分別屬於另外三位唐代詩人，不是李商隱的號。",
+    "fun_fact": "李商隱的詩集《玉溪生詩集》就是以這個別號命名。",
+    "unit": "POEM",
+    "unit_name": "古典詩詞",
+    "region": "古典詩詞",
+    "excl": "nickname"
+  }
 ]

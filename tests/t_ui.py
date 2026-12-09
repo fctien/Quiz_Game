@@ -52,9 +52,14 @@ try:
         pg.fill("#tcode", CODE); pg.click("#tgo")
         pg.wait_for_selector('.cat', timeout=15000); pg.wait_for_timeout(600)
         names = [c.inner_text().replace("\n", " ") for c in pg.query_selector_all(".cat")]
-        check("解鎖後課程頁出現五個主題", len(names) == 5, names)
-        check("五個課程主題都在", all(k in " ".join(names)
-              for k in ("Python", "Deep Learning", "AI 導論", "VBA", "EMBA")), names)
+        # 題數會長、主題也會加（機器學習就是後來加的），所以不寫死數字,
+        # 改成「app.py 裡的課程主題有幾個,畫面就要有幾個」—— 漏一個才是真的壞了。
+        import pathlib as _pl, sys as _sys
+        _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent.parent))
+        import app as _A
+        want = [v["name"] for k, v in _A.TOPICS.items() if v.get("group") == "course"]
+        check(f"解鎖後課程頁出現 {len(want)} 個主題", len(names) == len(want), names)
+        check("每一個課程主題都在", all(k in " ".join(names) for k in want), (want, names))
         tabs = [t.inner_text().strip() for t in pg.query_selector_all("#grp button")]
         check("解鎖後分頁不再標需解鎖", not any("需解鎖" in t for t in tabs), tabs)
 

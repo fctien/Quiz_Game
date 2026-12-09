@@ -16,7 +16,7 @@
 <meta name="apple-mobile-web-app-title" content="脈衝 PULSE">
 <link rel="apple-touch-icon" href="/static/icons/icon-180.png">
 <link rel="icon" href="/static/icons/favicon.png" type="image/png">
-<link rel="stylesheet" href="/static/style.css?v=6.1">
+<link rel="stylesheet" href="/static/style.css?v=6.6">
 <script>
 /* 註冊 Service Worker：加到主畫面後可全螢幕開啟、載入更快 */
 if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
@@ -104,8 +104,49 @@ const local = {
       .filter(q => !q.expires || q.expires >= today)    // 過期題目自動下架
       .filter(q => !region || q.region === region)
       .filter(q => !unit || q.unit === unit);
-    pool.sort(() => Math.random() - .5);
-    const qs = pool.slice(0, 10).sort((a, b) => (a.difficulty || 2) - (b.difficulty || 2));
+    // 抽題以「抽題單位」為單位:同一個 chain 的題目綁成一組、整組出或整組不出,
+    // 組內順序照 chain_no,不可以被拆開(和伺服器版的 as_items 同一套規則)。
+    const singles = [], chains = new Map();
+    for (const q of pool){
+      if (q.chain){ if (!chains.has(q.chain)) chains.set(q.chain, []); chains.get(q.chain).push(q); }
+      else singles.push([q]);
+    }
+    for (const m of chains.values()) m.sort((a, b) => (a.chain_no || 0) - (b.chain_no || 0));
+    const items = singles.concat([...chains.values()]);
+    items.sort(() => Math.random() - .5);
+    // 互斥組(excl):正反向問同一件事、或解說會洩漏另一題答案的題目,一場最多出一題。
+    const qs = [], usedExcl = new Set();
+    for (const it of items){
+      if (qs.length + it.length > 10) continue;
+      const g = it.find(q => q.excl)?.excl;
+      if (g && usedExcl.has(g)) continue;
+      if (g) usedExcl.add(g);
+      qs.push(...it);
+      if (qs.length >= 10) break;
+    }
+    // 互斥是偏好不是硬規則:池子小到湊不滿題數時,寧可讓同組的題目同場出現,
+    // 也不要讓一局悄悄縮水(伺服器版 by_ratio 同一條規則)。
+    if (qs.length < 10){
+      const taken = new Set(qs.map(q => q.id));
+      for (const it of items){
+        if (it.some(q => taken.has(q.id))) continue;
+        if (qs.length + it.length > 10) continue;
+        qs.push(...it);
+        if (qs.length >= 10) break;
+      }
+    }
+    // 由易到難,但題組要整組連在一起,所以排序的對象是抽題單位而不是單題
+    const units = [];
+    for (let i = 0; i < qs.length; ){
+      const c = qs[i].chain;
+      if (!c){ units.push([qs[i]]); i++; continue; }
+      let j = i; while (j < qs.length && qs[j].chain === c) j++;
+      units.push(qs.slice(i, j)); i = j;
+    }
+    const uDiff = u => Math.min(3, Math.max(1, Math.round(
+      u.reduce((s, q) => s + (q.difficulty || 2), 0) / u.length)));
+    units.sort((a, b) => uDiff(a) - uDiff(b));
+    qs.length = 0; for (const u of units) qs.push(...u);
     this.g = {cat: category, qs, i: 0, shown: null, extra: 0, lives: LIVES, score: 0, streak: 0, best: 0,
               right: 0, answered: 0, over: false, submitted: false, powers: {fifty: true, skip: true, time: true}};
     return {session: 'local', total: qs.length, questions: qs, unit_name: qs[0]?.unit_name || ''};
@@ -228,7 +269,7 @@ async function home(){
       <li>答得越快分數越高；連中 3 題 ×1.5、連中 5 題 ×2</li>
       <li>每局各有一次道具：刪去兩個選項、跳過此題、加時 10 秒</li>
       <li>依正確率評級：滿格、高峰、躍升、穩定、起跳；留下代號就能登上脈衝榜</li>
-    </ul><p class="sub" style="font-size:.78rem;margin-top:10px">脈衝 PULSE v6.5</p></div></div>
+    </ul><p class="sub" style="font-size:.78rem;margin-top:10px">脈衝 PULSE v6.6</p></div></div>
     <div id="multi" class="mp-panel" ${mode === 'multi' ? '' : 'hidden'}>${LOCAL ? `
       <div class="mp-card"><h3>多人對戰</h3><p>多人同場搶答需要執行 Python 伺服器版（app.py），這個單機版只能單人闖關。</p></div>` : `
       <form class="mp-card" id="joinf"><h3>加入考坊</h3><p>輸入主持人畫面上的四位數房號</p>

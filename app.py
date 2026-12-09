@@ -86,7 +86,8 @@ COUNTS_MIN = 5                      # 一場最少 5 題,單元少於這個數�
 # 還沒有題目的單元不會出現在畫面上,補進來就會自動照這個順序排好。
 UNIT_ORDER = {
     "ai": [f"W{i}" for i in range(1, 17)] + ["MIX"],
-    "emba": ["MV", "AOI", "AIINTRO", "AGENTIC", "AIWAR", "USCN", "TWNOW"],
+    "emba": ["MV", "MVBASE", "MVSYS", "MVAPP", "AOI",
+             "AIINTRO", "AGENTIC", "AIWAR", "USCN", "TWNOW"],
     # 機器學習:單元就是 W14_機器學習方法 底下的 11 個方法資料夾,順序照資料夾編號
     "ml": ["KM", "DB", "KNN", "VQ", "REG", "DT", "SVM", "GMM", "HC", "LR", "MLP"],
 }
@@ -106,7 +107,10 @@ UNIT_NAMES = {
         "W16": "W16 主權 AI 與 AI 時代的你", "MIX": "綜合題組（跨週整合）",
     },
     "emba": {
-        "MV": "機器視覺檢測技術", "AOI": "AOI 案例分享", "AIINTRO": "AI 簡介",
+        "MV": "機器視覺檢測技術",
+        "MVBASE": "機器視覺基礎與人眼", "MVSYS": "系統架構與打光",
+        "MVAPP": "應用領域與未來發展",
+        "AOI": "AOI 案例分享", "AIINTRO": "AI 簡介",
         "AGENTIC": "Agentic AI", "AIWAR": "AI War",
         "USCN": "美中競賽", "TWNOW": "談台灣現狀與台灣病",
     },
@@ -259,6 +263,21 @@ def item_diff(item):
     return min(3, max(1, round(sum(q.get("difficulty", 2) for q in item) / len(item))))
 
 
+def item_excl(item):
+    """這個抽題單位所屬的「互斥組」。
+
+    同一組的題目一場最多出一題。用在兩種地方:正反向問同一件事(浙江→杭州 / 杭州→浙江),
+    以及一題的解說會洩漏另一題的答案(詩佛 / 七絕聖手)。題庫裡用 `excl` 欄位標同一個代號。
+    只在同一個抽題池內生效 —— 複選單元時各單元各自抽,跨單元的互斥不處理
+    (目前所有互斥組都在同一個單元內,夠用)。
+    """
+    for q in item:
+        g = q.get("excl")
+        if g:
+            return g
+    return None
+
+
 def flatten(items):
     """排好序的抽題單位攤平成一份考卷:由易到難,題組整組連在一起、組內順序不動"""
     out = []
@@ -285,17 +304,42 @@ def by_ratio(pool, n):
         want[d] += 1
 
     chosen, used = [], 0
+    seen_excl = set()                          # 已經用掉的互斥組,見 item_excl
     for d in (1, 2, 3):
         got = 0
         for it in buckets[d]:
             if got + len(it) > want[d]:
                 continue                       # 這一組放不進這一級剩下的名額,整組跳過
+            g = item_excl(it)
+            if g and g in seen_excl:
+                continue                       # 同一場已經出過同組的題,跳過
             chosen.append(it)
+            if g:
+                seen_excl.add(g)
             got += len(it)
             used += len(it)
             if got >= want[d]:
                 break
     # 有哪一級題目不夠,就從剩下的抽題單位補滿(一樣整組進出,不硬塞半組)
+    if used < n:
+        taken = {id(it) for it in chosen}
+        rest = [it for it in items if id(it) not in taken]
+        random.shuffle(rest)
+        for it in rest:
+            if used + len(it) > n:
+                continue
+            g = item_excl(it)
+            if g and g in seen_excl:
+                continue
+            chosen.append(it)
+            if g:
+                seen_excl.add(g)
+            used += len(it)
+            if used >= n:
+                break
+    # 互斥組是「偏好」不是「硬規則」。如果這個池子小到連題數都湊不滿(例如單元剛好 30 題、
+    # 老師又要考 30 題),那就寧可讓同組的題目同場出現,也不要讓一場 30 題悄悄縮水成 23 題。
+    # 少掉七題是老師看得見的損失,同場多一題正反問法只是少賺一點。
     if used < n:
         taken = {id(it) for it in chosen}
         rest = [it for it in items if id(it) not in taken]
