@@ -86,7 +86,7 @@ COUNTS_MIN = 5                      # 一場最少 5 題,單元少於這個數�
 # 還沒有題目的單元不會出現在畫面上,補進來就會自動照這個順序排好。
 UNIT_ORDER = {
     "ai": [f"W{i}" for i in range(1, 17)] + ["MIX"],
-    "emba": ["MV", "MVBASE", "MVSYS", "MVAPP", "AOI",
+    "emba": ["MV", "MVBASE", "MVSYS", "MVAPP", "MVOPS", "AOI",
              "AIINTRO", "AGENTIC", "AIWAR", "USCN", "TWNOW"],
     # 機器學習:單元就是 W14_機器學習方法 底下的 11 個方法資料夾,順序照資料夾編號
     "ml": ["KM", "DB", "KNN", "VQ", "REG", "DT", "SVM", "GMM", "HC", "LR", "MLP"],
@@ -109,7 +109,7 @@ UNIT_NAMES = {
     "emba": {
         "MV": "機器視覺檢測技術",
         "MVBASE": "機器視覺基礎與人眼", "MVSYS": "系統架構與打光",
-        "MVAPP": "應用領域與未來發展",
+        "MVAPP": "應用領域與未來發展", "MVOPS": "AOI 導入與驗收",
         "AOI": "AOI 案例分享", "AIINTRO": "AI 簡介",
         "AGENTIC": "Agentic AI", "AIWAR": "AI War",
         "USCN": "美中競賽", "TWNOW": "談台灣現狀與台灣病",

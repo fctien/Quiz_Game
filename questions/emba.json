@@ -15,7 +15,7 @@
       "打光、取像、運算、顯示"
     ],
     "answer": 0,
-    "explanation": "Measurement、Counting、Location、Decoding 是教材歸納的四大領域，其他應用多半是這四類的組合。",
+    "explanation": "Measurement、Counting、Location、Decoding 是機器視覺的四大領域，其他應用多半是這四類的組合。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -35,7 +35,7 @@
       "解開加密過的影像檔案"
     ],
     "answer": 2,
-    "explanation": "解碼泛指把影像上的編碼資訊讀成資料，包括 1D／2D 條碼；廣義上也常把印刷字元辨識（OCR）一併歸入這一類。教材電子產業的 OCR 與家電業的 1維／2維／QR 條碼辨識都是這類讀取應用的例子。",
+    "explanation": "解碼泛指把影像上的編碼資訊讀成資料，包括 1D／2D 條碼；廣義上也常把印刷字元辨識（OCR）一併歸入這一類。電子產業的 OCR 與家電業的 1維／2維／QR 條碼辨識都是這類讀取應用的例子。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -67,7 +67,7 @@
     "category": "機器視覺檢測技術",
     "difficulty": 2,
     "type": "choice",
-    "question": "教材把哪些項目歸在「Dimension（尺寸）」這一類？",
+    "question": "在機器視覺的檢測分類中，哪些項目屬於「Dimension（尺寸）」這一類？",
     "options": [
       "小孔、刮傷、污染、裂痕、磨損",
       "組裝正確性與異物",
@@ -87,7 +87,7 @@
     "category": "機器視覺檢測技術",
     "difficulty": 2,
     "type": "choice",
-    "question": "下列哪一組全部屬於教材所說的「表面瑕疵」？",
+    "question": "下列哪一組全部屬於機器視覺檢測中的「表面瑕疵」？",
     "options": [
       "長度、半徑、真圓度、位置",
       "小孔、刮傷、裂痕、磨損",
@@ -107,7 +107,7 @@
     "category": "機器視覺檢測技術",
     "difficulty": 1,
     "type": "choice",
-    "question": "教材舉了哪一個例子，說明「人力無法確實檢驗」？",
+    "question": "下列哪一項是「人力無法確實檢驗」的例子？",
     "options": [
       "外箱有沒有破損",
       "真圓度的 Go／No-Go 判定",
@@ -127,7 +127,7 @@
     "category": "機器視覺檢測技術",
     "difficulty": 2,
     "type": "choice",
-    "question": "依教材，下列何者**不是**適合導入機器視覺的時機？",
+    "question": "下列何者「不是」適合導入機器視覺的時機？",
     "options": [
       "產品太小、移動太快或數量太多",
       "檢驗環境危險，不適合人員靠近",
@@ -135,9 +135,10 @@
       "產品規格經常大幅變動、換線頻繁"
     ],
     "answer": 3,
-    "explanation": "教材在實踐步驟中特別提醒：要挑產品穩定成熟、換線變化較少、Spec 變異不可太大的對象。",
+    "explanation": "導入的實踐步驟中特別提醒：要挑產品穩定成熟、換線變化較少、Spec 變異不可太大的對象。",
     "fun_fact": "",
-    "region": "EMBA"
+    "region": "EMBA",
+    "excl": "newpart"
   },
   {
     "id": "emba-MV-08",
@@ -155,7 +156,7 @@
       "瓶內液位與異物檢測"
     ],
     "answer": 3,
-    "explanation": "教材另列了包裝印刷辨識、打印字形與零件編號的檢測與識別。",
+    "explanation": "這個產業另外還有包裝印刷辨識、打印字形與零件編號的檢測與識別。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -187,7 +188,7 @@
     "category": "機器視覺檢測技術",
     "difficulty": 2,
     "type": "choice",
-    "question": "教材強調檢測規範（Spec）應該怎麼訂？",
+    "question": "導入 AOI 時，檢測規範（Spec）應該怎麼訂？",
     "options": [
       "直接沿用現行的 QA 規格，不必另訂",
       "以 AOI 的量測能力與變異訂定，不照搬 QA 規格",
@@ -207,7 +208,7 @@
     "category": "機器視覺檢測技術",
     "difficulty": 2,
     "type": "choice",
-    "question": "教材列出的機器視覺三大效益是什麼？",
+    "question": "機器視覺的三大效益是什麼？",
     "options": [
       "成本、時效、效能三項",
       "省電、省空間、省材料",
@@ -228,7 +229,7 @@
     "category": "機器視覺檢測技術",
     "difficulty": 1,
     "type": "choice",
-    "question": "教材把導入機器視覺的目標寫成哪一句話？",
+    "question": "導入機器視覺的目標，是下列哪一句話？",
     "options": [
       "用視覺完全取代現場作業員",
       "用視覺達成零缺陷的產品良率",
@@ -238,7 +239,8 @@
     "answer": 2,
     "explanation": "原文是 Vision to check Quality → trace causes，檢測只是手段，找出問題根源才是目的。",
     "fun_fact": "",
-    "region": "EMBA"
+    "region": "EMBA",
+    "excl": "qualitybuilt"
   },
   {
     "id": "emba-MV-13",
@@ -248,7 +250,7 @@
     "category": "機器視覺檢測技術",
     "difficulty": 2,
     "type": "choice",
-    "question": "教材提到導入時的「合作」指的是什麼？",
+    "question": "導入機器視覺時所強調的「合作」，指的是什麼？",
     "options": [
       "不同產線班別之間的輪值合作",
       "使用者與 AOI 設備商的團隊合作",
@@ -268,7 +270,7 @@
     "category": "機器視覺檢測技術",
     "difficulty": 2,
     "type": "choice",
-    "question": "教材用「5W2H」來問 AOI，其中的 2H 指的是什麼？",
+    "question": "用「5W2H」來盤點 AOI 導入，其中的 2H 指的是什麼？",
     "options": [
       "How fast 與 How many",
       "How to 與 How much",
@@ -369,7 +371,7 @@
     "category": "機器視覺檢測技術",
     "difficulty": 3,
     "type": "choice",
-    "question": "下列哪一個案例**不在**教材列出的美國案例清單中？",
+    "question": "下列哪一個案例「不在」教材列出的美國案例清單中？",
     "options": [
       "尿布檢測",
       "點焊檢測",
@@ -512,13 +514,13 @@
     "type": "choice",
     "question": "檢測系統把不良品判成良品，一般稱為什麼？",
     "options": [
-      "誤報（False alarm）",
+      "重測（Retest）",
       "過殺（Over-kill）",
       "漏檢（Under-kill）",
       "重工（Rework）"
     ],
     "answer": 2,
-    "explanation": "反過來把良品判成不良品叫過殺；兩者互為消長，調門檻時必須一起看。",
+    "explanation": "漏檢（Under-kill）是不良品被判成良品、放過去了。重測是把同一件再測一次,重工是把不良品修回來,過殺則是反過來把良品判成不良 —— 三者都不是「不良判成良」的名稱。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -538,7 +540,7 @@
       "遇到沒看過的缺陷也一定判得出來"
     ],
     "answer": 2,
-    "explanation": "這正是教材的 Never Get Tired；但也代表沒教過的缺陷型態，系統不會自己學會。",
+    "explanation": "這正是機器視覺的 Never Get Tired；但也代表沒教過的缺陷型態，系統不會自己學會。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -558,7 +560,7 @@
       "包裝盒的印刷是否清晰"
     ],
     "answer": 1,
-    "explanation": "教材另列了 IC 腳位檢測、Die Bonding 的 2D／3D 檢測與 Lead scan 快速六面檢測。",
+    "explanation": "這個產業另外還有 IC 腳位檢測、Die Bonding 的 2D／3D 檢測與 Lead scan 快速六面檢測。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -570,7 +572,7 @@
     "category": "機器視覺檢測技術",
     "difficulty": 2,
     "type": "choice",
-    "question": "教材提到的紅外線熱影像檢測，是用來看什麼？",
+    "question": "紅外線熱影像檢測是用來看什麼？",
     "options": [
       "元件表面的刮傷",
       "元件表面的溫度分布",
@@ -760,7 +762,8 @@
     "answer": 0,
     "explanation": "取像、傳輸與運算的總時間若超過單件節拍，再準的系統也只能讓產線停下來等它。",
     "fun_fact": "",
-    "region": "EMBA"
+    "region": "EMBA",
+    "excl": "mvtiming"
   },
   {
     "id": "emba-MV-45",
@@ -778,9 +781,10 @@
       "只要把解析度提高，兩者就都會歸零"
     ],
     "answer": 2,
-    "explanation": "所以驗收時要同時給兩個指標，並依漏檢與過殺的實際成本來決定門檻要偏哪一邊。",
+    "explanation": "判定門檻壓嚴,漏檢會降但過殺會升;門檻放寬則相反 —— 這是同一個門檻的兩面,不可能同時歸零。",
     "fun_fact": "",
-    "region": "EMBA"
+    "region": "EMBA",
+    "excl": "killrate"
   },
   {
     "id": "emba-MV-46",
@@ -800,7 +804,8 @@
     "answer": 0,
     "explanation": "打光一變，門檻就失準；所以實務上會加遮光罩、定期清潔，並把光源亮度納入保養項目。",
     "fun_fact": "",
-    "region": "EMBA"
+    "region": "EMBA",
+    "excl": "drift"
   },
   {
     "id": "emba-MV-47",
@@ -843,26 +848,6 @@
     "region": "EMBA"
   },
   {
-    "id": "emba-MV-49",
-    "topic": "emba",
-    "unit": "MV",
-    "unit_name": "機器視覺檢測技術",
-    "category": "機器視覺檢測技術",
-    "difficulty": 2,
-    "type": "choice",
-    "question": "依教材的產業清單，金屬鋼鐵業的典型應用不包含下列何者？",
-    "options": [
-      "鋼板尺寸與表面瑕疵檢測",
-      "3D 真圓度量測",
-      "鑄件瑕疵檢測",
-      "瓶內液位高度檢測"
-    ],
-    "answer": 3,
-    "explanation": "瓶內液位屬於食品加工與包裝業；金屬鋼鐵業另有材料金像檢測與球面檢測。",
-    "fun_fact": "",
-    "region": "EMBA"
-  },
-  {
     "id": "emba-MV-50",
     "topic": "emba",
     "unit": "MV",
@@ -870,7 +855,7 @@
     "category": "機器視覺檢測技術",
     "difficulty": 1,
     "type": "choice",
-    "question": "保全與監視系統這一類應用，教材列出的項目是什麼？",
+    "question": "保全與監視系統這一類應用的項目是什麼？",
     "options": [
       "鋼板的尺寸與表面瑕疵檢測",
       "熔焊接點的品質檢測",
@@ -2890,7 +2875,7 @@
     "category": "機器視覺基礎與人眼",
     "difficulty": 1,
     "type": "choice",
-    "question": "下列哪一項不是教材列出的「為何使用機器視覺」的理由？",
+    "question": "下列哪一項不是「為何使用機器視覺」的理由？",
     "options": [
       "減少瑕疵產出",
       "降低離職率",
@@ -2898,8 +2883,8 @@
       "符合法規"
     ],
     "answer": 1,
-    "explanation": "教材是從品質、產能、追蹤追溯與法規遵循這幾個面向說明為何要用機器視覺，降低離職率屬於人力資源議題，不在教材的清單裡。",
-    "fun_fact": "教材用一頁「Why use Machine Vision」把理由並列呈現。",
+    "explanation": "使用機器視覺的理由是從品質、產能、追蹤追溯與法規遵循這幾個面向來說明，降低離職率屬於人力資源議題，不在這些理由之中。",
+    "fun_fact": "這些理由常以「Why use Machine Vision」為題並列呈現。",
     "region": "EMBA",
     "excl": "mvwhy"
   },
@@ -2911,7 +2896,7 @@
     "category": "機器視覺基礎與人眼",
     "difficulty": 1,
     "type": "choice",
-    "question": "教材把眼睛連同鏡頭比喻成哪一種設備，說它應用相同的光學原則？",
+    "question": "人眼連同鏡頭因應用相同的光學原則，常被比喻成哪一種設備？",
     "options": [
       "天文望遠鏡",
       "顯微鏡",
@@ -2919,7 +2904,7 @@
       "投影機"
     ],
     "answer": 2,
-    "explanation": "教材在「人眼／鏡頭的特性」這一頁寫「眼睛包括鏡頭，更像是照相機和應用相同原則的光學鏡頭」，所以比喻的是照相機；望遠鏡、顯微鏡與投影機都不是教材用的比喻。",
+    "explanation": "人眼／鏡頭的特性中提到「眼睛包括鏡頭，更像是照相機和應用相同原則的光學鏡頭」，所以比喻的是照相機；望遠鏡、顯微鏡與投影機都不是這個類比所用的對象。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -2931,7 +2916,7 @@
     "category": "機器視覺基礎與人眼",
     "difficulty": 1,
     "type": "choice",
-    "question": "教材把 Track and Trace 列為使用機器視覺的理由之一，它指的是什麼？",
+    "question": "Track and Trace 是使用機器視覺的理由之一，它指的是什麼？",
     "options": [
       "員工的出勤追蹤",
       "鏡頭的對焦追蹤",
@@ -2939,27 +2924,7 @@
       "產品的追蹤與追溯"
     ],
     "answer": 3,
-    "explanation": "Track and Trace 在教材中以英文呈現，中文即產品的追蹤與追溯；其餘選項分別屬於人事、光學調整與設備保養，與這個用語無關。",
-    "fun_fact": "",
-    "region": "EMBA"
-  },
-  {
-    "id": "emba-MVBASE-04",
-    "topic": "emba",
-    "unit": "MVBASE",
-    "unit_name": "機器視覺基礎與人眼",
-    "category": "機器視覺基礎與人眼",
-    "difficulty": 2,
-    "type": "choice",
-    "question": "依教材，人眼的有效孔徑（入射瞳）是由哪一個構造的折射造成的？",
-    "options": [
-      "角膜",
-      "虹膜",
-      "視網膜",
-      "瞳孔"
-    ],
-    "answer": 0,
-    "explanation": "教材寫「在角膜的折射造成有效孔徑（入射瞳）」，所以答案是角膜；視網膜在教材中是負責感光的構造，虹膜與瞳孔教材並沒有說它們會造成折射。",
+    "explanation": "Track and Trace 的中文即產品的追蹤與追溯；其餘選項分別屬於人事、光學調整與設備保養，與這個用語無關。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -2971,16 +2936,16 @@
     "category": "機器視覺基礎與人眼",
     "difficulty": 1,
     "type": "choice",
-    "question": "教材「機器視覺的重要性」這一頁，共列出幾項使用機器視覺的理由？",
+    "question": "使用機器視覺的四大理由，是下列哪一組？",
     "options": [
-      "兩項",
-      "三項",
-      "七項",
-      "四項"
+      "降低人事成本、縮短交期、提高良率、提升品牌形象",
+      "減少瑕疵產出、降低離職率、縮短換線時間、提高設備稼動率",
+      "提高產能、降低用電量、減少庫存積壓、改善工安",
+      "減少瑕疵產出、提高產能、產品追蹤與追溯、符合法規"
     ],
     "answer": 3,
-    "explanation": "教材在這一頁用編號 1 到 4 並列四項理由，所以是四項；其餘選項與教材這一頁列出的項目數不符。",
-    "fun_fact": "",
+    "explanation": "這四項是減少瑕疵產出、提高產能、Track and Trace（產品追蹤與追溯）與符合法規。第一組講的是導入之後的效益，不是使用機器視覺的理由；另兩組的離職率、換線時間、用電量、庫存與工安都不在這四項之中。",
+    "fun_fact": "這四項分別對應品質、產量、可追溯性與法規遵循，是導入 AOI 時最常被拿去說服老闆的四個角度。",
     "region": "EMBA",
     "excl": "mvwhy"
   },
@@ -2992,7 +2957,7 @@
     "category": "機器視覺基礎與人眼",
     "difficulty": 1,
     "type": "choice",
-    "question": "依教材，人眼要完全適應黑暗的環境，大約需要多久？",
+    "question": "人眼要完全適應黑暗的環境，大約需要多久？",
     "options": [
       "約 3 秒",
       "約 3 分鐘",
@@ -3000,8 +2965,8 @@
       "約 3 小時"
     ],
     "answer": 2,
-    "explanation": "教材寫視網膜的化學調整（浦肯頁效應，Purkinje effect）大多需要 30 分鐘才能完全適應黑暗，所以不是幾秒或幾分鐘就好，也沒有長到數小時。",
-    "fun_fact": "教材也提到剛進入黑暗時，視覺畫面大約有 4 秒鐘陷入完全的黑暗。",
+    "explanation": "視網膜的化學調整（浦肯頁效應，Purkinje effect）大多需要 30 分鐘才能完全適應黑暗，所以不是幾秒或幾分鐘就好，也沒有長到數小時。",
+    "fun_fact": "剛進入黑暗時，視覺畫面大約有 4 秒鐘陷入完全的黑暗。",
     "region": "EMBA"
   },
   {
@@ -3012,7 +2977,7 @@
     "category": "機器視覺基礎與人眼",
     "difficulty": 1,
     "type": "choice",
-    "question": "依教材，人眼的瞳孔相當於光學鏡頭的哪一個部分？",
+    "question": "人眼的瞳孔相當於光學鏡頭的哪一個部分？",
     "options": [
       "口徑",
       "鏡片",
@@ -3020,7 +2985,7 @@
       "感光元件"
     ],
     "answer": 0,
-    "explanation": "教材明寫「瞳孔是人眼的口徑」，所以對應的是口徑；鏡片、快門與感光元件在教材的類比裡都沒有對應到瞳孔。",
+    "explanation": "「瞳孔是人眼的口徑」，所以對應的是口徑；鏡片、快門與感光元件在這個類比裡都沒有對應到瞳孔。",
     "fun_fact": "",
     "region": "EMBA",
     "excl": "pupiliris"
@@ -3033,7 +2998,7 @@
     "category": "機器視覺基礎與人眼",
     "difficulty": 1,
     "type": "choice",
-    "question": "依教材，人眼中扮演「光圈」角色的構造是哪一個？",
+    "question": "人眼中扮演「光圈」角色的構造是哪一個？",
     "options": [
       "瞳孔",
       "虹膜",
@@ -3041,30 +3006,10 @@
       "視網膜"
     ],
     "answer": 1,
-    "explanation": "教材明寫「虹膜是光圈，像是孔徑內的檔板」，所以答案是虹膜；角膜負責折射，視網膜負責感光，都不是光圈的角色。",
+    "explanation": "「虹膜是光圈，像是孔徑內的檔板」，所以答案是虹膜；角膜負責折射，視網膜負責感光，都不是光圈的角色。",
     "fun_fact": "",
     "region": "EMBA",
     "excl": "pupiliris"
-  },
-  {
-    "id": "emba-MVBASE-09",
-    "topic": "emba",
-    "unit": "MVBASE",
-    "unit_name": "機器視覺基礎與人眼",
-    "category": "機器視覺基礎與人眼",
-    "difficulty": 2,
-    "type": "choice",
-    "question": "依教材，眼球快速移動（眼球顫動）時，人眼會反覆調整什麼？",
-    "options": [
-      "水晶體的厚度",
-      "視網膜感光細胞的數量",
-      "角膜的曲率",
-      "虹膜控制瞳孔的大小"
-    ],
-    "answer": 3,
-    "explanation": "教材寫眼球快速地移動（眼球顫動）時，會反覆控制其接觸的化學物質和幾何位置，以調整虹膜控制瞳孔的大小；其餘三項教材並沒有寫會隨眼球顫動反覆調整。",
-    "fun_fact": "",
-    "region": "EMBA"
   },
   {
     "id": "emba-MVBASE-10",
@@ -3074,7 +3019,7 @@
     "category": "機器視覺基礎與人眼",
     "difficulty": 1,
     "type": "choice",
-    "question": "依教材的對照表，人眼優點中的「辨識力」指的是辨識什麼？",
+    "question": "在人眼與機器視覺的對照中，人眼優點的「辨識力」指的是辨識什麼？",
     "options": [
       "條碼與印刷字元",
       "色彩與人物",
@@ -3082,7 +3027,7 @@
       "長度與圓度"
     ],
     "answer": 1,
-    "explanation": "教材在人眼那一欄寫「辨識力 -- 色彩、人物」，所以指的是色彩與人物的辨識；條碼字元、溫度濕度與長度圓度都不是教材寫在這一項下的內容。",
+    "explanation": "對照表的人眼那一欄寫「辨識力 -- 色彩、人物」，所以指的是色彩與人物的辨識；條碼字元、溫度濕度與長度圓度都不屬於這一項。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -3094,58 +3039,17 @@
     "category": "機器視覺基礎與人眼",
     "difficulty": 2,
     "type": "choice",
-    "question": "教材列出機器視覺的優點時，與「無環境限制」並列的是哪一項？",
+    "question": "機器視覺「無可見光限制」這項優點，在實務上代表什麼？",
     "options": [
-      "不受工件溫度變化限制",
-      "無尺寸限制",
-      "無人力需求",
-      "無可見光限制"
+      "可以用紅外線（IR）或 X 光等非可見光取像檢測",
+      "可以在完全沒有光的環境下用一般可見光相機取像",
+      "可以把打光系統整個省掉，不必再設計光源",
+      "可以不受鏡頭焦距的限制，任意距離都拍得清楚"
     ],
-    "answer": 3,
-    "explanation": "教材在機器視覺那一欄把「無環境限制」與「無可見光限制」並列在一起，所以答案是無可見光限制；其餘三項教材並沒有列出。",
-    "fun_fact": "",
+    "answer": 0,
+    "explanation": "「無可見光限制」是機器視覺相對人眼的優點，未來發展方向中的非可見光也明確列出 X-Ray 與 IR，紅外線檢測就是實例。第二個選項把它誤解成不用光；打光仍是機器視覺成功的前提，不能省；焦距與可見光無關。",
+    "fun_fact": "人眼只看得到可見光，所以玻璃瓶內壁的隱裂、晶圓背面的瑕疵，檢驗員再怎麼仔細也看不到。",
     "region": "EMBA"
-  },
-  {
-    "id": "emba-MVBASE-12",
-    "topic": "emba",
-    "unit": "MVBASE",
-    "unit_name": "機器視覺基礎與人眼",
-    "category": "機器視覺基礎與人眼",
-    "difficulty": 2,
-    "type": "choice",
-    "question": "依教材，人眼完全適應黑暗之後，動態對比度可能達到多少？",
-    "options": [
-      "約 100:1",
-      "約 1,000:1",
-      "約 10 萬:1",
-      "約 100 萬:1"
-    ],
-    "answer": 3,
-    "explanation": "教材寫完全適應黑暗之後，此時的動態對比度可能會達到大約 1,000,000:1，也就是約 100 萬:1；其他選項都比教材給的量級小很多。",
-    "fun_fact": "",
-    "region": "EMBA"
-  },
-  {
-    "id": "emba-MVBASE-13",
-    "topic": "emba",
-    "unit": "MVBASE",
-    "unit_name": "機器視覺基礎與人眼",
-    "category": "機器視覺基礎與人眼",
-    "difficulty": 2,
-    "type": "choice",
-    "question": "教材提到人眼會產生光學設備所沒有的錯覺，下列哪一類不在教材列出的錯覺中？",
-    "options": [
-      "尺寸",
-      "移動速度",
-      "前景與背景",
-      "明暗"
-    ],
-    "answer": 1,
-    "explanation": "教材列出的錯覺是尺寸、前／背景、顏色與明暗四類，並沒有列出移動速度這一類。",
-    "fun_fact": "教材另外用兩頁「人眼辨識能力」的藏圖遊戲，請學員在一張畫面裡找出十幾種動物。",
-    "region": "EMBA",
-    "excl": "illusion"
   },
   {
     "id": "emba-MVBASE-14",
@@ -3155,7 +3059,7 @@
     "category": "機器視覺基礎與人眼",
     "difficulty": 1,
     "type": "choice",
-    "question": "教材用 Ponzo illusion 這張圖來說明哪一類錯覺？",
+    "question": "Ponzo illusion 這張圖說明的是哪一類錯覺？",
     "options": [
       "尺寸與距離的錯覺",
       "鏡頭失真造成的變形",
@@ -3163,47 +3067,7 @@
       "眼睛疲勞造成的模糊"
     ],
     "answer": 0,
-    "explanation": "教材把 Ponzo illusion 放在「色彩／距離之錯覺」這一頁，說明的是大腦對尺寸與距離的誤判；鏡頭失真是光學設備的問題，色盲與眼睛疲勞也不是這張圖要說的事。",
-    "fun_fact": "",
-    "region": "EMBA"
-  },
-  {
-    "id": "emba-MVBASE-15",
-    "topic": "emba",
-    "unit": "MVBASE",
-    "unit_name": "機器視覺基礎與人眼",
-    "category": "機器視覺基礎與人眼",
-    "difficulty": 2,
-    "type": "choice",
-    "question": "教材展示 Mach Band Effects 時，請學員觀察什麼？",
-    "options": [
-      "線條的長短",
-      "圓形的真圓度",
-      "方塊之間的顏色",
-      "文字筆畫的粗細變化"
-    ],
-    "answer": 2,
-    "explanation": "教材在這一頁寫「請觀察方塊之間之顏色」，用意是讓學員看到大腦在相鄰方塊邊界產生的視覺錯覺；長短、真圓度與筆畫粗細都不是這一頁要觀察的對象。",
-    "fun_fact": "",
-    "region": "EMBA"
-  },
-  {
-    "id": "emba-MVBASE-16",
-    "topic": "emba",
-    "unit": "MVBASE",
-    "unit_name": "機器視覺基礎與人眼",
-    "category": "機器視覺基礎與人眼",
-    "difficulty": 1,
-    "type": "choice",
-    "question": "依教材，人眼的盲點位在視網膜的哪個位置？",
-    "options": [
-      "視網膜中心的錐狀細胞密集區",
-      "虹膜與水晶體之間",
-      "視神經盤（視神經乳頭）",
-      "瞳孔的正中央"
-    ],
-    "answer": 2,
-    "explanation": "教材寫眼底正對視神經起始處有一呈白色的圓形隆起，稱為視神經盤（又稱視神經乳頭），該處就是盲點；虹膜、水晶體與瞳孔都不是視網膜上的位置。",
+    "explanation": "Ponzo illusion 屬於「色彩／距離之錯覺」，說明的是大腦對尺寸與距離的誤判；鏡頭失真是光學設備的問題，色盲與眼睛疲勞也不是這張圖要說的事。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -3215,7 +3079,7 @@
     "category": "機器視覺基礎與人眼",
     "difficulty": 1,
     "type": "choice",
-    "question": "依教材，盲點之所以看不到影像，原因是什麼？",
+    "question": "盲點之所以看不到影像，原因是什麼？",
     "options": [
       "影像完全無法在該處成像",
       "該處沒有感光細胞，無法產生神經脈衝",
@@ -3223,7 +3087,7 @@
       "該處被眼皮遮住"
     ],
     "answer": 1,
-    "explanation": "教材寫影像能夠在盲點形成，但該處沒有感光細胞，所以不能產生神經脈衝，腦部因此得不到影像；因此「無法成像」的說法與教材相反，另兩個選項教材也沒有提到。",
+    "explanation": "影像能夠在盲點形成，但該處沒有感光細胞，所以不能產生神經脈衝，腦部因此得不到影像；因此「無法成像」的說法剛好相反，另兩個選項也不是盲點的成因。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -3235,13 +3099,13 @@
     "category": "機器視覺基礎與人眼",
     "difficulty": 1,
     "type": "choice",
-    "question": "依教材，人的雙眼視覺能互相補足盲點，所以只有單眼時才比較容易察覺盲點。這個說法對不對？",
+    "question": "人的雙眼視覺能互相補足盲點，所以只有單眼時才比較容易察覺盲點。這個說法對不對？",
     "options": [
       "對",
       "錯"
     ],
     "answer": 0,
-    "explanation": "教材寫「由於雙眼視覺能補足盲點，只有單眼時較能察覺」，所以這個說法與教材一致。",
+    "explanation": "由於雙眼視覺能補足盲點，只有單眼時較能察覺，所以這個說法正確。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -3253,7 +3117,7 @@
     "category": "機器視覺基礎與人眼",
     "difficulty": 1,
     "type": "choice",
-    "question": "教材的「人眼 vs 機器視覺」對照表，把下列哪一項列在人眼這一欄？",
+    "question": "「人眼 vs 機器視覺」對照表中，下列哪一項列在人眼這一欄？",
     "options": [
       "無可見光限制",
       "瑕疵判斷力",
@@ -3261,10 +3125,10 @@
       "不受環境限制"
     ],
     "answer": 1,
-    "explanation": "教材在人眼那一欄列出瑕疵判斷力，強調人對瑕疵的綜合判斷；另外三項教材都沒有列在人眼那一欄。",
+    "explanation": "人眼那一欄列出瑕疵判斷力，強調人對瑕疵的綜合判斷；另外三項都不在人眼那一欄。",
     "fun_fact": "",
     "region": "EMBA",
-    "excl": "proscontrast"
+    "excl": "eyevsmv"
   },
   {
     "id": "emba-MVBASE-20",
@@ -3274,7 +3138,7 @@
     "category": "機器視覺基礎與人眼",
     "difficulty": 1,
     "type": "choice",
-    "question": "教材的對照表把下列哪一項列為機器視覺（Machine Vision）的優點？",
+    "question": "「人眼 vs 機器視覺」對照表把下列哪一項列為機器視覺（Machine Vision）的優點？",
     "options": [
       "盲點",
       "高解析度（Resolution 高）",
@@ -3282,30 +3146,10 @@
       "瑕疵判斷力"
     ],
     "answer": 2,
-    "explanation": "教材在機器視覺那一欄列出「精準量測面積、長度、圓度」，所以這一項是機器視覺的優點；其餘三項教材都不是列在機器視覺那一欄。另外，此為教材當時之對比，現今工業相機解析度已大幅提高。",
+    "explanation": "對照表在機器視覺那一欄列出「精準量測面積、長度、圓度」，所以這一項是機器視覺的優點；其餘三項都不在機器視覺那一欄。另外，這份對照是課堂上引用的版本，現今工業相機解析度已大幅提高。",
     "fun_fact": "",
     "region": "EMBA",
-    "excl": "proscontrast"
-  },
-  {
-    "id": "emba-MVBASE-21",
-    "topic": "emba",
-    "unit": "MVBASE",
-    "unit_name": "機器視覺基礎與人眼",
-    "category": "機器視覺基礎與人眼",
-    "difficulty": 2,
-    "type": "choice",
-    "question": "教材寫人眼的 Resolution 高，標註的倍數範圍是多少？",
-    "options": [
-      "2~5 倍",
-      "10~20 倍",
-      "1 萬~10 萬倍",
-      "100~1000 倍"
-    ],
-    "answer": 3,
-    "explanation": "教材在人眼優點的第一項寫「Resolution 高 (100~1000倍)」，所以是 100 到 1000 倍；其他選項都不是教材標的數字。另外，此為教材當時之對比，現今工業相機解析度已大幅提高。",
-    "fun_fact": "",
-    "region": "EMBA"
+    "excl": "eyevsmv"
   },
   {
     "id": "emba-MVBASE-22",
@@ -3315,16 +3159,16 @@
     "category": "機器視覺基礎與人眼",
     "difficulty": 1,
     "type": "choice",
-    "question": "依教材的「人眼 vs 機器視覺」對照表，人眼那一欄最後列出的項目是什麼？",
+    "question": "在「人眼 vs 機器視覺」的對照中，下列哪一項是人眼的限制而不是優點？",
     "options": [
-      "盲點",
-      "速度",
       "瑕疵判斷力",
-      "精準量測圓度"
+      "色彩與人物的辨識力",
+      "盲點",
+      "自動對焦與自動 IRIS"
     ],
-    "answer": 0,
-    "explanation": "教材在人眼那一欄把盲點排在最後一項，接在前面幾項之後；其餘三個選項教材都沒有放在這個位置。",
-    "fun_fact": "",
+    "answer": 2,
+    "explanation": "人眼那一欄列了解析度高、辨識力、瑕疵判斷力、動態性與自動學習，最後一項是盲點 —— 那是人眼的生理限制，其餘三項都是人眼勝過機器的地方。",
+    "fun_fact": "盲點平常察覺不到，是因為雙眼視覺互相補足，遮住一隻眼才容易發現。",
     "region": "EMBA"
   },
   {
@@ -3335,7 +3179,7 @@
     "category": "機器視覺基礎與人眼",
     "difficulty": 2,
     "type": "choice",
-    "question": "依教材，人眼的「動態性高」包含下列哪些能力？",
+    "question": "人眼的「動態性高」包含下列哪些能力？",
     "options": [
       "自動對焦、自動 IRIS、反應快",
       "自動量測長度與面積，並即時輸出數據",
@@ -3343,7 +3187,7 @@
       "自動記錄並長期儲存所有檢測影像"
     ],
     "answer": 0,
-    "explanation": "教材在人眼的動態性後面註明「自動對焦、自動IRIS、快速」三項；量測、解碼與影像儲存都不是教材寫在動態性這一項下的內容。",
+    "explanation": "對照表在人眼的動態性後面註明「自動對焦、自動IRIS、快速」三項；量測、解碼與影像儲存都不屬於動態性這一項。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -3355,16 +3199,15 @@
     "category": "機器視覺基礎與人眼",
     "difficulty": 2,
     "type": "choice",
-    "question": "依教材的對照表，機器視覺的動態性已經完全超越人眼，不需要再改善。這個說法對不對？",
+    "question": "在人眼與機器視覺的對照中，機器視覺的動態性已經完全超越人眼，不需要再改善。這個說法對不對？",
     "options": [
       "對",
       "錯"
     ],
     "answer": 1,
-    "explanation": "教材在機器視覺的動態性後面特別加註「改善中」，表示這一項還在持續進步，並沒有說已經完全超越人眼。",
+    "explanation": "對照表在機器視覺的動態性後面特別加註「改善中」，表示這一項還在持續進步，並沒有完全超越人眼。",
     "fun_fact": "",
-    "region": "EMBA",
-    "excl": "dynamic"
+    "region": "EMBA"
   },
   {
     "id": "emba-MVBASE-25",
@@ -3374,7 +3217,7 @@
     "category": "機器視覺基礎與人眼",
     "difficulty": 1,
     "type": "choice",
-    "question": "依教材，機器視覺的「自動學習」是加上什麼才做得到？",
+    "question": "機器視覺的「自動學習」是加上什麼才做得到？",
     "options": [
       "AI",
       "更大的鏡頭",
@@ -3382,7 +3225,7 @@
       "更多的人工覆判"
     ],
     "answer": 0,
-    "explanation": "教材在機器視覺的自動學習後面寫「+ AI」，也就是靠人工智慧達成；鏡頭、光源屬於取像硬體，人工覆判則是靠人力，都不是教材標註的方式。",
+    "explanation": "對照表在機器視覺的自動學習後面寫「+ AI」，也就是靠人工智慧達成；鏡頭、光源屬於取像硬體，人工覆判則是靠人力，都不是達成自動學習的方式。",
     "fun_fact": "",
     "region": "EMBA",
     "excl": "autolearn"
@@ -3395,7 +3238,7 @@
     "category": "機器視覺基礎與人眼",
     "difficulty": 2,
     "type": "choice",
-    "question": "依教材，人眼的「自動學習」能力來自什麼？",
+    "question": "人眼的「自動學習」能力來自什麼？",
     "options": [
       "光圈與快門的互相配合",
       "桿狀細胞的數量",
@@ -3403,7 +3246,7 @@
       "角膜的折射與水晶體的調節能力（Cornea + Lens）"
     ],
     "answer": 2,
-    "explanation": "教材在人眼的自動學習後面註明「Brain + Intelligence」，也就是靠大腦與智慧；光圈快門、細胞數量與角膜折射講的是取像與光學層面，不是學習能力的來源。",
+    "explanation": "對照表在人眼的自動學習後面註明「Brain + Intelligence」，也就是靠大腦與智慧；光圈快門、細胞數量與角膜折射講的是取像與光學層面，不是學習能力的來源。",
     "fun_fact": "",
     "region": "EMBA",
     "excl": "autolearn"
@@ -3416,7 +3259,7 @@
     "category": "機器視覺基礎與人眼",
     "difficulty": 1,
     "type": "choice",
-    "question": "依教材，人眼雖有光學設備無法比擬的能力，但同時還會有什麼？",
+    "question": "人眼雖有光學設備無法比擬的能力，但同時還會有什麼？",
     "options": [
       "產生視覺設備所沒有的錯覺",
       "長時間維持完全一致的判定能力",
@@ -3424,28 +3267,7 @@
       "可直接讀出物體的絕對尺寸"
     ],
     "answer": 0,
-    "explanation": "教材在 Optical Illusion（光幻／錯覺）這一頁寫「人類眼睛雖有光學設備無法比擬之能力，但也會產生視覺設備所沒有錯覺」，所以答案是會產生視覺設備所沒有的錯覺；其餘三項教材並沒有拿來描述人眼。",
-    "fun_fact": "",
-    "region": "EMBA",
-    "excl": "illusion"
-  },
-  {
-    "id": "emba-MVBASE-28",
-    "topic": "emba",
-    "unit": "MVBASE",
-    "unit_name": "機器視覺基礎與人眼",
-    "category": "機器視覺基礎與人眼",
-    "difficulty": 2,
-    "type": "choice",
-    "question": "下列哪一個問句不是教材用來問 AOI 的 5W2H 問句？",
-    "options": [
-      "Who uses AOI?",
-      "What is AOI?",
-      "Whose AOI is the best?",
-      "Where to use AOI?"
-    ],
-    "answer": 2,
-    "explanation": "教材那一頁列的是 Why、Who、What、When、Where 與 How 開頭的問句，並沒有 Whose 開頭的問句。",
+    "explanation": "Optical Illusion（光幻／錯覺）指出「人類眼睛雖有光學設備無法比擬之能力，但也會產生視覺設備所沒有錯覺」，所以答案是會產生視覺設備所沒有的錯覺；其餘三項都不是用來描述人眼的說法。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -3457,7 +3279,7 @@
     "category": "機器視覺基礎與人眼",
     "difficulty": 1,
     "type": "choice",
-    "question": "下列哪一項是教材只列在「機器視覺」那一欄，人眼那一欄沒有的？",
+    "question": "在「人眼 vs 機器視覺」對照表中，下列哪一項只列在機器視覺那一欄，人眼那一欄沒有？",
     "options": [
       "瑕疵判斷力",
       "速度",
@@ -3465,31 +3287,10 @@
       "高解析度（Resolution 高）"
     ],
     "answer": 1,
-    "explanation": "教材在機器視覺那一欄的第一項就寫速度，人眼那一欄並沒有列出這一項；其餘三個選項教材都沒有列在機器視覺那一欄。",
+    "explanation": "對照表在機器視覺那一欄的第一項就寫速度，人眼那一欄並沒有列出這一項；其餘三個選項都不在機器視覺那一欄。",
     "fun_fact": "",
     "region": "EMBA",
-    "excl": "proscontrast"
-  },
-  {
-    "id": "emba-MVBASE-30",
-    "topic": "emba",
-    "unit": "MVBASE",
-    "unit_name": "機器視覺基礎與人眼",
-    "category": "機器視覺基礎與人眼",
-    "difficulty": 2,
-    "type": "choice",
-    "question": "教材在「機器視覺」的動態性這一項後面，特別加註了什麼？",
-    "options": [
-      "已超越人眼",
-      "僅限靜態影像",
-      "需人工輔助",
-      "改善中"
-    ],
-    "answer": 3,
-    "explanation": "教材在機器視覺那一欄的動態性後面加註「(改善中)」，表示這一項還在持續進步；其餘三種說法教材都沒有寫。",
-    "fun_fact": "",
-    "region": "EMBA",
-    "excl": "dynamic"
+    "excl": "eyevsmv"
   },
   {
     "id": "emba-MVSYS-01",
@@ -3499,7 +3300,7 @@
     "category": "系統架構與打光",
     "difficulty": 1,
     "type": "choice",
-    "question": "在教材的機器視覺系統架構中，個人電腦主要負責什麼？",
+    "question": "在機器視覺系統的架構中，個人電腦主要負責什麼？",
     "options": [
       "影像的處理、運算、分析、決策及系統控制",
       "替相機對焦並調整光圈的大小",
@@ -3507,8 +3308,8 @@
       "依照客戶訂單排定生產線的生產順序並開立工單"
     ],
     "answer": 0,
-    "explanation": "教材在系統架構中寫明，個人電腦負責影像擷取系統所取得影像之處理、運算、分析、決策及系統控制；對焦、照明與排產都不是教材指派給個人電腦的工作。",
-    "fun_fact": "教材把整套系統標示為 AVIS，個人電腦是其中下判斷的角色。",
+    "explanation": "系統架構中，個人電腦負責影像擷取系統所取得影像之處理、運算、分析、決策及系統控制；對焦、照明與排產都不是個人電腦的工作。",
+    "fun_fact": "整套系統標示為 AVIS，個人電腦是其中下判斷的角色。",
     "region": "EMBA"
   },
   {
@@ -3519,7 +3320,7 @@
     "category": "系統架構與打光",
     "difficulty": 1,
     "type": "choice",
-    "question": "依教材的定義，相機（CCD、數位相機或攝影機）在系統中做的事是什麼？",
+    "question": "在機器視覺系統中，相機（CCD、數位相機或攝影機）做的事是什麼？",
     "options": [
       "把影像中的瑕疵自動分類並命名",
       "把檢測物件的影像經由鏡頭傳遞至感應晶片",
@@ -3527,7 +3328,7 @@
       "記錄產線每天的工時與產量並自動製成統計報表"
     ],
     "answer": 1,
-    "explanation": "教材寫相機主要將檢測物件之影像經由鏡頭（Lens）傳遞至感應晶片（Chip）；瑕疵分類、建立模型與產量統計都不是相機本身的功能。",
+    "explanation": "相機主要將檢測物件之影像經由鏡頭（Lens）傳遞至感應晶片（Chip）；瑕疵分類、建立模型與產量統計都不是相機本身的功能。",
     "fun_fact": "鏡頭負責把光帶進來，感應晶片才是把光變成影像的地方。",
     "region": "EMBA"
   },
@@ -3547,8 +3348,8 @@
       "把檢測結果自動上傳到雲端資料庫備份並長期存檔"
     ],
     "answer": 2,
-    "explanation": "教材把影像擷取硬體（Interface）定義為：將感應晶片上之物件影像擷取，並暫存於硬體上，再傳遞至電腦處理；換鏡頭、調光源與雲端備份都不是它的任務。",
-    "fun_fact": "教材也把它稱為 Interface，是相機與電腦之間的橋樑。",
+    "explanation": "影像擷取硬體（Interface）的定義是：將感應晶片上之物件影像擷取，並暫存於硬體上，再傳遞至電腦處理；換鏡頭、調光源與雲端備份都不是它的任務。",
+    "fun_fact": "它也被稱為 Interface，是相機與電腦之間的橋樑。",
     "region": "EMBA"
   },
   {
@@ -3559,7 +3360,7 @@
     "category": "系統架構與打光",
     "difficulty": 1,
     "type": "choice",
-    "question": "教材所說的生產控制系統（PLC）在機器視覺系統裡扮演什麼角色？",
+    "question": "生產控制系統（PLC）在機器視覺系統裡扮演什麼角色？",
     "options": [
       "撰寫檢測所需的影像處理程式並負責後續的程式除錯",
       "設計檢測機台的機械結構與治具外觀",
@@ -3567,8 +3368,8 @@
       "執行電腦傳來的命令，並控制其他 sensor 與傳輸設備"
     ],
     "answer": 3,
-    "explanation": "依教材，生產控制系統（PLC）執行個人電腦所傳遞之命令，並控制其他 sensor 與傳輸設備；寫程式、設計機構與人機介面畫面都不是教材給 PLC 的定義。",
-    "fun_fact": "教材架構圖把 PLC 與 Robot、Conveyor 放在同一個方塊。",
+    "explanation": "生產控制系統（PLC）執行個人電腦所傳遞之命令，並控制其他 sensor 與傳輸設備；寫程式、設計機構與人機介面畫面都不屬於 PLC 的定義。",
+    "fun_fact": "系統架構圖把 PLC 與 Robot、Conveyor 放在同一個方塊。",
     "region": "EMBA"
   },
   {
@@ -3579,7 +3380,7 @@
     "category": "系統架構與打光",
     "difficulty": 1,
     "type": "choice",
-    "question": "在教材的系統架構圖中，「Communication」指的是什麼？",
+    "question": "在 AOI 系統的架構中，「Communication」指的是什麼？",
     "options": [
       "硬體之間的訊號傳輸",
       "工程師與現場作業員之間的溝通協調",
@@ -3587,7 +3388,7 @@
       "不同廠牌軟體之間的授權與合約協商"
     ],
     "answer": 0,
-    "explanation": "教材把 Communication 標示為硬體間之訊號傳輸，講的是設備與設備之間的訊號，不是人與人的溝通，也不是報表往來或商務協商。",
+    "explanation": "Communication 指的是硬體間之訊號傳輸，講的是設備與設備之間的訊號，不是人與人的溝通，也不是報表往來或商務協商。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -3599,7 +3400,7 @@
     "category": "系統架構與打光",
     "difficulty": 1,
     "type": "choice",
-    "question": "教材所說的「傳輸系統」在機器視覺系統中負責什麼？",
+    "question": "機器視覺系統中的「傳輸系統」負責什麼？",
     "options": [
       "量測物件的尺寸是否超出公差",
       "載送待檢測的物件進入檢測系統",
@@ -3607,8 +3408,8 @@
       "保存歷史檢測影像供日後追溯與分析使用"
     ],
     "answer": 1,
-    "explanation": "依教材，傳輸系統主要負責載送待檢測之物件至檢測系統中，是物件的搬運；量測、影像轉換與影像保存都不是它的職責。",
-    "fun_fact": "教材架構圖上的 Conveyor（輸送帶）就是最常見的傳輸系統。",
+    "explanation": "傳輸系統主要負責載送待檢測之物件至檢測系統中，是物件的搬運；量測、影像轉換與影像保存都不是它的職責。",
+    "fun_fact": "系統架構圖上的 Conveyor（輸送帶）就是最常見的傳輸系統。",
     "region": "EMBA"
   },
   {
@@ -3619,7 +3420,7 @@
     "category": "系統架構與打光",
     "difficulty": 1,
     "type": "choice",
-    "question": "教材所說的「光源系統」主要任務是什麼？",
+    "question": "機器視覺系統中「光源系統」的主要任務是什麼？",
     "options": [
       "冷卻相機的感應晶片，避免溫度過高",
       "校正鏡頭造成的幾何變形與色差",
@@ -3627,7 +3428,7 @@
       "挑選最適合這個產品的檢測演算法與判定門檻"
     ],
     "answer": 2,
-    "explanation": "教材寫光源系統主要將待測物局部或全面性之照亮以利取像；冷卻晶片、校正變形與挑選演算法都不是光源系統的工作。",
+    "explanation": "光源系統主要將待測物局部或全面性之照亮以利取像；冷卻晶片、校正變形與挑選演算法都不是光源系統的工作。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -3639,7 +3440,7 @@
     "category": "系統架構與打光",
     "difficulty": 1,
     "type": "choice",
-    "question": "教材把工業相機「依掃描方式」分成哪兩類？",
+    "question": "工業相機依掃描方式分成哪兩類？",
     "options": [
       "彩色相機與黑白相機",
       "固定焦距的相機與可以變焦的相機",
@@ -3647,7 +3448,7 @@
       "線掃描（Line scan-based）與面掃描（Area-based）"
     ],
     "answer": 3,
-    "explanation": "教材的「工業相機種類」把依掃描方式分為 Line scan-based 與 Area-based 兩類；彩色或黑白、焦距長短與介面規格都屬於其他的分類角度。",
+    "explanation": "工業相機的種類中，依掃描方式分為 Line scan-based 與 Area-based 兩類；彩色或黑白、焦距長短與介面規格都屬於其他的分類角度。",
     "fun_fact": "",
     "region": "EMBA",
     "excl": "camclass"
@@ -3660,7 +3461,7 @@
     "category": "系統架構與打光",
     "difficulty": 1,
     "type": "choice",
-    "question": "教材把工業相機「依晶片方式」分成哪兩種？",
+    "question": "工業相機依晶片方式分成哪兩種？",
     "options": [
       "CCD 與 CMOS",
       "線掃描與面掃描",
@@ -3668,7 +3469,7 @@
       "GigE 與 CameraLink"
     ],
     "answer": 0,
-    "explanation": "教材的分類中，依晶片方式分為 CCD 與 CMOS；彩色或黑白是影像型式，GigE 與 CameraLink 屬於傳輸介面，都不是晶片的分類。",
+    "explanation": "工業相機的分類中，依晶片方式分為 CCD 與 CMOS；彩色或黑白是影像型式，GigE 與 CameraLink 屬於傳輸介面，都不是晶片的分類。",
     "fun_fact": "",
     "region": "EMBA",
     "excl": "camclass"
@@ -3681,7 +3482,7 @@
     "category": "系統架構與打光",
     "difficulty": 2,
     "type": "choice",
-    "question": "教材介紹的 Smart Camera（智慧相機）最大的特色是什麼？",
+    "question": "Smart Camera（智慧相機）最大的特色是什麼？",
     "options": [
       "只能拍黑白影像，不支援彩色取像",
       "CPU、鏡頭、照明、軟體與 I/O 都整合在相機內",
@@ -3689,8 +3490,8 @@
       "只能用在線掃描的場合，無法做面掃描的檢測"
     ],
     "answer": 1,
-    "explanation": "教材把 Smart Camera 稱為 all in one camera，CPU、Lens、Lighting、影像處理軟體與 I/O 都做在相機裡；正因為整合，它不需要另外配擷取卡與電腦，也與彩色或掃描方式無關。",
-    "fun_fact": "教材在最後一頁把這類整合型產品稱為 Smart CAM。",
+    "explanation": "Smart Camera 又稱為 all in one camera，CPU、Lens、Lighting、影像處理軟體與 I/O 都做在相機裡；正因為整合，它不需要另外配擷取卡與電腦，也與彩色或掃描方式無關。",
+    "fun_fact": "這類整合型產品也被稱為 Smart CAM。",
     "region": "EMBA"
   },
   {
@@ -3701,7 +3502,7 @@
     "category": "系統架構與打光",
     "difficulty": 2,
     "type": "choice",
-    "question": "依教材的擷取傳輸比較，GigE（Ethernet）這種方式的特點是什麼？",
+    "question": "在影像擷取傳輸介面的比較中，GigE（Ethernet）這種方式的特點是什麼？",
     "options": [
       "速度是所有介面中最快的，但 cable 長度必須限制在一公尺以內",
       "專門給線掃描相機使用的高速規格",
@@ -3709,7 +3510,7 @@
       "必須搭配光纖才能傳輸，布線成本相當昂貴"
     ],
     "answer": 2,
-    "explanation": "依教材「擷取傳輸之比較」該頁所述，GigE 是最常使用之中、慢速擷取方式，低成本、無 cable 長度限制、1 Gbps；它不是最快的介面，也不需要光纖，教材另提到 10 GigE Vision 才較快速精準。實務上要補充：以太網路單段仍有約 100 公尺的距離上限，教材所說的「無 cable 長度限制」是相對於其他介面而言。",
+    "explanation": "在擷取傳輸之比較中，GigE 是最常使用之中、慢速擷取方式，低成本、無 cable 長度限制、1 Gbps；它不是最快的介面，也不需要光纖，更快速精準的是 10 GigE Vision。實務上要補充：以太網路單段仍有約 100 公尺的距離上限，這裡所說的「無 cable 長度限制」是課堂上引用的說法，只是相對於其他介面而言。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -3721,36 +3522,16 @@
     "category": "系統架構與打光",
     "difficulty": 2,
     "type": "choice",
-    "question": "教材以同一種「雙向打光（Bidirectional lighting）」並列兩張示範，兩者的差別在哪裡？",
+    "question": "同一種打光方式下，把背景從黑色換成白色，主要會改變什麼？",
     "options": [
-      "一張用鹵素燈、另一張改用 LED 光源",
-      "一張用面掃描相機、另一張改用線掃描相機",
-      "一張把光源放在近處、另一張放在遠處",
-      "一張配黑色背景、另一張配白色背景"
+      "光源的色溫",
+      "相機的取像速度",
+      "鏡頭的景深",
+      "前景與背景之間的對比，也就是物件輪廓被呈現的方式"
     ],
     "answer": 3,
-    "explanation": "教材的 Lighting Techniques 在同一頁並列 Bidirectional lighting with black background 與 Bidirectional lighting with white background，兩張的打光方式相同，差別只在背景是黑色或白色；光源種類、相機掃描方式與光源距離都不是該頁用來對照的項目。",
-    "fun_fact": "教材把這兩張示範放在同一頁，用意是顯示光源不變、只換背景顏色，成像效果就不同。",
-    "region": "EMBA"
-  },
-  {
-    "id": "emba-MVSYS-13",
-    "topic": "emba",
-    "unit": "MVSYS",
-    "unit_name": "系統架構與打光",
-    "category": "系統架構與打光",
-    "difficulty": 2,
-    "type": "choice",
-    "question": "教材「CCD 主要品牌」那一頁所列的主流 Spec，每秒可拍攝的張數是多少？",
-    "options": [
-      "每秒 30～50 張",
-      "每秒 3～5 張",
-      "每秒 300～500 張",
-      "每秒 3,000 張以上"
-    ],
-    "answer": 0,
-    "explanation": "教材「CCD 主要品牌」該頁列的主流 Spec 為：30～130 萬像素、B/W 或彩色、每秒 30～50 張（fps）。要注意教材另一頁的 Optical Hardware 寫的是 CCD camera – 1.3 M (30~150 frame/Sec)，兩頁的數字並不一致，本題限定以「CCD 主要品牌」那一頁為準。這是教材當時的資料，市售規格現已提高許多。",
-    "fun_fact": "教材列的 CCD 品牌包括 Basler、Sony、Toshiba、JAI 等。",
+    "explanation": "「使前景與背景明顯不同」是打光的五大目的之一，同一種雙向打光配黑色與白色背景並列，就能看出效果差異。色溫由光源種類決定、取像速度由相機與介面決定、景深由光圈與焦距決定，都不是換背景顏色會改變的。",
+    "fun_fact": "背景顏色常是最便宜的一招 —— 換一張墊板就可能省掉一組昂貴的光源。",
     "region": "EMBA"
   },
   {
@@ -3761,7 +3542,7 @@
     "category": "系統架構與打光",
     "difficulty": 1,
     "type": "choice",
-    "question": "教材把鏡頭（Lens）比喻成人體的什麼？",
+    "question": "鏡頭（Lens）常被比喻成人體的什麼？",
     "options": [
       "大腦負責記憶的區域",
       "水晶體、IRIS 等結構的集合",
@@ -3769,8 +3550,8 @@
       "皮膚上負責感受冷熱與觸覺的感覺神經"
     ],
     "answer": 1,
-    "explanation": "教材介紹鏡頭時寫「人類之水晶體、IRIS 等結構之集合」，用眼睛的對焦與進光結構來比喻鏡頭；記憶、關節與觸覺神經都不是教材的比喻。",
-    "fun_fact": "教材用眼睛的光學構造來說明鏡頭，強調鏡頭是多個光學結構組合起來的成果。",
+    "explanation": "鏡頭被描述為「人類之水晶體、IRIS 等結構之集合」，用眼睛的對焦與進光結構來比喻鏡頭；記憶、關節與觸覺神經都不是這個比喻的對象。",
+    "fun_fact": "用眼睛的光學構造來說明鏡頭，強調的是鏡頭為多個光學結構組合起來的成果。",
     "region": "EMBA"
   },
   {
@@ -3781,7 +3562,7 @@
     "category": "系統架構與打光",
     "difficulty": 1,
     "type": "choice",
-    "question": "教材列出的光學元件中，Polarizer（偏光片）的用途是什麼？",
+    "question": "機器視覺常用的光學元件中，Polarizer（偏光片）的用途是什麼？",
     "options": [
       "把影像的倍率放大好幾倍以便觀察細節",
       "把白光分解成不同波長顏色的連續光譜",
@@ -3789,7 +3570,7 @@
       "把光線導引到離相機很遠的待測物位置"
     ],
     "answer": 2,
-    "explanation": "教材把 Polarizer 直接註明為 Glare remover，也就是用來去除反光；分光片（Bin Splitter）才是分光用途，放大倍率靠鏡頭，導光則靠光纖。",
+    "explanation": "Polarizer 註明為 Glare remover，也就是用來去除反光；分光片（Bin Splitter）才是分光用途，放大倍率靠鏡頭，導光則靠光纖。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -3801,7 +3582,7 @@
     "category": "系統架構與打光",
     "difficulty": 2,
     "type": "choice",
-    "question": "教材提到的結構光（Structure light）主要用來取得什麼資料？",
+    "question": "結構光（Structure light）主要用來取得什麼資料？",
     "options": [
       "物件表面的顏色分布與色差等資訊",
       "物件的重量與密度",
@@ -3809,8 +3590,8 @@
       "3D 立體（range）資料"
     ],
     "answer": 3,
-    "explanation": "教材把 Structure light 列在光學硬體中，說明它用來取得 3D range data，也就是立體形貌資料；顏色、重量與條碼內容都不是結構光的用途。",
-    "fun_fact": "教材列的結構光做法包含 Moiré（摩爾紋）與 code pattern 等。",
+    "explanation": "Structure light 屬於光學硬體，用來取得 3D range data，也就是立體形貌資料；顏色、重量與條碼內容都不是結構光的用途。",
+    "fun_fact": "結構光的做法包含 Moiré（摩爾紋）與 code pattern 等。",
     "region": "EMBA"
   },
   {
@@ -3821,7 +3602,7 @@
     "category": "系統架構與打光",
     "difficulty": 1,
     "type": "choice",
-    "question": "教材怎麼定位「打光」在機器視覺中的地位？",
+    "question": "「打光」在機器視覺中的地位是什麼？",
     "options": [
       "打光是機器視覺成功的前提",
       "打光只是輔助，對結果影響很小",
@@ -3829,7 +3610,7 @@
       "打光只有在做彩色影像檢測時才需要考慮"
     ],
     "answer": 0,
-    "explanation": "教材在 Lighting 之重要性第一條就寫「打光是機器視覺成功之前提」，它不是可有可無的輔助，也不限於彩色檢測，相機解析度再高也不能取代打光。",
+    "explanation": "Lighting 之重要性的第一條就是「打光是機器視覺成功之前提」，它不是可有可無的輔助，也不限於彩色檢測，相機解析度再高也不能取代打光。",
     "fun_fact": "",
     "region": "EMBA",
     "excl": "lightimport"
@@ -3842,13 +3623,13 @@
     "category": "系統架構與打光",
     "difficulty": 1,
     "type": "choice",
-    "question": "依教材，打光是機器視覺中非常困難的部分，需要很多直覺與經驗，這個說法對不對？",
+    "question": "打光是機器視覺中非常困難的部分，需要很多直覺與經驗，這個說法對不對？",
     "options": [
       "對",
       "錯"
     ],
     "answer": 0,
-    "explanation": "教材的 Lighting 之重要性寫明：打光是機器視覺中非常困難的部分，需要很多直覺與經驗，因此敘述正確。",
+    "explanation": "Lighting 之重要性寫明：打光是機器視覺中非常困難的部分，需要很多直覺與經驗，因此敘述正確。",
     "fun_fact": "",
     "region": "EMBA",
     "excl": "lightimport"
@@ -3861,7 +3642,7 @@
     "category": "系統架構與打光",
     "difficulty": 2,
     "type": "choice",
-    "question": "依教材，打光技術有沒有一套可以通用的準則？",
+    "question": "打光技術有沒有一套可以通用的準則？",
     "options": [
       "有完整的通則，照著手冊套用就能適用所有產品",
       "並無通則，但特定應用場合已有經驗可循",
@@ -3869,7 +3650,7 @@
       "只要固定使用同一種打光方式，就能適用所有待測物"
     ],
     "answer": 1,
-    "explanation": "教材寫「打光技術並無通則，但對於特定應用場合已有經驗可循」；所以既不存在可套用的通則，也不是毫無經驗可參考，更沒有一種打光方式能通吃所有待測物。",
+    "explanation": "「打光技術並無通則，但對於特定應用場合已有經驗可循」；所以既不存在可套用的通則，也不是毫無經驗可參考，更沒有一種打光方式能通吃所有待測物。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -3881,7 +3662,7 @@
     "category": "系統架構與打光",
     "difficulty": 1,
     "type": "choice",
-    "question": "依教材，打光方法應該依據什麼來決定？",
+    "question": "打光方法應該依據什麼來決定？",
     "options": [
       "工廠的電費與耗電成本",
       "相機與光源的廠牌是否相同",
@@ -3889,7 +3670,7 @@
       "現場作業員過去的操作習慣"
     ],
     "answer": 2,
-    "explanation": "教材明確寫「打光方法是依據待測物的光學特性來決定」；電費、廠牌與作業習慣都不是教材列出的決定依據。",
+    "explanation": "「打光方法是依據待測物的光學特性來決定」；電費、廠牌與作業習慣都不是決定的依據。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -3901,7 +3682,7 @@
     "category": "系統架構與打光",
     "difficulty": 1,
     "type": "choice",
-    "question": "下列哪一項不是教材列出的打光五大主要特性（目的）？",
+    "question": "下列哪一項不是打光的五大主要特性（目的）？",
     "options": [
       "強化特徵的對比（Contrast）",
       "強化訊噪比（S/N ratio）",
@@ -3909,7 +3690,7 @@
       "降低整套檢測設備的採購成本"
     ],
     "answer": 3,
-    "explanation": "教材列的五項是強化對比、強化訊噪比、凍結運動、去除反射、使前景與背景明顯不同，全部都和影像品質有關；採購成本不在教材的清單裡。",
+    "explanation": "五項分別是強化對比、強化訊噪比、凍結運動、去除反射、使前景與背景明顯不同，全部都和影像品質有關；採購成本不在這五項之中。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -3921,7 +3702,7 @@
     "category": "系統架構與打光",
     "difficulty": 2,
     "type": "choice",
-    "question": "依教材，會影響打光效果的光源四個特性是什麼？",
+    "question": "會影響打光效果的光源四個特性是什麼？",
     "options": [
       "電壓、電流、功率與使用壽命",
       "位置、種類、距離、角度",
@@ -3929,7 +3710,7 @@
       "長度、寬度、厚度、重量"
     ],
     "answer": 1,
-    "explanation": "教材在 Lighting Techniques 寫明光源之特性包括位置、種類、距離、角度，皆會影響打光之效果；電氣規格、價格品牌或尺寸重量都不是教材列的四項。",
+    "explanation": "Lighting Techniques 寫明光源之特性包括位置、種類、距離、角度，皆會影響打光之效果；電氣規格、價格品牌或尺寸重量都不是這四項。",
     "fun_fact": "同一顆光源換個角度或距離，影像效果就可能完全不同。",
     "region": "EMBA"
   },
@@ -3941,16 +3722,16 @@
     "category": "系統架構與打光",
     "difficulty": 2,
     "type": "choice",
-    "question": "教材所列的六種光源中，鹵素燈（Halogen）又簡稱什麼？",
+    "question": "鹵素燈（Halogen）之所以被稱為「冷光源（Cold Light）」，是因為什麼？",
     "options": [
-      "熱光源（Hot Light）",
-      "點光源（Point Light）",
-      "冷光源（Cold Light）",
-      "環形光源（Ring Light）"
+      "燈泡本身不會發熱",
+      "用石英或塑膠製的光纖把光線導引到待測物，熱留在燈箱",
+      "只發出藍色短波長的光，所以看起來偏冷",
+      "必須在低溫環境下才能點亮"
     ],
-    "answer": 2,
-    "explanation": "教材的光源種類第一項寫「鹵素燈(Halogen)：或簡稱冷光源(Cold Light)」，並說明它用石英或塑膠製的光纖導引光線，亮度高、光量可調且便於安裝。要注意「冷光源」指的是熱量留在燈箱、由光纖只把光線帶到待測物，鹵素燈本身仍是高熱光源，並不是不發熱。",
-    "fun_fact": "",
+    "answer": 1,
+    "explanation": "鹵素燈用石英或塑膠製的光纖來導引所發出的光線。鹵素燈本身是高熱光源，「冷」指的是熱量留在燈箱、不帶到待測物，不是燈泡不發熱，也與光的顏色無關。",
+    "fun_fact": "待測物怕熱（例如塑膠件、食品）時，這種把熱隔開的設計就很關鍵。",
     "region": "EMBA"
   },
   {
@@ -3961,7 +3742,7 @@
     "category": "系統架構與打光",
     "difficulty": 2,
     "type": "choice",
-    "question": "依教材，氙素燈（Xenon）最適合用在什麼場合？",
+    "question": "氙素燈（Xenon）最適合用在什麼場合？",
     "options": [
       "需要二十四小時持續照明的檢測站",
       "需要固定色溫才能判色的彩色影像檢測",
@@ -3969,28 +3750,8 @@
       "當作閃光燈光源，用在高速生產線上"
     ],
     "answer": 3,
-    "explanation": "教材寫氙素燈使用在當作閃光燈的光源，具高度閃爍頻率，適合運用在高速生產線上，但它不適用於持續照明，所以長時間照明的場合並不適合。",
+    "explanation": "氙素燈使用在當作閃光燈的光源，具高度閃爍頻率，適合運用在高速生產線上，但它不適用於持續照明，所以長時間照明的場合並不適合。",
     "fun_fact": "",
-    "region": "EMBA"
-  },
-  {
-    "id": "emba-MVSYS-25",
-    "topic": "emba",
-    "unit": "MVSYS",
-    "unit_name": "系統架構與打光",
-    "category": "系統架構與打光",
-    "difficulty": 2,
-    "type": "choice",
-    "question": "下列哪一項是教材 Lighting Techniques 明確列出的打光技巧名稱？",
-    "options": [
-      "高角度斜射打光（High-angle Oblique Lighting）",
-      "方向性前光（Directional Front Lighting）",
-      "點光源打光（Spot Lighting）",
-      "條狀光（Bar Lighting）"
-    ],
-    "answer": 1,
-    "explanation": "教材在列舉具體打光技巧時明確寫出 Directional Front Lighting（方向性前光）；高角度斜射打光、點光源打光與條狀光都不是教材列出的技巧名稱。",
-    "fun_fact": "教材在同一系列的頁面中用 PCB 示範同一塊板子以不同打光技巧會得到不同之效果。",
     "region": "EMBA"
   },
   {
@@ -4001,7 +3762,7 @@
     "category": "系統架構與打光",
     "difficulty": 2,
     "type": "choice",
-    "question": "教材所列的六種光源中，哪一種是用來提供各種結構光源的？",
+    "question": "機器視覺常用的六種光源中，哪一種是用來提供各種結構光源的？",
     "options": [
       "雷射光源（Laser）",
       "高週波螢光燈（Fluorescent）",
@@ -4009,7 +3770,7 @@
       "氖燈（Neon）"
     ],
     "answer": 0,
-    "explanation": "教材的光源種類最後一項寫「雷射光源(Laser)：提供各種結構光源」；其餘三種光源在教材中都沒有被列為提供結構光源的用途。",
+    "explanation": "六種常用光源裡，只有雷射被用來產生各種結構光源（線、格、圖樣），靠投射出去的圖形變形來還原立體形貌；螢光燈、金屬燈泡與氖燈都是一般照明用的光源。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -4021,7 +3782,7 @@
     "category": "系統架構與打光",
     "difficulty": 1,
     "type": "choice",
-    "question": "依教材的影像處理步驟，整個流程的第一步是什麼？",
+    "question": "機器視覺的影像處理流程中，第一步是什麼？",
     "options": [
       "前處理",
       "打光／取像",
@@ -4029,7 +3790,7 @@
       "輸出檢測結果"
     ],
     "answer": 1,
-    "explanation": "教材的影像處理之步驟是從打光／取像開始，先把影像取得下來，後面的處理與分析才有東西可用；沒有影像，其他步驟都無從進行。",
+    "explanation": "影像處理之步驟是從打光／取像開始，先把影像取得下來，後面的處理與分析才有東西可用；沒有影像，其他步驟都無從進行。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -4041,7 +3802,7 @@
     "category": "系統架構與打光",
     "difficulty": 1,
     "type": "choice",
-    "question": "依教材的影像處理步驟，「影像分析」之後接著做哪三類工作？",
+    "question": "在影像處理流程中，「影像分析」之後接著做哪三類工作？",
     "options": [
       "打光、取像與前處理",
       "採購、驗收與保養",
@@ -4049,7 +3810,7 @@
       "教育訓練、上線測試與系統佈署"
     ],
     "answer": 2,
-    "explanation": "教材的流程圖在影像分析之後分成計數、量測與檢測三支，其中檢測又分為尺寸或公差，以及表面瑕疵、錯漏反；採購保養與教育訓練都不是流程圖裡的步驟。",
+    "explanation": "流程圖在影像分析之後分成計數、量測與檢測三支，其中檢測又分為尺寸或公差，以及表面瑕疵、錯漏反；採購保養與教育訓練都不是流程圖裡的步驟。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -4061,7 +3822,7 @@
     "category": "系統架構與打光",
     "difficulty": 1,
     "type": "choice",
-    "question": "下列哪一個是教材列在「開源（Open Source）」的影像處理軟體？",
+    "question": "下列哪一個是「開源（Open Source）」的影像處理軟體？",
     "options": [
       "Halcon",
       "Matrox（MIL）",
@@ -4069,31 +3830,9 @@
       "OpenCV"
     ],
     "answer": 3,
-    "explanation": "教材把 OpenCV、EmguCV、CImg Lib、TiNA、OpenIP 與 Processing 列為 Open Source 影像處理軟體；Halcon、Matrox（MIL）與 Cognex 則列在商用影像處理軟體。",
-    "fun_fact": "教材的商用軟體清單還包括 Euresys eVision、NI Vision Builder、CVB 與 MATLAB。",
-    "region": "EMBA",
-    "excl": "cognex"
-  },
-  {
-    "id": "emba-MVSYS-30",
-    "topic": "emba",
-    "unit": "MVSYS",
-    "unit_name": "系統架構與打光",
-    "category": "系統架構與打光",
-    "difficulty": 2,
-    "type": "choice",
-    "question": "下列哪一家是教材列出的 Smart CAM 品牌？",
-    "options": [
-      "SVS",
-      "JAI",
-      "PointGrey",
-      "Keyence"
-    ],
-    "answer": 3,
-    "explanation": "教材列的 Smart CAM 品牌是 Keyence、AdvanTech、Siemens 與 Cognex；SVS、JAI 與 PointGrey 在教材中被列為 CCD 相機的主要品牌。",
-    "fun_fact": "",
-    "region": "EMBA",
-    "excl": "cognex"
+    "explanation": "OpenCV、EmguCV、CImg Lib、TiNA、OpenIP 與 Processing 屬於 Open Source 影像處理軟體；Halcon、Matrox（MIL）與 Cognex 則屬於商用影像處理軟體。",
+    "fun_fact": "商用軟體還包括 Euresys eVision、NI Vision Builder、CVB 與 MATLAB。",
+    "region": "EMBA"
   },
   {
     "id": "emba-MVAPP-01",
@@ -4103,7 +3842,7 @@
     "category": "應用領域與未來發展",
     "difficulty": 1,
     "type": "choice",
-    "question": "依教材的定義，廣義的 AOI 設備是結合哪三個系統？",
+    "question": "依廣義的定義，AOI 設備是結合哪三個系統？",
     "options": [
       "伺服馬達、編碼器與運動控制器等驅動元件",
       "光學感測系統、訊號處理系統及分析軟體",
@@ -4111,30 +3850,9 @@
       "機械手臂、輸送帶與氣壓缸"
     ],
     "answer": 1,
-    "explanation": "教材把廣義的 AOI 設備定義為「結合光學感測系統、訊號處理系統及分析軟體」，三者缺一不可。其餘三組都是自動化或傳統量測用的硬體元件，教材並未用來定義 AOI。",
-    "fun_fact": "正因為這個定義很寬，太空望遠鏡與醫學影像在教材裡也都算廣義 AOI 的應用。",
+    "explanation": "廣義的 AOI 設備定義為「結合光學感測系統、訊號處理系統及分析軟體」，三者缺一不可。其餘三組都是自動化或傳統量測用的硬體元件，並不是 AOI 的定義。",
+    "fun_fact": "正因為這個定義很寬，太空望遠鏡與醫學影像也都算廣義 AOI 的應用。",
     "region": "EMBA"
-  },
-  {
-    "id": "emba-MVAPP-02",
-    "topic": "emba",
-    "unit": "MVAPP",
-    "unit_name": "應用領域與未來發展",
-    "category": "應用領域與未來發展",
-    "difficulty": 1,
-    "type": "choice",
-    "question": "教材在「宇宙探測」這個應用層面舉了哪些影像當例子？",
-    "options": [
-      "太空衛星偵測到的颱風眼影像",
-      "人體電腦斷層掃描的影像",
-      "玫瑰星雲與太陽日珥影像",
-      "台中地區地形高度干涉影像"
-    ],
-    "answer": 2,
-    "explanation": "教材「宇宙探測」那一頁放的是太空望遠鏡拍攝傳回地面的玫瑰星雲影像，以及太陽日珥影像。其餘三個選項的影像在教材中列在別的應用類別，不在這一頁。",
-    "fun_fact": "",
-    "region": "EMBA",
-    "excl": "rs_space"
   },
   {
     "id": "emba-MVAPP-03",
@@ -4144,7 +3862,7 @@
     "category": "應用領域與未來發展",
     "difficulty": 2,
     "type": "choice",
-    "question": "教材把哪三種成像技術列在「生物醫學」這個應用層面？",
+    "question": "廣義 AOI 的應用層面中，哪三種成像技術屬於「生物醫學」？",
     "options": [
       "X 射線成像、同位素成像、超音波成像",
       "紅外線成像、雷射成像、全像成像",
@@ -4152,8 +3870,8 @@
       "螢光成像、電子顯微成像、聲納成像與雷達成像"
     ],
     "answer": 0,
-    "explanation": "教材生物醫學那一列寫的就是 X 射線成像、同位素成像與超音波成像三項。其餘選項列出的技術，教材並未歸在生物醫學這個層面。",
-    "fun_fact": "教材後面幾頁還放了眼球檢驗、生物細胞檢驗、腫瘤檢驗與電腦斷層的影像當例子。",
+    "explanation": "生物醫學這一類寫的就是 X 射線成像、同位素成像與超音波成像三項。其餘選項列出的技術，並未歸在生物醫學這個層面。",
+    "fun_fact": "這個層面的例子還包括眼球檢驗、生物細胞檢驗、腫瘤檢驗與電腦斷層的影像。",
     "region": "EMBA"
   },
   {
@@ -4164,7 +3882,7 @@
     "category": "應用領域與未來發展",
     "difficulty": 2,
     "type": "choice",
-    "question": "下列哪一項被教材歸在「軍警」這個應用層面？",
+    "question": "廣義 AOI 的應用層面中，下列哪一項屬於「軍警」？",
     "options": [
       "無人駕駛汽車的環境感知",
       "航空遙測與衛星遙測影像",
@@ -4172,91 +3890,7 @@
       "指紋比對與筆跡辨認"
     ],
     "answer": 3,
-    "explanation": "教材軍警這一列列出指紋比對、字形辨認（筆跡）、人像比對與文件識別。其餘三個選項在教材中各自屬於別的應用層面，不在軍警這一列。",
-    "fun_fact": "",
-    "region": "EMBA",
-    "excl": "mv_layers"
-  },
-  {
-    "id": "emba-MVAPP-05",
-    "topic": "emba",
-    "unit": "MVAPP",
-    "unit_name": "應用領域與未來發展",
-    "category": "應用領域與未來發展",
-    "difficulty": 1,
-    "type": "choice",
-    "question": "依教材，機器人控制與無人駕駛汽車屬於哪一個應用層面（提示：教材原文的用字與課名「機器視覺」只差一字）？",
-    "options": [
-      "多媒體技術",
-      "工業生產",
-      "機械視覺",
-      "宇宙探測"
-    ],
-    "answer": 2,
-    "explanation": "教材把機器人控制與無人駕駛汽車列在「機械視覺」這一層面。工業生產在教材中指的是生產品質檢測，宇宙探測指太空計畫，兩者都與車輛或機器人的即時控制無關。",
-    "fun_fact": "教材最後兩頁就是 Google AGV 與 Robot Vision 的應用畫面。",
-    "region": "EMBA",
-    "excl": "aoi_broad"
-  },
-  {
-    "id": "emba-MVAPP-06",
-    "topic": "emba",
-    "unit": "MVAPP",
-    "unit_name": "應用領域與未來發展",
-    "category": "應用領域與未來發展",
-    "difficulty": 2,
-    "type": "choice",
-    "question": "教材在「多媒體技術」這個層面列出的是哪些項目？",
-    "options": [
-      "指紋比對、人像比對與文件識別等鑑識",
-      "航空遙測與衛星遙測",
-      "X 射線成像與超音波成像",
-      "AOI 教學、美工廣告與大眾傳播"
-    ],
-    "answer": 3,
-    "explanation": "教材多媒體技術這一列寫的是 AOI 教學、美工廣告與大眾傳播。選項中的比對辨識、遙測與醫學成像，在教材裡分別列在其他層面。",
-    "fun_fact": "「AOI 教學」本身被列進多媒體應用，這門課的教材正是一個例子。",
-    "region": "EMBA",
-    "excl": "mv_layers"
-  },
-  {
-    "id": "emba-MVAPP-07",
-    "topic": "emba",
-    "unit": "MVAPP",
-    "unit_name": "應用領域與未來發展",
-    "category": "應用領域與未來發展",
-    "difficulty": 1,
-    "type": "choice",
-    "question": "教材在「遙測」這一類應用舉了哪些例子？",
-    "options": [
-      "人體眼球與生物細胞檢驗的影像應用",
-      "衛星颱風眼與地形高度干涉影像",
-      "畫作影像的還原處理",
-      "零件刻印字元的辨識"
-    ],
-    "answer": 1,
-    "explanation": "教材遙測相關頁面放的是太空衛星偵測到的颱風眼及外圍環流彩色影像，以及台中地區地形高度干涉影像與 Google Earth。其餘三個選項的例子在教材中屬於別的應用類別。",
-    "fun_fact": "教材把大家熟悉的 Google Earth 也放進遙測這一頁。",
-    "region": "EMBA",
-    "excl": "rs_space"
-  },
-  {
-    "id": "emba-MVAPP-08",
-    "topic": "emba",
-    "unit": "MVAPP",
-    "unit_name": "應用領域與未來發展",
-    "category": "應用領域與未來發展",
-    "difficulty": 1,
-    "type": "choice",
-    "question": "教材把「畫作經影像處理還原原始風貌」列在哪一類應用？",
-    "options": [
-      "大眾傳播與廣告設計",
-      "生產線品質檢測",
-      "科學、文化研究",
-      "文件與筆跡的鑑識"
-    ],
-    "answer": 2,
-    "explanation": "教材那一頁的標題就是「科學、文化研究」，內容是畫作原始影像與經影像處理後還原原始風貌、清晰度明顯提高的對照圖。畫作還原屬於文化研究，不是生產檢測、傳播設計或鑑識比對。",
+    "explanation": "軍警這一類列出指紋比對、字形辨認（筆跡）、人像比對與文件識別。其餘三個選項各自屬於別的應用層面，不在軍警這一類。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -4268,7 +3902,7 @@
     "category": "應用領域與未來發展",
     "difficulty": 1,
     "type": "choice",
-    "question": "教材介紹的「Scanning the David」，是哪一類應用的範例？",
+    "question": "「Scanning the David」是哪一類應用的範例？",
     "options": [
       "紅外線熱影像檢測",
       "條碼與印刷字元的解碼",
@@ -4276,8 +3910,8 @@
       "3D 輪廓掃描"
     ],
     "answer": 3,
-    "explanation": "教材那一頁的標題就是「3D 輪廓掃瞄 Scanning the David」，屬於 3D 輪廓掃描的應用。熱影像、解碼與生物辨識在教材中出現在別的頁面，與這個案例無關。",
-    "fun_fact": "教材在這一頁註明掃描用的龍門架高 7.5 公尺、重 800 公斤。",
+    "explanation": "這個案例的標題就是「3D 輪廓掃瞄 Scanning the David」，屬於 3D 輪廓掃描的應用。熱影像、解碼與生物辨識都是別的應用，與這個案例無關。",
+    "fun_fact": "這個案例掃描用的龍門架高 7.5 公尺、重 800 公斤。",
     "region": "EMBA"
   },
   {
@@ -4288,16 +3922,15 @@
     "category": "應用領域與未來發展",
     "difficulty": 1,
     "type": "choice",
-    "question": "依教材，廣義的 AOI 只用在工廠的生產品質檢測嗎？",
+    "question": "廣義的 AOI 只用在工廠的生產品質檢測嗎？",
     "options": [
       "對",
       "錯"
     ],
     "answer": 1,
-    "explanation": "教材把廣義 AOI 的應用分成七個層面，工廠裡的生產品質檢測只是其中一個，其他層面都在工廠之外，所以「只用在生產品質檢測」與教材的範圍不符，答案是「錯」。",
-    "fun_fact": "這也是教材想傳達的觀念：同一套影像檢測技術，在醫院、氣象與警政都用得上。",
-    "region": "EMBA",
-    "excl": "aoi_broad"
+    "explanation": "廣義 AOI 的應用分成七個層面，工廠裡的生產品質檢測只是其中一個，其他層面都在工廠之外，所以「只用在生產品質檢測」與廣義 AOI 的範圍不符，答案是「錯」。",
+    "fun_fact": "這正是廣義 AOI 的觀念：同一套影像檢測技術，在醫院、氣象與警政都用得上。",
+    "region": "EMBA"
   },
   {
     "id": "emba-MVAPP-11",
@@ -4307,7 +3940,7 @@
     "category": "應用領域與未來發展",
     "difficulty": 2,
     "type": "choice",
-    "question": "下列哪一組是教材在未來發展中列出的 3D 量測相關技術？",
+    "question": "機器視覺的未來發展中，下列哪一組是 3D 量測相關技術？",
     "options": [
       "Stereo vision、Depth from Focus、白光干涉、雷射共焦",
       "背光（Back Lighting）、暗場、環形光纖",
@@ -4315,7 +3948,7 @@
       "BPN、RBFN、ART、SVM"
     ],
     "answer": 0,
-    "explanation": "教材未來發展那一頁在 3D 精密量測底下列出立體視覺（Stereo vision）、離焦測距（Depth from Focus）、白光干涉與雷射共焦四項。其餘選項分別是教材其他單元講的打光方式、影像處理方法與 AI 相關工具，教材並未列在 3D 量測這一類。",
+    "explanation": "未來發展在 3D 精密量測底下列出立體視覺（Stereo vision）、離焦測距（Depth from Focus）、白光干涉與雷射共焦四項。其餘選項分別是打光方式、影像處理方法與 AI 相關工具，不屬於 3D 量測這一類。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -4327,7 +3960,7 @@
     "category": "應用領域與未來發展",
     "difficulty": 1,
     "type": "choice",
-    "question": "教材所說的機器視覺「非可見光」發展方向，指的是哪兩種？",
+    "question": "機器視覺在非可見光方面的兩大發展方向，指的是哪兩種？",
     "options": [
       "紫外光與雷射光",
       "微波、超音波與超高頻的電磁波段",
@@ -4335,7 +3968,7 @@
       "可見光與白光"
     ],
     "answer": 2,
-    "explanation": "教材未來發展那一頁在「非可見光」底下只寫了 X-Ray 與 IR 兩項。紫外光、雷射、微波與超音波雖然也不是可見光或屬於別的波段，教材並未列入這個發展方向；可見光與白光本身就是可見光。",
+    "explanation": "非可見光這條路走的是 X-Ray 與紅外線（IR）：X 光看穿不透明的內部，紅外線不靠可見光就能成像、還能看溫度。紫外光與雷射確實也不是可見光，但不是這條路的主力；微波與超音波屬於別的感測領域；可見光與白光本身就是可見光。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -4347,13 +3980,13 @@
     "category": "應用領域與未來發展",
     "difficulty": 1,
     "type": "choice",
-    "question": "教材所說的「智能檢測（Smart AOI）」，就是把 AOI 與人工智慧結合嗎？",
+    "question": "「智能檢測（Smart AOI）」就是把 AOI 與人工智慧結合嗎？",
     "options": [
       "對",
       "錯"
     ],
     "answer": 0,
-    "explanation": "教材未來發展把「智能檢測」直接註明為結合人工智慧，後面並以「智能化視覺：AI ＋ AOI」的標題展開說明，所以答案是「對」。",
+    "explanation": "未來發展把「智能檢測」直接註明為結合人工智慧，並以「智能化視覺：AI ＋ AOI」展開說明，所以答案是「對」。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -4365,15 +3998,15 @@
     "category": "應用領域與未來發展",
     "difficulty": 1,
     "type": "choice",
-    "question": "教材提到紅外線 CCD 在「Security & Food Inspection」的兩個應用是什麼？",
+    "question": "夜間安全監控要在幾乎沒有可見光的環境下取像，要靠哪一種相機？",
     "options": [
-      "鋼板尺寸與 3D 真圓度量測",
-      "1 維／2 維條碼的辨識與列印檢測",
-      "瓶內液位高度檢測",
-      "夜間安全監控與食品檢驗"
+      "線掃描（Line scan）相機",
+      "彩色面掃描 CCD 相機",
+      "紅外線（IR）CCD 相機",
+      "遠心鏡頭搭配背光的相機"
     ],
-    "answer": 3,
-    "explanation": "教材紅外線 CCD 這一頁寫的就是夜間之安全監控與食品之檢驗兩項。其餘三個選項是教材產業清單裡的可見光檢測應用，不是這一頁的內容。",
+    "answer": 2,
+    "explanation": "紅外線檢測中明確把夜間安全監控與食品檢驗列為紅外線 CCD 的應用 —— 紅外線不靠可見光就能成像。線掃描是針對連續捲料、彩色 CCD 仍需可見光、遠心鏡頭與背光是量測外形用的，都解決不了沒有光的問題。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -4385,13 +4018,13 @@
     "category": "應用領域與未來發展",
     "difficulty": 1,
     "type": "choice",
-    "question": "依教材，SWIR（短波紅外）相機可以穿透玻璃成像嗎？",
+    "question": "SWIR（短波紅外）相機可以穿透玻璃成像嗎？",
     "options": [
       "對",
       "錯"
     ],
     "answer": 0,
-    "explanation": "教材明確寫 SWIR camera can image through glass，並以此檢查玻璃瓶，所以答案是「對」。",
+    "explanation": "SWIR camera can image through glass，並以此檢查玻璃瓶，所以答案是「對」。",
     "fun_fact": "可見光相機容易被玻璃反光干擾，SWIR 反而能看進瓶子裡。",
     "region": "EMBA",
     "excl": "swir_glass"
@@ -4404,7 +4037,7 @@
     "category": "應用領域與未來發展",
     "difficulty": 2,
     "type": "choice",
-    "question": "依教材，SWIR 相機用在玻璃瓶檢測時，下列何者不是它的用途？",
+    "question": "SWIR 相機用在玻璃瓶檢測時，下列何者不是它的用途？",
     "options": [
       "檢查瓶子的內壁與外壁",
       "讀取瓶身標籤上的 QR 條碼",
@@ -4412,7 +4045,7 @@
       "量測細絲與瓶壁之間的溫差"
     ],
     "answer": 1,
-    "explanation": "教材玻璃瓶檢測那一頁列出三項用途：瓶子內外壁的檢查、材料溫度均勻性與冷卻速率的監測，以及細絲（hair-like filament）與瓶壁的溫差量測。標籤條碼辨識是可見光相機的工作，教材並未列在 SWIR 的用途裡。",
+    "explanation": "玻璃瓶檢測列出三項用途：瓶子內外壁的檢查、材料溫度均勻性與冷卻速率的監測，以及細絲（hair-like filament）與瓶壁的溫差量測。標籤條碼辨識是可見光相機的工作，不在 SWIR 的用途裡。",
     "fun_fact": "",
     "region": "EMBA",
     "excl": "swir_glass"
@@ -4425,7 +4058,7 @@
     "category": "應用領域與未來發展",
     "difficulty": 2,
     "type": "choice",
-    "question": "教材指出 SWIR 相機用在半導體檢測，最大的好處是什麼？",
+    "question": "SWIR 相機用在半導體檢測，最大的好處是什麼？",
     "options": [
       "可以同時量測晶圓的厚度與平坦度",
       "不需要打光就能取得彩色影像",
@@ -4433,7 +4066,7 @@
       "可以把檢測速度提高到一般可見光相機的十倍以上"
     ],
     "answer": 2,
-    "explanation": "教材寫 SWIR 可以看到 the defects, hidden cracks, marks inside or opposite side of the wafer more efficiently，重點在能看出晶圓內部或背面的瑕疵與隱藏裂紋。厚度與平坦度量測、免打光彩色成像與十倍速度都不是教材的說法。",
+    "explanation": "SWIR 可以看到 the defects, hidden cracks, marks inside or opposite side of the wafer more efficiently，重點在能看出晶圓內部或背面的瑕疵與隱藏裂紋。厚度與平坦度量測、免打光彩色成像與十倍速度都不是 SWIR 的好處。",
     "fun_fact": "矽對短波紅外線有一定穿透性，所以才看得到晶圓背面與內部。",
     "region": "EMBA"
   },
@@ -4445,7 +4078,7 @@
     "category": "應用領域與未來發展",
     "difficulty": 2,
     "type": "choice",
-    "question": "教材舉的 MWIR（中波紅外）應用，是下列哪一項？",
+    "question": "MWIR（中波紅外）的應用是下列哪一項？",
     "options": [
       "塑膠材料的自動分類",
       "玻璃瓶內外壁的瑕疵檢查",
@@ -4453,7 +4086,7 @@
       "熱偵測與記憶體元件上 Thermal Emission 位置的定位"
     ],
     "answer": 3,
-    "explanation": "教材 MWIR 的兩頁分別是熱偵測，以及找出記憶體元件上的 Thermal Emission（熱發射）位置。其餘三項在教材中列在紅外線檢測的其他應用頁，不是 MWIR 這兩頁的內容。",
+    "explanation": "MWIR 的應用分別是熱偵測，以及找出記憶體元件上的 Thermal Emission（熱發射）位置。其餘三項屬於紅外線檢測的其他應用，不是 MWIR 的內容。",
     "fun_fact": "記憶體元件異常漏電時會局部發熱，用中波紅外線就能把位置指出來。",
     "region": "EMBA"
   },
@@ -4465,7 +4098,7 @@
     "category": "應用領域與未來發展",
     "difficulty": 1,
     "type": "choice",
-    "question": "教材在「智能檢測（AOI + AI）」那一頁列出的工具，是下列哪一組？",
+    "question": "「智能檢測（AOI + AI）」所用的工具，是下列哪一組？",
     "options": [
       "類神經網路之結合、Deep Learning 與 Data Flow Graph",
       "量測、計數、搜尋與解碼四大領域",
@@ -4473,28 +4106,8 @@
       "鹵素燈、氙素燈與 LED 光源"
     ],
     "answer": 0,
-    "explanation": "教材智能檢測那一頁在「工具」底下列出三項：類神經網路之結合、Deep Learning 與 Data Flow Graph。其餘三組分別是機器視覺的應用領域、系統硬體與光源種類，教材並未列為智能檢測的工具。",
-    "fun_fact": "教材把智能檢測列為機器視覺的未來發展方向，用的正是企業現在最常聽到的 AI 技術。",
-    "region": "EMBA"
-  },
-  {
-    "id": "emba-MVAPP-20",
-    "topic": "emba",
-    "unit": "MVAPP",
-    "unit_name": "應用領域與未來發展",
-    "category": "應用領域與未來發展",
-    "difficulty": 2,
-    "type": "choice",
-    "question": "教材列出的智能檢測工具中，哪一項被註明是 Google 的？",
-    "options": [
-      "Azure Machine Learning",
-      "Tensor",
-      "CNN",
-      "SVM"
-    ],
-    "answer": 1,
-    "explanation": "教材智能檢測那一頁只在 Tensor 後面加註 (Google)。依教材，Azure Machine Learning、CNN 與 SVM 都沒有附上公司名稱。",
-    "fun_fact": "",
+    "explanation": "智能檢測在「工具」底下列出三項：類神經網路之結合、Deep Learning 與 Data Flow Graph。其餘三組分別是機器視覺的應用領域、系統硬體與光源種類，不是智能檢測的工具。",
+    "fun_fact": "智能檢測是機器視覺的未來發展方向，用的正是企業現在最常聽到的 AI 技術。",
     "region": "EMBA"
   },
   {
@@ -4505,7 +4118,7 @@
     "category": "應用領域與未來發展",
     "difficulty": 1,
     "type": "choice",
-    "question": "教材的電子產業 OCR（文字辨識）應用，辨識的對象是什麼？",
+    "question": "電子產業的 OCR（文字辨識）應用，辨識的對象是什麼？",
     "options": [
       "包裝紙箱上的出貨標籤",
       "電路板上的彩色條紋",
@@ -4513,47 +4126,7 @@
       "產品包裝的封口位置"
     ],
     "answer": 2,
-    "explanation": "教材工業檢測應用範例那一頁寫的是「電子產業 OCR 應用：零件上刻印字元」。彩色條紋辨識是教材另外列的一項應用，不是 OCR 的對象；出貨標籤與封口位置教材並未提到。",
-    "fun_fact": "",
-    "region": "EMBA"
-  },
-  {
-    "id": "emba-MVAPP-22",
-    "topic": "emba",
-    "unit": "MVAPP",
-    "unit_name": "應用領域與未來發展",
-    "category": "應用領域與未來發展",
-    "difficulty": 2,
-    "type": "choice",
-    "question": "教材 IC 與電子業清單中的 BGA，全稱是什麼？",
-    "options": [
-      "Board Grade Assembly，印刷電路板組裝",
-      "Basic Grid Alignment，基本格線對位",
-      "Bump Gap Analysis，凸塊間距分析",
-      "Ball Grid Array，球閘陣列封裝"
-    ],
-    "answer": 3,
-    "explanation": "教材在 IC 及一般電子業的清單中註明 BGA 為 Ball Grid Array，中文是球閘陣列封裝。其餘三個英文全稱都不是教材寫的。",
-    "fun_fact": "",
-    "region": "EMBA"
-  },
-  {
-    "id": "emba-MVAPP-23",
-    "topic": "emba",
-    "unit": "MVAPP",
-    "unit_name": "應用領域與未來發展",
-    "category": "應用領域與未來發展",
-    "difficulty": 2,
-    "type": "choice",
-    "question": "教材 IC 與電子業的應用清單中，Flip Chip 的中文寫成什麼？",
-    "options": [
-      "薄膜封裝",
-      "覆晶",
-      "球閘陣列",
-      "晶圓級封裝"
-    ],
-    "answer": 1,
-    "explanation": "教材在 IC 及一般電子業的清單裡，把 Flip Chip 直接註為「覆晶」。其餘三個名稱，教材的清單中並未用來對應 Flip Chip。",
+    "explanation": "工業檢測應用範例中寫的是「電子產業 OCR 應用：零件上刻印字元」。彩色條紋辨識是另外一項應用，不是 OCR 的對象；出貨標籤與封口位置則未列入。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -4565,7 +4138,7 @@
     "category": "應用領域與未來發展",
     "difficulty": 1,
     "type": "choice",
-    "question": "依教材的產業清單，橡膠與塑膠製品業的典型應用是什麼？",
+    "question": "在機器視覺的產業應用清單中，橡膠與塑膠製品業的典型應用是什麼？",
     "options": [
       "鋼板尺寸與鑄件瑕疵的檢測",
       "瓶內液位高度與異物的檢測",
@@ -4573,68 +4146,8 @@
       "控制器紅外線熱像儀與纜線配置檢測"
     ],
     "answer": 2,
-    "explanation": "教材橡膠／塑膠製品這一列寫的是保特瓶口尺寸檢測與製品顏色分類檢測。其餘三個選項在教材中各自屬於別的產業類別。",
+    "explanation": "橡膠／塑膠製品這一類寫的是保特瓶口尺寸檢測與製品顏色分類檢測。其餘三個選項各自屬於別的產業類別。",
     "fun_fact": "瓶口尺寸稍有偏差就會漏氣漏液，是寶特瓶很關鍵的一道檢驗。",
-    "region": "EMBA"
-  },
-  {
-    "id": "emba-MVAPP-25",
-    "topic": "emba",
-    "unit": "MVAPP",
-    "unit_name": "應用領域與未來發展",
-    "category": "應用領域與未來發展",
-    "difficulty": 1,
-    "type": "choice",
-    "question": "教材把「白車身檢驗」列在哪一個產業的應用？",
-    "options": [
-      "機械工具與自動化機械",
-      "家電與辦公設備",
-      "金屬鋼鐵業",
-      "汽車工業"
-    ],
-    "answer": 3,
-    "explanation": "教材汽車工業這一列列出陶軸裁切定位、零件塗黃油檢測與白車身檢驗三項。白車身指車體焊接完成、還沒塗裝的車殼，屬於汽車組裝的檢驗。",
-    "fun_fact": "",
-    "region": "EMBA"
-  },
-  {
-    "id": "emba-MVAPP-26",
-    "topic": "emba",
-    "unit": "MVAPP",
-    "unit_name": "應用領域與未來發展",
-    "category": "應用領域與未來發展",
-    "difficulty": 1,
-    "type": "choice",
-    "question": "教材未來發展中列出的「Micron/Nano inspection」，指的是什麼？",
-    "options": [
-      "微米／奈米級的精密檢測",
-      "以微秒為單位的高速取像",
-      "微量試產階段的抽樣檢驗",
-      "微波頻段的非接觸量測"
-    ],
-    "answer": 0,
-    "explanation": "教材把 Micron/Nano inspection 列為機器視覺未來發展的方向之一，也就是把檢測推進到微米與奈米等級。其餘三個選項講的是時間、批量與電磁波頻段，與 micron／nano 所指的尺度無關，教材也沒有這些說法。",
-    "fun_fact": "",
-    "region": "EMBA"
-  },
-  {
-    "id": "emba-MVAPP-27",
-    "topic": "emba",
-    "unit": "MVAPP",
-    "unit_name": "應用領域與未來發展",
-    "category": "應用領域與未來發展",
-    "difficulty": 2,
-    "type": "choice",
-    "question": "教材的 IC 熱影像檢測範例中，棕色與藍色分別代表什麼？",
-    "options": [
-      "棕色代表瑕疵位置，藍色代表正常區域",
-      "棕色代表金屬材質，藍色代表塑膠封裝",
-      "棕色代表較高溫，藍色代表較低溫",
-      "棕色代表較低溫，藍色代表較高溫"
-    ],
-    "answer": 2,
-    "explanation": "教材熱影像檢測那一頁註明「棕色代表較高溫，藍色代表較低溫」。有一個選項把兩種顏色的高低溫對調，另外兩個把顏色解釋成材質或判定結果，都不是教材的說法。",
-    "fun_fact": "",
     "region": "EMBA"
   },
   {
@@ -4643,19 +4156,20 @@
     "unit": "MVAPP",
     "unit_name": "應用領域與未來發展",
     "category": "應用領域與未來發展",
-    "difficulty": 2,
+    "difficulty": 1,
     "type": "choice",
-    "question": "依教材的實踐步驟，「搜集製程資訊」要收集哪些內容？",
+    "question": "依導入的實踐步驟，適合優先導入機器視覺的對象應該具備什麼條件？",
     "options": [
-      "設備報價（Quotation）、交期（Lead time）與保固（Warranty）條件",
-      "客訴件數（Complaints）與退貨率（RMA rate）",
-      "操作人員的教育訓練（Training）時數與考核",
-      "Part rate、site requirement、Spec 與漸進式進步"
+      "單價最高、毛利最好的產品",
+      "不良率最高、客訴最多的產品",
+      "產線最新、設備最貴的站點",
+      "產品穩定成熟、換線變化較少、Spec 變異不大"
     ],
     "answer": 3,
-    "explanation": "教材實踐步驟的「搜集製程資訊」底下寫的是 Part rate、site requirement、Spec 與漸進式進步。報價交期、客訴退貨與教育訓練實務上也會用到，但不是教材列在這一步的內容。",
-    "fun_fact": "",
-    "region": "EMBA"
+    "explanation": "「確認實施之對象」寫明：產品穩定成熟、換線變化較少，Spec 變異不可太大。單價、毛利、不良率與設備新舊都不是篩選條件 —— 產品還在改版、規格一直變的站點，檢測規範訂不下來，系統很快就不準。",
+    "fun_fact": "這一條是導入成敗的分水嶺：挑錯對象，後面每一步都會白做。",
+    "region": "EMBA",
+    "excl": "newpart"
   },
   {
     "id": "emba-MVAPP-29",
@@ -4665,7 +4179,7 @@
     "category": "應用領域與未來發展",
     "difficulty": 1,
     "type": "choice",
-    "question": "教材在實踐步驟中反覆強調，導入前要先了解什麼？",
+    "question": "導入機器視覺的實踐步驟中反覆強調，導入前要先了解什麼？",
     "options": [
       "競爭對手導入了哪些設備",
       "視覺能做什麼、不能做什麼",
@@ -4673,8 +4187,8 @@
       "作業員對新設備的接受度"
     ],
     "answer": 1,
-    "explanation": "教材寫的是 Understand a vision can and cannot do，也就是先認清機器視覺的能力與限制，再決定要檢什麼、怎麼檢。其餘三項教材並未列為導入前的首要認知。",
-    "fun_fact": "教材第一頁的副標就是 To know how it can do。",
+    "explanation": "要先做到的是 Understand a vision can and cannot do，也就是先認清機器視覺的能力與限制，再決定要檢什麼、怎麼檢。其餘三項都不是導入前的首要認知。",
+    "fun_fact": "導入機器視覺的第一課就是 To know how it can do。",
     "region": "EMBA"
   },
   {
@@ -4685,7 +4199,7 @@
     "category": "應用領域與未來發展",
     "difficulty": 1,
     "type": "choice",
-    "question": "教材所列的三大效益中，「提供線上可靠之全檢」屬於哪一項？",
+    "question": "機器視覺的三大效益中，「提供線上可靠之全檢」屬於哪一項？",
     "options": [
       "效能",
       "成本",
@@ -4693,8 +4207,8 @@
       "彈性與擴充性"
     ],
     "answer": 0,
-    "explanation": "教材把效益分成成本（降低人事成本）、時效（提供快速可靠之檢驗）與效能（提供線上可靠之全檢），線上全檢對應的是效能。彈性並不在教材列的三項效益之中。",
-    "fun_fact": "教材在這一頁還加了一句 Never Get Tired，點出機器不會疲勞。",
+    "explanation": "三大效益分成成本（降低人事成本）、時效（提供快速可靠之檢驗）與效能（提供線上可靠之全檢），線上全檢對應的是效能。彈性並不在這三項效益之中。",
+    "fun_fact": "三大效益旁還加了一句 Never Get Tired，點出機器不會疲勞。",
     "region": "EMBA",
     "excl": "benefit3"
   },
@@ -4706,7 +4220,7 @@
     "category": "系統架構與打光",
     "difficulty": 2,
     "type": "choice",
-    "question": "依教材的系統架構，整套機器視覺系統是由哪幾個部分組成？",
+    "question": "依系統架構，整套機器視覺系統是由哪幾個部分組成？",
     "options": [
       "光源系統、傳輸系統、相機、影像擷取硬體、個人電腦、生產控制系統、Communication",
       "打光與取像、影像前處理、影像分析、特徵計算、計數、尺寸量測、表面瑕疵檢測、輸出檢測結果報表",
@@ -4714,8 +4228,8 @@
       "相機、個人電腦、機械手臂、條碼讀取機、網路交換器、雲端資料庫、報表印表機、無線基地台"
     ],
     "answer": 0,
-    "explanation": "教材的架構頁把整套系統拆成七個部分：光源系統、傳輸系統、相機、影像擷取硬體（Frame grabber）、個人電腦、生產控制系統（PLC）與 Communication。第二個選項是教材另一頁的「影像處理步驟」，那是流程不是元件；第三個選項是教材 Optical Hardware 那一頁列的光學配件，只涵蓋取像端；第四個選項的機械手臂與雲端資料庫不在教材的架構裡。",
-    "fun_fact": "教材把整套系統標示為 AVIS，七個部分少了任何一個，從取像到下判斷的鏈條就斷掉。",
+    "explanation": "系統架構把整套系統拆成七個部分：光源系統、傳輸系統、相機、影像擷取硬體（Frame grabber）、個人電腦、生產控制系統（PLC）與 Communication。第二個選項是「影像處理步驟」，那是流程不是元件；第三個選項是 Optical Hardware 列的光學配件，只涵蓋取像端；第四個選項的機械手臂與雲端資料庫不在系統架構裡。",
+    "fun_fact": "整套系統標示為 AVIS，七個部分少了任何一個，從取像到下判斷的鏈條就斷掉。",
     "region": "EMBA"
   },
   {
@@ -4726,7 +4240,7 @@
     "category": "機器視覺基礎與人眼",
     "difficulty": 1,
     "type": "choice",
-    "question": "教材用 5W2H 提問，其中一句是「What is AOI?」。AOI 這個縮寫的英文全稱是什麼？",
+    "question": "AOI 這個縮寫的英文全稱是什麼？",
     "options": [
       "Advanced Optical Imaging",
       "Automatic Object Identification",
@@ -4738,5 +4252,868 @@
     "fun_fact": "",
     "region": "EMBA",
     "excl": "aoi-acronym"
+  },
+  {
+    "topic": "emba",
+    "unit": "MVBASE",
+    "unit_name": "機器視覺基礎與人眼",
+    "category": "機器視覺基礎與人眼",
+    "type": "choice",
+    "region": "EMBA",
+    "id": "emba-MVBASE-32",
+    "difficulty": 1,
+    "question": "人眼視網膜上的感光細胞分成哪兩種？",
+    "options": [
+      "錐狀細胞（Cone）與桿狀細胞（Rod）",
+      "虹膜細胞（Iris）與水晶體細胞（Lens）",
+      "神經節細胞（Ganglion）與視神經盤細胞",
+      "角膜細胞（Cornea）與瞳孔細胞（Pupil）"
+    ],
+    "answer": 0,
+    "explanation": "人眼的感光細胞只有錐狀細胞（Cone）與桿狀細胞（Rod）兩種，視網膜邊緣區約有一億兩千萬個桿狀細胞、中心區約有六百五十萬個錐狀細胞。虹膜、水晶體、角膜與瞳孔是眼睛的光學構造，不負責感光；視神經盤正是沒有感光細胞的地方，也就是盲點。",
+    "fun_fact": "兩種細胞加起來，相當於一台 650 萬到 1 億 2 千萬畫素之間的相機。"
+  },
+  {
+    "topic": "emba",
+    "unit": "MVBASE",
+    "unit_name": "機器視覺基礎與人眼",
+    "category": "機器視覺基礎與人眼",
+    "type": "choice",
+    "region": "EMBA",
+    "id": "emba-MVBASE-33",
+    "difficulty": 2,
+    "question": "人眼的錐狀細胞（Cone）主要負責偵測什麼？",
+    "options": [
+      "物體移動的速度",
+      "顏色，而且負責看清細節",
+      "光線的偏振方向",
+      "物體與眼睛之間的距離"
+    ],
+    "answer": 1,
+    "explanation": "錐狀細胞集中在視網膜中心，負責辨色與解析細節，但需要足夠的亮度才能工作 —— 這就是為什麼光線一暗，人就看不出顏色。移動速度與距離是大腦整合雙眼訊號後的判斷，不是單一種感光細胞的功能；人眼完全無法分辨光的偏振方向。",
+    "fun_fact": "檢驗員在昏暗的廠區挑色差，靠的其實是不辨色的那一種細胞，所以挑不準。",
+    "excl": "conerod"
+  },
+  {
+    "topic": "emba",
+    "unit": "MVBASE",
+    "unit_name": "機器視覺基礎與人眼",
+    "category": "機器視覺基礎與人眼",
+    "type": "choice",
+    "region": "EMBA",
+    "id": "emba-MVBASE-34",
+    "difficulty": 2,
+    "question": "人眼的桿狀細胞（Rod）主要負責偵測什麼？",
+    "options": [
+      "顏色的細微差異，例如同一批產品的色差",
+      "物體表面的紋理方向與粗糙程度",
+      "明暗，在微弱光線下仍能看見但分辨不出顏色",
+      "物體的真圓度與外形尺寸是否超出公差"
+    ],
+    "answer": 2,
+    "explanation": "桿狀細胞分布在視網膜邊緣，對光極為敏感，負責弱光下的明暗感知，但不辨色。視網膜邊緣區約有一億兩千萬個桿狀細胞，數量遠多於中心區的錐狀細胞。辨色是另一種感光細胞的工作，紋理與尺寸判斷則是大腦的後續處理。",
+    "fun_fact": "夜裡看東西是灰的，就是因為此時只有這一種細胞還在工作。",
+    "excl": "conerod"
+  },
+  {
+    "topic": "emba",
+    "unit": "MVSYS",
+    "unit_name": "系統架構與打光",
+    "category": "系統架構與打光",
+    "type": "choice",
+    "region": "EMBA",
+    "id": "emba-MVSYS-32",
+    "difficulty": 1,
+    "question": "機器視覺規格中的 FOV（Field of View）指的是什麼？",
+    "options": [
+      "相機一次拍得到的實際範圍，也就是視野",
+      "鏡頭前端到待測物表面之間的距離",
+      "相機每秒可以拍攝並輸出的影像張數",
+      "感應晶片上水平與垂直的像素總數"
+    ],
+    "answer": 0,
+    "explanation": "FOV 是 Field of View，中文是視野 —— 相機透過鏡頭一次看得到的實際範圍，通常用寬 × 高的實際尺寸表示。第二個選項是工作距離（Working distance）、第三個是幀率（fps）、第四個是解析度，三者都是另外的規格。",
+    "fun_fact": "視野和解析度是一組取捨：視野拉大、同一塊晶片上每個像素要負責的實際尺寸就變粗。"
+  },
+  {
+    "id": "emba-MVAPP-31",
+    "topic": "emba",
+    "unit": "MVAPP",
+    "unit_name": "應用領域與未來發展",
+    "category": "應用領域與未來發展",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "下列哪一組，全部屬於機器視覺的檢測應用範圍？",
+    "options": [
+      "是否呈現、尺寸、面積、表面瑕疵",
+      "打光與取像、前處理、影像分析、檢測結果",
+      "光源系統、傳輸系統、相機、個人電腦",
+      "分析製程、確認對象、訂定規範、團隊合作"
+    ],
+    "answer": 0,
+    "explanation": "機器視覺的應用範圍講的是「可以檢測哪些項目」：東西在不在、尺寸、面積、表面瑕疵都屬於此類。第二組是處理一張影像的先後步驟，回答的是「怎麼處理影像」；第三組是系統由哪些硬體組成；第四組是導入時的實踐步驟，三者都不是檢測項目。",
+    "fun_fact": "同一套相機換個檢測項目，往往要重新設計打光與規範，所以導入前要先說清楚到底要檢什麼",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-MVAPP-32",
+    "topic": "emba",
+    "unit": "MVAPP",
+    "unit_name": "應用領域與未來發展",
+    "category": "應用領域與未來發展",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "膠囊包裝線要確認每一盒內的顆數是否足夠，屬於四大應用領域的哪一類？",
+    "options": [
+      "量測 (Measurement)",
+      "計數 (Counting)",
+      "搜尋／定位 (Location)",
+      "解碼 (Decoding)"
+    ],
+    "answer": 1,
+    "explanation": "要判斷的是數量夠不夠，答案是一個個數，屬於計數。這題不需要知道顆粒多大、在哪一格，也不需要讀取任何編碼資訊，所以不是其他三類。",
+    "fun_fact": "計數看似最單純，但顆粒互相重疊或黏在一起時，反而是最難處理的情況",
+    "excl": "mv4field",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-MVAPP-33",
+    "topic": "emba",
+    "unit": "MVAPP",
+    "unit_name": "應用領域與未來發展",
+    "category": "應用領域與未來發展",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "機械手臂要夾取輸送帶上的零件，視覺系統得先找出零件的位置與方向，屬於哪一類？",
+    "options": [
+      "量測 (Measurement)",
+      "計數 (Counting)",
+      "搜尋／定位 (Location)",
+      "解碼 (Decoding)"
+    ],
+    "answer": 2,
+    "explanation": "手臂要的是「東西在哪裡、朝哪個方向」，這是搜尋與定位，自動化機械的應用中也把裝配定位、加工定位列為此類。零件有幾個、尺寸多少、上面印什麼字，都不是這一題要回答的問題。",
+    "fun_fact": "定位算出來的座標與角度會直接餵給手臂或平台，所以定位誤差會原封不動變成組裝誤差",
+    "excl": "mv4field",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-MVAPP-34",
+    "topic": "emba",
+    "unit": "MVAPP",
+    "unit_name": "應用領域與未來發展",
+    "category": "應用領域與未來發展",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "要算出工件上的瑕疵佔了多少面積，屬於四大應用領域的哪一類？",
+    "options": [
+      "計數 (Counting)",
+      "量測 (Measurement)",
+      "搜尋／定位 (Location)",
+      "解碼 (Decoding)"
+    ],
+    "answer": 1,
+    "explanation": "圓面積、瑕疵面積屬於量測可處理的項目，因為要得到的是一個有單位的數值，屬於量測。只回答「有幾個瑕疵」才是計數，而這題要的是面積大小，也與位置、編碼無關。",
+    "fun_fact": "瑕疵面積可以換算成百分比門檻，讓允收標準從「看起來還可以」變成一個可以寫進規範的數字",
+    "excl": "mv4field",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-MVAPP-35",
+    "topic": "emba",
+    "unit": "MVAPP",
+    "unit_name": "應用領域與未來發展",
+    "category": "應用領域與未來發展",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "導入時機中所說的「人力檢驗太慢」，指的是什麼問題？",
+    "options": [
+      "檢驗人員需要長時間訓練",
+      "人工判定的標準前後不一致",
+      "檢驗紀錄要靠人工輸入電腦",
+      "檢驗速度無法配合生產速度"
+    ],
+    "answer": 3,
+    "explanation": "這一項講的是速度跟不上：人工檢驗的節奏趕不上產線的生產速度，檢驗站就變成瓶頸。訓練時間長、判定標準不一致、紀錄要人工輸入都是人工檢驗的其他困擾，但不是這一項所指的問題。",
+    "fun_fact": "檢驗跟不上產線時，現場常見的妥協是改成抽檢，風險就從漏檢變成「根本沒看到」",
+    "excl": "mvtiming",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-MVAPP-36",
+    "topic": "emba",
+    "unit": "MVAPP",
+    "unit_name": "應用領域與未來發展",
+    "category": "應用領域與未來發展",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "下列哪一種情況，屬於導入時機中的「人工無法或不易檢測」？",
+    "options": [
+      "產品真圓度要做 Go／No-Go 判定",
+      "作業環境危險，人員不宜靠近檢驗",
+      "同一規格長期大量生產",
+      "檢驗速度跟不上產線的生產速度"
+    ],
+    "answer": 1,
+    "explanation": "「人工無法或不易檢測」指的是產品太小、移動太快、數量太多或環境危險，人根本到不了現場或看不清楚，危險環境正是其中一例。真圓度判定屬於人力無法確實檢驗，大量生產自成一項，速度跟不上則是另一項，三者都另有歸屬。",
+    "fun_fact": "危險環境的檢測需求往往不是為了品質，而是為了把人從不該站的位置移開",
+    "excl": "mvtiming",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-MVAPP-37",
+    "topic": "emba",
+    "unit": "MVAPP",
+    "unit_name": "應用領域與未來發展",
+    "category": "應用領域與未來發展",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "下列哪一組，全部是機器視覺的未來發展方向？",
+    "options": [
+      "3D 精密量測、非可見光檢測、Robot Vision、智能檢測",
+      "打光與取像、影像前處理、影像分析、計數與量測、檢測結果之輸出",
+      "鹵素燈、高週波螢光燈、氙素燈、LED 燈源、雷射光源",
+      "是否呈現、尺寸與面積、結構性、表面瑕疵、顏色及樣式"
+    ],
+    "answer": 0,
+    "explanation": "未來發展談的是這套技術接下來往哪裡走：量測從平面走向立體、取像從可見光走向非可見光、檢測從固定機構走向機器人搭載，再加上與人工智慧結合的智能檢測。第二組是處理一張影像的步驟，第三組是可以選用的光源種類，第四組是現在就能檢的項目，都不是發展方向。",
+    "fun_fact": "這四個方向共同的特徵是「看得更立體、看見看不到的、自己會判斷」",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-MVAPP-38",
+    "topic": "emba",
+    "unit": "MVAPP",
+    "unit_name": "應用領域與未來發展",
+    "category": "應用領域與未來發展",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "在科學與文化研究的例子裡，把影像處理技術用在畫作上，目的是什麼？",
+    "options": [
+      "辨識畫作的作者與創作年代",
+      "估算畫作在市場上的價格",
+      "把畫作重建成立體的模型",
+      "還原畫作原始風貌、提高清晰度"
+    ],
+    "answer": 3,
+    "explanation": "把處理前後的畫作影像並排，就能說明影像處理可以讓已經劣化的畫面還原成接近原始的風貌，清晰度等條件也變得比較明顯。這個例子沒有涉及作者考證、價格評估，也不是做三維重建。",
+    "fun_fact": "同一套還原影像的手法，在工廠裡用來把被雜訊蓋住的瑕疵救回來",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-MVAPP-39",
+    "topic": "emba",
+    "unit": "MVAPP",
+    "unit_name": "應用領域與未來發展",
+    "category": "應用領域與未來發展",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "用衛星影像判讀颱風眼與外圍環流，屬於廣義 AOI 的哪一個應用層面？",
+    "options": [
+      "宇宙探測",
+      "軍警",
+      "遙測",
+      "多媒體技術"
+    ],
+    "answer": 2,
+    "explanation": "從空中或衛星對地球表面與大氣取像判讀，屬於遙測，航空遙測與衛星遙測都歸在這一層面。宇宙探測指的是太空計畫對外太空的觀測，與對地觀測方向相反；軍警與多媒體技術是另外兩個層面。",
+    "fun_fact": "地形遙測產生的高度影像，和工廠裡的 3D 形貌量測在原理上是同一件事，只是尺度差了好幾個量級",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-MVAPP-40",
+    "topic": "emba",
+    "unit": "MVAPP",
+    "unit_name": "應用領域與未來發展",
+    "category": "應用領域與未來發展",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "白車身檢驗與零件塗黃油檢測，是哪一個產業的機器視覺應用？",
+    "options": [
+      "金屬鋼鐵業",
+      "汽車工業",
+      "機械工具與自動化機械",
+      "電機工業"
+    ],
+    "answer": 1,
+    "explanation": "白車身是車體焊接完成、還沒進塗裝的狀態，塗黃油檢測則是確認零件上的油脂有沒有塗到位，兩者都是汽車組裝線上的檢測需求。金屬鋼鐵業看的是鋼板與鑄件，自動化機械看的是零件尺寸與裝配定位，電機工業看的是電線與纜線，都不是這兩個項目。",
+    "fun_fact": "白車身檢驗要同時處理大面積與反光的鈑金，是打光難度相當高的題目",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-MVAPP-41",
+    "topic": "emba",
+    "unit": "MVAPP",
+    "unit_name": "應用領域與未來發展",
+    "category": "應用領域與未來發展",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "鋼板尺寸檢測、鑄件瑕疵檢測與材料金像檢測，是哪一個產業的應用？",
+    "options": [
+      "橡膠與塑膠製品業",
+      "紡織與皮革工業",
+      "家電與辦公產品",
+      "金屬鋼鐵業"
+    ],
+    "answer": 3,
+    "explanation": "鋼板、鑄件與金相組織都是金屬材料本身的檢測對象，屬於金屬鋼鐵業，這一類還列了表面瑕疵與 3D 真圓度量測。橡膠塑膠業看的是瓶口尺寸與顏色分類，紡織皮革業看的是紋路與色差，家電辦公類看的是外殼印刷與條碼。",
+    "fun_fact": "材料金像檢測是把金屬剖面放大後判讀組織，檢測對象從「產品外觀」變成「材料內部結構」",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-MVBASE-35",
+    "topic": "emba",
+    "unit": "MVBASE",
+    "unit_name": "機器視覺基礎與人眼",
+    "category": "機器視覺基礎與人眼",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "把眼睛比成照相機、瞳孔比成口徑、虹膜比成光圈，這個類比要說明的是什麼？",
+    "options": [
+      "人眼的構造比鏡頭更為簡單",
+      "照相機是模仿人眼構造設計的",
+      "人眼的成像品質優於任何鏡頭",
+      "人眼與鏡頭遵循相同的光學原理"
+    ],
+    "answer": 3,
+    "explanation": "眼睛連同鏡頭更像是照相機，而且應用相同的光學原則，所以才能一項一項對應過去。這個類比的用意是讓人用光學鏡頭的概念去理解人眼，而不是在比構造誰簡單、成像誰好，也沒有說相機是依人眼設計出來的。",
+    "fun_fact": "有了這個對應關係，調整光圈與進光量的直覺就可以直接搬到工業相機的選配上",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-MVBASE-36",
+    "topic": "emba",
+    "unit": "MVBASE",
+    "unit_name": "機器視覺基礎與人眼",
+    "category": "機器視覺基礎與人眼",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "Mach Band 效應讓人觀察方塊之間的顏色，是要說明人眼在哪件事上容易被誤導？",
+    "options": [
+      "辨識畫面中的人物與色彩",
+      "判斷產品外觀有沒有瑕疵",
+      "快速對焦並跟上移動的物體",
+      "判斷相鄰區塊的明暗與顏色差異"
+    ],
+    "answer": 3,
+    "explanation": "Mach Band 效應讓相鄰方塊的交界看起來比實際更亮或更暗，說明人眼判斷明暗與顏色差異時會受到旁邊區塊影響，這正是顏色、明暗類的錯覺。另外三項的辨識力、瑕疵判斷力與動態性，反而是人眼的長處。",
+    "fun_fact": "這也是目視比色與灰階判定難以複製的原因，換一個人、換一盞燈，結論就可能不一樣",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-MVBASE-37",
+    "topic": "emba",
+    "unit": "MVBASE",
+    "unit_name": "機器視覺基礎與人眼",
+    "category": "機器視覺基礎與人眼",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "機器視覺「無環境限制」這項優點，在實務上代表什麼？",
+    "options": [
+      "能在沒有任何光源的條件下取像",
+      "不需要再設計專屬的打光方式",
+      "任何產品都不必重新調整設定",
+      "能在人員不宜靠近的環境持續檢測"
+    ],
+    "answer": 3,
+    "explanation": "人眼要在現場才看得到，所以危險環境、人員不宜停留的位置原本就難以檢驗；機器視覺不受這個限制，相機留在現場，人退到安全處看結果。不受可見光限制是另一項優點，與光源有無是不同的事；打光設計與產品換線的調整，反而都還是要做。",
+    "fun_fact": "把相機放進人進不去的位置，常常是導入機器視覺最早被接受的理由",
+    "excl": "mvadv",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-MVBASE-38",
+    "topic": "emba",
+    "unit": "MVBASE",
+    "unit_name": "機器視覺基礎與人眼",
+    "category": "機器視覺基礎與人眼",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "導入 AOI 後，不良品在製程早期就被攔下、不再往下游流出，最直接對應使用機器視覺的哪一個理由？",
+    "options": [
+      "提高產能",
+      "符合法規",
+      "減少瑕疵產出",
+      "Track and Trace"
+    ],
+    "answer": 2,
+    "explanation": "重點在於不良品被及早攔住、不再繼續產出與流出，對應的是減少瑕疵產出。提高產能講的是產線跑得更快、產出更多；符合法規與 Track and Trace 則是為了滿足外部要求與留下記錄，和這題描述的效果不同。",
+    "fun_fact": "瑕疵被攔在上游，省下的是後段所有已經投入在這件不良品上的加工成本",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-MVBASE-39",
+    "topic": "emba",
+    "unit": "MVBASE",
+    "unit_name": "機器視覺基礎與人眼",
+    "category": "機器視覺基礎與人眼",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "下列哪一組，全部是機器視覺相對於人眼的優點？",
+    "options": [
+      "辨識力、瑕疵判斷力、自動學習、高解析度",
+      "打光與取像、前處理、影像分析、檢測結果",
+      "量測、計數、搜尋定位、解碼",
+      "速度、無環境限制、無可見光限制、精準量測"
+    ],
+    "answer": 3,
+    "explanation": "人眼與機器視覺的對照表，把速度、無環境限制、無可見光限制與精準量測整組列在機器視覺這一側。第一組是人眼的長處；第二組是處理一張影像的步驟；第三組是四大應用領域，兩者都不是在比較人眼與機器視覺。",
+    "fun_fact": "對照表刻意把兩側並排，是要提醒導入前先想清楚：這項檢驗要的是人的判斷，還是機器的一致",
+    "excl": "mvadv",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-MVSYS-33",
+    "topic": "emba",
+    "unit": "MVSYS",
+    "unit_name": "系統架構與打光",
+    "category": "系統架構與打光",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "在影像處理流程中，取像完成之後、進入影像分析之前，要先做哪一步？",
+    "options": [
+      "計數與量測",
+      "檢測結果的輸出",
+      "前處理",
+      "尺寸或公差的比對"
+    ],
+    "answer": 2,
+    "explanation": "流程把前處理排在取像與影像分析之間，先把取回來的影像整理好，分析才有可靠的輸入。其他三個選項都是影像分析之後才發生的工作，不會在剛取像時就進行。",
+    "fun_fact": "前處理做得好不好，決定後面的分析是在找瑕疵，還是在跟雜訊奮鬥",
+    "region": "EMBA"
+  },
+  {
+    "topic": "emba",
+    "unit": "MVOPS",
+    "unit_name": "AOI 導入與驗收",
+    "category": "AOI 導入與驗收",
+    "type": "choice",
+    "region": "EMBA",
+    "id": "emba-MVOPS-01",
+    "difficulty": 1,
+    "question": "過殺（Over-kill，SMT 業界多稱 false call）率偏高時，工廠最直接付出的代價是什麼？",
+    "options": [
+      "取像與影像運算的時間變長，單件的檢測時間拉長",
+      "良品被攔下來，得一件件重看，複檢人力跟著變大",
+      "相機感應晶片的壽命明顯縮短，更換頻率跟著提高",
+      "檢測報表的資料量變大，伺服器的儲存成本上升"
+    ],
+    "answer": 1,
+    "explanation": "過殺是把良品判成不良。這些件要有人一件件再確認,多半複檢後救回,只有在複檢成本高於件值、或檢測本身具破壞性時才直接報廢 —— 不論哪一種,產出與人力都在損失。過殺確實也會拖慢流動,但那是複檢排隊造成的,不是取像或運算變慢;它不傷晶片,資料量的差異在成本上微不足道。",
+    "fun_fact": "SMT 業界把過殺稱作 false call，壓低它通常是 AOI 導入後的第一個改善目標。",
+    "excl": "verifyloop"
+  },
+  {
+    "topic": "emba",
+    "unit": "MVOPS",
+    "unit_name": "AOI 導入與驗收",
+    "category": "AOI 導入與驗收",
+    "type": "choice",
+    "region": "EMBA",
+    "id": "emba-MVOPS-02",
+    "difficulty": 2,
+    "question": "設備商聲稱其 AOI「檢出率 100%」，主管最該追問的下一個數字是什麼？",
+    "options": [
+      "系統的保固年限有幾年",
+      "相機的像素數有多少",
+      "軟體支援幾種影像檔案格式",
+      "過殺率是多少"
+    ],
+    "answer": 3,
+    "explanation": "把判定門檻壓到極嚴,檢出率很容易做到 100% —— 代價是大量良品被誤判,所以只報檢出率不報過殺率的數字是沒有意義的。像素多寡要搭配最小可檢缺陷尺寸才有意義,但不是這一刻最該追的數字;保固與檔案格式和檢測能力無關。",
+    "fun_fact": "",
+    "excl": "killrate"
+  },
+  {
+    "topic": "emba",
+    "unit": "MVOPS",
+    "unit_name": "AOI 導入與驗收",
+    "category": "AOI 導入與驗收",
+    "type": "choice",
+    "region": "EMBA",
+    "id": "emba-MVOPS-03",
+    "difficulty": 1,
+    "question": "在不良品流出代價高的產業，AOI 的門檻常刻意設成「寧可過殺，也不要漏檢」，理由是什麼？",
+    "options": [
+      "不良品流到客戶端的代價，通常遠高於廠內複檢的成本",
+      "過殺的件可以直接當良品出貨，所以不會造成任何損失",
+      "把門檻設嚴可以讓取像與運算的速度明顯變快",
+      "設備商的保固條款規定門檻必須設在這個方向"
+    ],
+    "answer": 0,
+    "explanation": "漏檢讓不良品流出去,可能換來客訴、退貨、賠償甚至整批召回;過殺只是廠內多花工。兩種錯誤的成本不對稱,所以門檻偏向寧可多抓一點。但這不是免費的:過殺率太高,作業員會對系統失去信任,開始跳過或草率複檢,漏檢反而回升。",
+    "fun_fact": "也有相反的場合:單價極低、客戶端影響小的零件，容忍一點漏檢反而比養一組複檢人力划算。",
+    "excl": "killrate"
+  },
+  {
+    "topic": "emba",
+    "unit": "MVOPS",
+    "unit_name": "AOI 導入與驗收",
+    "category": "AOI 導入與驗收",
+    "type": "choice",
+    "region": "EMBA",
+    "id": "emba-MVOPS-04",
+    "difficulty": 2,
+    "question": "要驗證一套 AOI 的漏檢率，廠方必須先準備什麼？",
+    "options": [
+      "一份產線最近三個月的生產排程、工單與產量紀錄",
+      "設備商提供的原廠校正報告與保固證明等文件",
+      "一批全新未使用的良品，數量準備得越多越好",
+      "一組已知不良的標準樣品，缺陷型態要涵蓋要抓的種類"
+    ],
+    "answer": 3,
+    "explanation": "漏檢率是「真的不良卻被放過去」的比例,所以得先有一批已知是不良的件,而且缺陷型態要涵蓋這條線真正要抓的那幾種,才驗得出來。只有良品驗不出漏檢(全判良也是 100% 通過);排程紀錄與原廠文件都不是量測依據。",
+    "fun_fact": "業界的驗收規格常寫成「在議定的 N 件缺陷樣品上零漏檢」，那個樣品組就是談判的重點。",
+    "excl": "acceptsample"
+  },
+  {
+    "id": "emba-MVOPS-05",
+    "topic": "emba",
+    "unit": "MVOPS",
+    "unit_name": "AOI 導入與驗收",
+    "category": "AOI 導入與驗收",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "一條產線導入 AOI 之後，下列哪一類檢驗工作最不適合交給機器、仍該留給人判斷？",
+    "options": [
+      "外觀允收標準的訂定與爭議時的最終認定",
+      "工件的長度與孔徑是否落在公差內",
+      "托盤上的零件顆數是否足夠",
+      "零件上的條碼與刻印字元是否正確"
+    ],
+    "answer": 0,
+    "explanation": "外觀標準本身是可以量化的 —— 瑕疵尺寸用量規量、顏色用色差儀判,界限樣品還要與客戶簽認。真正交不出去的是「標準怎麼訂、邊界的件怎麼認定」,那一關仍然要人、必要時連同客戶一起拍板。另外三項都有明確數值或明確的有無可比對,正是機器判定最穩定的地方。",
+    "fun_fact": "業界會定期讓幾位檢驗員判同一批件，用彼此的一致率來看這條標準到底訂得清不清楚。",
+    "region": "EMBA",
+    "excl": "eyevsmv"
+  },
+  {
+    "id": "emba-MVOPS-06",
+    "topic": "emba",
+    "unit": "MVOPS",
+    "unit_name": "AOI 導入與驗收",
+    "category": "AOI 導入與驗收",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "AOI 判為不良的件由人工再確認之後，這些確認結果最大的管理價值是什麼？",
+    "options": [
+      "讓作業員熟悉系統的操作與保養流程",
+      "分出誤判與真不良，作為修正門檻的依據",
+      "把當班的產出與稼動率紀錄得更完整",
+      "判斷產線的排程是否需要重新安排"
+    ],
+    "answer": 1,
+    "explanation": "人工再確認會把 AOI 判出來的「不良」分成兩堆:真的不良與誤判。兩堆的比例與分布,就是日後調整判定條件、補強缺陷定義最直接的依據,所以這些紀錄要留存也要定期回頭看。熟悉操作、稼動率紀錄與排程調整都是別的事。",
+    "fun_fact": "",
+    "region": "EMBA",
+    "excl": "verifyloop"
+  },
+  {
+    "id": "emba-MVOPS-07",
+    "topic": "emba",
+    "unit": "MVOPS",
+    "unit_name": "AOI 導入與驗收",
+    "category": "AOI 導入與驗收",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "評估 AOI 投資效益時，把「原本的檢驗人力可以全部省下」列進計算，問題在哪裡？",
+    "options": [
+      "檢驗人力的薪資不應列入設備投資的效益計算",
+      "人力節省的效果通常要等三年以後才會出現",
+      "再確認與設備維護仍要人，省下的是全檢工時",
+      "人力成本在製造總成本中占比太小可以忽略"
+    ],
+    "answer": 2,
+    "explanation": "導入之後全檢的工時確實由機器吃下來，但被判不良的件要有人處理、樣品與設備要有人顧，人力是轉位而不是歸零。把人力當成全部省下來算，投報率會算得太漂亮，上線後的落差就變成爭議。",
+    "fun_fact": "實務上這筆帳通常寫成「檢驗工時下降幾成」，而不是「可以裁掉幾個人」。",
+    "region": "EMBA",
+    "excl": "verifyloop"
+  },
+  {
+    "id": "emba-MVOPS-08",
+    "topic": "emba",
+    "unit": "MVOPS",
+    "unit_name": "AOI 導入與驗收",
+    "category": "AOI 導入與驗收",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "廠方想用「跟著產線實際流量跑一個月」來驗收 AOI 的漏檢率，這個做法的根本問題是什麼？",
+    "options": [
+      "一個月不足以讓設備完成校正與暖機的程序",
+      "產線流量太大，檢測影像會多到無法保存整理",
+      "現場的溫度與振動會讓驗收出來的數字偏向樂觀",
+      "真實不良太少，期間內的不良件算不出可信比例"
+    ],
+    "answer": 3,
+    "explanation": "漏檢率的分母是「真的不良件」。製程穩定的線本來不良率就很低，跑一個月可能只出現個位數的不良件，比例一碰到一兩件就上下跳，沒有驗收效力。校正與暖機在驗收前就該完成；影像量大是儲存問題，不是統計問題；溫度與振動會造成干擾，但不會只往樂觀的方向偏。更根本的是跟著產線跑沒有正確答案可比 —— 要知道漏了幾件,得把 AOI 判良的件全部再人工重檢一遍。",
+    "fun_fact": "產線實際流量比較適合用來看過殺與稼動的狀況，那兩個數字每天都湊得到量。",
+    "region": "EMBA",
+    "excl": "acceptsample"
+  },
+  {
+    "id": "emba-MVOPS-09",
+    "topic": "emba",
+    "unit": "MVOPS",
+    "unit_name": "AOI 導入與驗收",
+    "category": "AOI 導入與驗收",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "AOI 的驗收條件只寫「檢出率需達 99% 以上」，為什麼不足以作為合約依據？",
+    "options": [
+      "未指明測試件數與缺陷型態，同一個數字可以被做出來",
+      "99% 這個水準在業界普遍被認為偏低而不可接受",
+      "檢出率必須由第三方實驗室出具報告才有效力",
+      "百分比會隨產量變動，應改寫成每月的不良件數"
+    ],
+    "answer": 0,
+    "explanation": "同一台設備，在三件好抓的大缺陷上測，和在數十件涵蓋各種型態的件上測，算出來的「檢出率」意義完全不同。測試件數、缺陷型態與判定基準要一起寫進條款，數字才綁得住對方。99% 本身沒有絕對好壞，要看產業與缺陷後果；第三方報告與每月件數都不是這一條真正的缺口。",
+    "fun_fact": "",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-MVOPS-10",
+    "topic": "emba",
+    "unit": "MVOPS",
+    "unit_name": "AOI 導入與驗收",
+    "category": "AOI 導入與驗收",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "準備 AOI 驗收要用的缺陷樣品組時，為什麼不能只放缺陷明顯的件？",
+    "options": [
+      "明顯缺陷的件取得成本太高，不容易湊到足夠數量",
+      "接近規格邊緣的件才分得出設備真正的判定能力",
+      "明顯的缺陷件放久會氧化變色，不適合長期保存",
+      "設備商通常拒絕用明顯缺陷的件進行驗收測試"
+    ],
+    "answer": 1,
+    "explanation": "大而明顯的缺陷幾乎任何設備都抓得到，用這種件驗收，過關與否看不出差別。真正會變成爭議與客訴的是接近規格邊緣的件，樣品組必須把這一段蓋進去，驗收數字才反映得出上線後的表現。保存與取得成本都是要處理的細節，但不是只放明顯件的主要問題。",
+    "fun_fact": "接近邊緣的件常常是從歷史不良品裡一件件挑出來的，挑齊一組往往要花好幾個月。",
+    "region": "EMBA",
+    "excl": "acceptsample"
+  },
+  {
+    "id": "emba-MVOPS-11",
+    "topic": "emba",
+    "unit": "MVOPS",
+    "unit_name": "AOI 導入與驗收",
+    "category": "AOI 導入與驗收",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "AOI 用的 LED 光源隨使用時間亮度衰減，對判定最直接的影響是什麼？",
+    "options": [
+      "相機的視野範圍跟著縮小",
+      "鏡頭的焦距被改變，影像邊緣開始出現模糊",
+      "影像整體變暗，原先訂好的灰階門檻跟著失準",
+      "影像的色彩飽和度提高，顏色判定變得敏感"
+    ],
+    "answer": 2,
+    "explanation": "亮度掉下來,同一個良品拍出來的灰階值整體往下移,原本訂在某個灰階位置的門檻就相對變嚴或變鬆,判定開始飄。視野由鏡頭與工作距離決定、焦距是光學結構,而亮度衰減不會讓顏色變得更飽和。",
+    "fun_fact": "所以光源壽命在規格上常寫成「亮度衰減到初始值的某個百分比」，而不是寫到完全不亮。",
+    "region": "EMBA",
+    "excl": "drift"
+  },
+  {
+    "id": "emba-MVOPS-12",
+    "topic": "emba",
+    "unit": "MVOPS",
+    "unit_name": "AOI 導入與驗收",
+    "category": "AOI 導入與驗收",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "AOI 上線穩定之後，為什麼還要固定拿同一組樣品定期重測，而不是等客訴再處理？",
+    "options": [
+      "重測可以順便提高系統的檢測速度與稼動率",
+      "客訴資料的可信度不足，不能作為改善依據",
+      "定期重測可以取代設備的清潔與保養工作",
+      "系統是慢慢偏掉的，固定基準才量得出偏移"
+    ],
+    "answer": 3,
+    "explanation": "設備走樣通常不是一夜之間，而是一點一點累積，單看每天的判定結果不容易立刻發現。拿同一組件固定重測，判定一改變就有比較的基準，可以在不良流出去之前處理掉。等客訴才知道，代價已經付出去了；重測與速度、保養都不是替代關係。固定樣品重測也不是唯一的辦法,統計上盯過殺率或異常分數的分布一樣看得出偏移,兩者常常並用。",
+    "fun_fact": "這類定期重測用的件在管理上會被當成量具看待，要有編號與保管責任。",
+    "region": "EMBA",
+    "excl": "drift"
+  },
+  {
+    "id": "emba-MVOPS-13",
+    "topic": "emba",
+    "unit": "MVOPS",
+    "unit_name": "AOI 導入與驗收",
+    "category": "AOI 導入與驗收",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "固定工件的治具鬆動，每一件的擺放偏移量超出系統定位補償的能力，AOI 會出現什麼狀況？",
+    "options": [
+      "固定的檢測區域框到錯的位置，判定不再穩定",
+      "影像檔案變大，資料的儲存量快速增加",
+      "相機的感測晶片開始累積雜訊，影像變得粗糙",
+      "系統的運算時間被拉長，檢測跟不上產線節拍"
+    ],
+    "answer": 0,
+    "explanation": "檢測區域是依照「工件固定在某個位置」設定的。AOI 多半有定位補償,會依實際偏移把檢測框平移修正,小幅偏移抓得回來;一旦超出補償範圍,原本該看接點的框就可能框到旁邊的材料,好的被判壞、壞的落在框外沒被看到。檔案大小、晶片雜訊與運算時間各有自己的成因。",
+    "fun_fact": "所以現場在排查判定飄移時，常常先去量治具與定位，而不是先動門檻。",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-MVOPS-14",
+    "topic": "emba",
+    "unit": "MVOPS",
+    "unit_name": "AOI 導入與驗收",
+    "category": "AOI 導入與驗收",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "一套新的檢測設備通過驗收、正式上線的前一段時間，現場通常讓原本的人工檢驗與新設備並行一陣子，主要目的是什麼？",
+    "options": [
+      "讓設備商有時間把剩下的教育訓練與文件補完",
+      "在真實生產條件下比對兩邊的判定差異",
+      "攤平設備投資的折舊，讓當期帳面成本好看",
+      "滿足法規對新設備必須試用三個月的規定"
+    ],
+    "answer": 1,
+    "explanation": "驗收是在議定的樣品組與條件下做的,產線上的真實狀況更雜 —— 料件批次、環境、作業習慣都會帶出驗收時沒出現的情形。兩邊並行一段時間、把判定不一致的件挑出來看,才有機會在人力完全撤掉之前補起來。教育訓練與折舊都不是並行的理由;法規也沒有統一規定新設備的試用期長度。",
+    "fun_fact": "並行期要多長沒有定論，通常看這條線的不良後果有多嚴重，以及驗收樣品組蓋得夠不夠全。",
+    "region": "EMBA",
+    "excl": "acceptsample"
+  },
+  {
+    "id": "emba-MVOPS-15",
+    "topic": "emba",
+    "unit": "MVOPS",
+    "unit_name": "AOI 導入與驗收",
+    "category": "AOI 導入與驗收",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "有些客戶在合約裡要求檢測的判定結果必須「說得出理由」，主要是為了什麼？",
+    "options": [
+      "確保供應商不會把檢測工作轉給第三方",
+      "讓檢測結果可以直接換算成製程的良率指標",
+      "事後追溯爭議時，能逐件說明當初依什麼判定",
+      "確保檢測設備的保固與維護責任歸屬清楚"
+    ],
+    "answer": 2,
+    "explanation": "在醫療器材、車用與航太這類受規範的供應鏈裡,允收基準要事前核准,每一件的判定結果要連得回產品識別、以及當時的設定與版本,被回頭稽核時才交代得出來。其他三項是別的管理目的,不是這條要求要解決的事。",
+    "fun_fact": "這也是規範嚴格的產業要換用新式判定方法時，最常卡住的一關。",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-MVOPS-16",
+    "topic": "emba",
+    "unit": "MVOPS",
+    "unit_name": "AOI 導入與驗收",
+    "category": "AOI 導入與驗收",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "一座以規則式 AOI 為主的工廠接到新料號，上線前主要的工作量會落在哪裡？",
+    "options": [
+      "重新蒐集並整理大量的缺陷影像",
+      "更換相機與鏡頭以配合新的材質",
+      "改寫設備的底層程式或更換軟體供應商",
+      "重新設定檢測區域與門檻並試跑驗證"
+    ],
+    "answer": 3,
+    "explanation": "規則式做法的能力綁在人訂的條件上,換了料號、甚至只是換了供應商,表面狀態一變,原本調好的區域與門檻就不再適用,必須重新設定並用實際料件跑過才算數。蒐集影像是另一條路線的成本;相機鏡頭只在視野或精度不夠時才動;底層程式不必動,更不必換供應商。",
+    "fun_fact": "",
+    "region": "EMBA",
+    "excl": "newpart"
+  },
+  {
+    "id": "emba-MVOPS-17",
+    "topic": "emba",
+    "unit": "MVOPS",
+    "unit_name": "AOI 導入與驗收",
+    "category": "AOI 導入與驗收",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "把少量缺陷影像做翻轉、位移、改亮度來擴增資料，主要的限制是什麼？",
+    "options": [
+      "變出來的仍是同一批缺陷，沒見過的型態還是抓不到",
+      "擴增後的影像會覆蓋原始檔案，造成資料無法回溯",
+      "擴增只能用在彩色影像，灰階影像並不適用",
+      "擴增會讓訓練時間拉長到原來的十倍以上"
+    ],
+    "answer": 0,
+    "explanation": "這類擴增是在同一張缺陷上做幾何與亮度的變化，讓判定不要死記單張影像的細節；但缺陷的型態數量並沒有增加，沒出現過的型態，擴增也補不出來。檔案覆蓋是作業問題，彩色與灰階都能做，訓練時間的增幅看擴增倍率而定。",
+    "fun_fact": "所以擴增能改善的是判定的穩定度，不是涵蓋的缺陷種類。",
+    "region": "EMBA",
+    "excl": "synthdata"
+  },
+  {
+    "id": "emba-MVOPS-18",
+    "topic": "emba",
+    "unit": "MVOPS",
+    "unit_name": "AOI 導入與驗收",
+    "category": "AOI 導入與驗收",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "設備商說缺陷樣本不足可以用軟體合成影像補足，主管在驗收時最該堅持什麼？",
+    "options": [
+      "要求對方公開合成影像所使用的演算法細節",
+      "最後的驗收成績必須在真實的缺陷件上測出來",
+      "要求合成影像的張數至少達到真實件的十倍",
+      "要求把合成影像與真實影像分成兩套模型處理"
+    ],
+    "answer": 1,
+    "explanation": "合成影像可以幫判定先學到一個雛形,但它和真實缺陷之間有落差,系統抓到的有可能是合成留下的痕跡。所以驗收與允收的數字要落在真實的缺陷件上,合成資料不能當成最後的成績單。（有些領域確實以人工製作的缺陷試片作為合格鑑定依據,但那要事前議定,不是用軟體生影像來替代。）演算法細節、張數倍率與模型拆分都是技術選擇,不是驗收的底線。",
+    "fun_fact": "",
+    "region": "EMBA",
+    "excl": "synthdata"
+  },
+  {
+    "id": "emba-MVOPS-19",
+    "topic": "emba",
+    "unit": "MVOPS",
+    "unit_name": "AOI 導入與驗收",
+    "category": "AOI 導入與驗收",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "「等缺陷影像蒐集到足夠數量再讓系統上線」在實務上常常等不到，原因是什麼？",
+    "options": [
+      "缺陷影像的保存年限有限，放久就會失去效力",
+      "法規不允許工廠長期保留不良品與它的影像",
+      "製程越穩定缺陷越少，湊齊時產品可能已換代",
+      "標註所需的工具每隔一兩年就得全面更換一次"
+    ],
+    "answer": 2,
+    "explanation": "不良率低是製程管理的成果,卻讓缺陷影像變成稀缺品;罕見的型態一年只出現幾件,等湊到「足夠」,產品的生命週期可能已經走完。所以實務上要嘛先用手上的量上線、再邊跑邊補,要嘛改走「只用良品訓練」那條路,繞過缺陷樣本不足的問題。保存年限、法規與工具更換都不是等不到的原因。",
+    "fun_fact": "也因此有些產線會刻意把不良品留下來建檔，不直接報廢 —— 但這要有人管，不是每條線都做得到。",
+    "region": "EMBA",
+    "excl": "synthdata"
+  },
+  {
+    "id": "emba-MVOPS-20",
+    "topic": "emba",
+    "unit": "MVOPS",
+    "unit_name": "AOI 導入與驗收",
+    "category": "AOI 導入與驗收",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "兩位人員對同一種缺陷的標註不一致，會對 AI 式檢測造成什麼後果？",
+    "options": [
+      "訓練資料的檔案格式不相容，無法合在一起使用",
+      "訓練的時間會因為資料互相衝突而大幅被拉長",
+      "標註過的件數被重複計算，資料量因此被高估",
+      "系統學到互相矛盾的範例，判定邊界變得模糊"
+    ],
+    "answer": 3,
+    "explanation": "同一種外觀被一個人標成不良、另一個人標成良品，系統拿到的就是互相打架的範例，學出來的判定邊界必然模糊，而且這個上限不是靠加大模型或多餘的資料就能解決。所以標註之前要先把缺陷定義與邊界案例講清楚，必要時做一致性的抽查。",
+    "fun_fact": "業界會定期讓幾位標註人員標同一批件，用彼此的一致率當成品質指標。",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-MVOPS-21",
+    "topic": "emba",
+    "unit": "MVOPS",
+    "unit_name": "AOI 導入與驗收",
+    "category": "AOI 導入與驗收",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "「導入 AOI 就可以提高產品的品質。」這個說法對不對？",
+    "options": [
+      "對",
+      "錯"
+    ],
+    "answer": 1,
+    "explanation": "品質是製造出來的，不是檢測出來的。AOI 做的是把不良品攔下來、不讓它流到客戶端，它本身不會讓製程變好 —— 良率要真的提升，得靠檢測資料回頭找出不良的原因、改製程。只靠加強檢測來追品質，檢測成本會一直往上加，不良率卻不動。",
+    "fun_fact": "這是品質管理的老命題：戴明（Deming）的十四項管理原則裡就有一條「停止靠檢驗來獲得品質」。",
+    "excl": "qualitybuilt"
   }
 ]
