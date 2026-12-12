@@ -35,6 +35,7 @@ app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_proto=1, x_host=1)
 # ---------------------------------------------------------------- 遊戲規則
 LIVES = 3
 TIME_LIMIT = {"choice": 15, "order": 25}   # 秒
+CALC_TIME = 30                              # 計算題至少給這麼久
 GRACE = 1.5                                 # 網路延遲容忍秒數
 GAME_TTL = 60 * 60                          # 一局最長保留 1 小時
 
@@ -86,7 +87,8 @@ COUNTS_MIN = 5                      # 一場最少 5 題,單元少於這個數�
 # 還沒有題目的單元不會出現在畫面上,補進來就會自動照這個順序排好。
 UNIT_ORDER = {
     "ai": [f"W{i}" for i in range(1, 17)] + ["MIX"],
-    "emba": ["MV", "MVBASE", "MVSYS", "MVAPP", "MVOPS", "AOI",
+    # AOI1213 放第一個:它是 2026-12-13 那堂課的複習考題,老師上課時第一眼就要找到
+    "emba": ["AOI1213", "MV", "MVBASE", "MVSYS", "MVAPP", "MVOPS", "AOI",
              "AIINTRO", "AGENTIC", "AIWAR", "USCN", "TWNOW"],
     # 機器學習:單元就是 W14_機器學習方法 底下的 11 個方法資料夾,順序照資料夾編號
     "ml": ["KM", "DB", "KNN", "VQ", "REG", "DT", "SVM", "GMM", "HC", "LR", "MLP"],
@@ -107,6 +109,7 @@ UNIT_NAMES = {
         "W16": "W16 主權 AI 與 AI 時代的你", "MIX": "綜合題組（跨週整合）",
     },
     "emba": {
+        "AOI1213": "20261213 AOI 考題",
         "MV": "機器視覺檢測技術",
         "MVBASE": "機器視覺基礎與人眼", "MVSYS": "系統架構與打光",
         "MVAPP": "應用領域與未來發展", "MVOPS": "AOI 導入與驗收",
@@ -140,6 +143,18 @@ BANK = load_all()
 def active(q):
     """題目可設 expires(YYYY-MM-DD),過了這天自動下架,例如會被打破的世界紀錄"""
     return not q.get("expires") or q["expires"] >= date.today().isoformat()
+
+
+def q_limit(q, base=None):
+    """這一題該給幾秒。
+
+    計算題(`calc: true`)要在手機上動筆算幾步,15 秒根本不夠 —— 學生會變成猜,
+    題目就白出了。所以遇到計算題自動放寬到 CALC_TIME(30 秒);
+    老師在主持台把時間調得比 30 秒更長時,以老師設定的為準(取大值)。
+    其餘題目完全照原本的規則,不受影響。
+    """
+    t = base if base else TIME_LIMIT.get(q.get("type"), 15)
+    return max(t, CALC_TIME) if q.get("calc") else t
 
 
 def active_bank(topic, region=None, unit=None):
@@ -286,6 +301,19 @@ def flatten(items):
     return out
 
 
+def drop_inclass(pool):
+    """拿掉「課堂題」。
+
+    課堂題是題幹指向課堂上剛放過的動畫、圖表或手算示範的題目(`inclass: true`),
+    例如「動畫範例的 45 顆水果用了哪兩個特徵」。老師單選那一個單元、剛放完動畫就考,
+    這種題目很好用;可是一旦混單元、不分單元或拿去單人練習,學生看不到那張圖,
+    就變成「沒頭沒尾」的題目 —— 所以只有「主持台 + 單選一個單元」才出,其餘場合一律不抽。
+
+    這些題目一題都沒刪,也沒改題幹;規則只在抽題這一層。
+    """
+    return [q for q in pool if not q.get("inclass")]
+
+
 def by_ratio(pool, n):
     """依 DIFF_MIX 的比例抽 n 題;某一級題目不夠時,缺的份額由其他級補上。
     以『抽題單位』為單位抽 —— 題組算一個單位,所以不會被拆開。"""
@@ -363,7 +391,7 @@ def by_units(cat, n, region, units, only_choice=False):
     """
     pools = {}
     for u in units:
-        p = active_bank(cat, region, u)
+        p = drop_inclass(active_bank(cat, region, u))   # 複選單元 → 課堂題不抽
         if only_choice:
             p = [q for q in p if q.get("type") == "choice"]
         pools[u] = p
@@ -399,7 +427,8 @@ def by_units(cat, n, region, units, only_choice=False):
     return flatten(items)
 
 
-def pick_questions(cat, n, region=None, unit=None, only_choice=False):
+def pick_questions(cat, n, region=None, unit=None, only_choice=False,
+                   allow_inclass=False):
     units = clean_units(unit)
     if cat == "news":
         pool = news.get_news_questions()
@@ -411,6 +440,8 @@ def pick_questions(cat, n, region=None, unit=None, only_choice=False):
         pool = active_bank(cat, region, units[0] if units else None)
     if only_choice:
         pool = [q for q in pool if q.get("type") == "choice"]
+    if not (allow_inclass and len(units) == 1):     # 只有主持台單選一個單元才出課堂題
+        pool = drop_inclass(pool)
     return by_ratio(list(pool), n)
 
 
@@ -596,7 +627,7 @@ def answer():
     if g["over"] or i != g["i"] or g["shown_at"] is None:
         return jsonify(error="題號不符"), 409
     q = g["questions"][i]
-    limit = TIME_LIMIT.get(q["type"], 15) + g["extra"]
+    limit = q_limit(q) + g["extra"]
     elapsed = time.time() - g["shown_at"]
     given = body.get("answer")
     timed_out = given is None or elapsed > limit + GRACE
@@ -702,7 +733,8 @@ def get_leaderboard():
     return jsonify(leaderboard.top(cat, period, limit=20))
 
 
-multiplayer.init(app, pick_questions, leaderboard.clean_name, TOPICS, clean_units, MAX_UNITS)
+multiplayer.init(app, pick_questions, leaderboard.clean_name, TOPICS, clean_units,
+                 MAX_UNITS, q_limit)
 
 @app.post("/api/class/summary")
 def class_summary():

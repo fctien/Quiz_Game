@@ -122,5 +122,44 @@ qs = app.pick_questions("ml", 30, None, ["KM", "DB", "KNN"], only_choice=True)
 ds = [q.get("difficulty", 2) for q in qs]
 ck("難度是不遞減的", ds == sorted(ds), ds)
 
+print("== 題組的前提必須在每個前端都印出來 ==")
+# 這是上線後使用者實際回報的缺陷:他玩單機版時第二、三題「沒頭沒尾」。
+# 伺服器端 public_question() 一直都有把 chain_intro 跟著每一題送出去,
+# 但 static/index.html(單機版)與 static/host.html(主持台)**從來沒有把它印出來** ——
+# 只有 static/play.html(學生手機)有。投影時全班看不到前提,單機版玩家也看不到。
+import pathlib
+for f in ("static/play.html", "static/host.html", "static/index.html"):
+    txt = (ROOT / f).read_text(encoding="utf-8")
+    ck(f"{f} 會顯示 chain_intro", "chain_intro" in txt,
+       "前端沒有引用 chain_intro,題組的後面幾題就會沒頭沒尾")
+txt = (ROOT / "multiplayer.py").read_text(encoding="utf-8")
+ck("伺服器每一題都送 chain_intro", "chain_intro" in txt)
+
+print("== 題組的每一題都要能只靠「前提 + 自己的題幹」作答 ==")
+# 一次只顯示一題、玩家翻不回去,所以題幹不可以用「承上」「此時」指回前一題。
+import json as _json, glob as _glob, collections as _c
+bad_intro, bad_ref, bad_same = [], [], []
+BACKREF = ("承上", "上一題", "上題", "前一題", "此時", "剛才", "剛剛")
+for f in sorted(_glob.glob(str(ROOT / "questions" / "*.json"))):
+    data = _json.load(open(f, encoding="utf-8"))
+    data = data if isinstance(data, list) else data["questions"]
+    groups = _c.defaultdict(list)
+    for q in data:
+        if q.get("chain"):
+            groups[q["chain"]].append(q)
+    for cid, members in groups.items():
+        intros = {m.get("chain_intro", "") for m in members}
+        for m in members:
+            if not m.get("chain_intro"):
+                bad_intro.append(m["id"])
+            for w in BACKREF:
+                if w in m["question"]:
+                    bad_ref.append(f'{m["id"]}:{w}')
+        if len(intros) > 1:
+            bad_same.append(cid)
+ck("每一題都帶著共用前提", not bad_intro, str(bad_intro[:5]))
+ck("組內的前提文字一致", not bad_same, str(bad_same[:5]))
+ck("題幹沒有「承上」這類指回前一題的字眼", not bad_ref, str(bad_ref[:5]))
+
 print(f"\n通過 {ok}　失敗 {fail}")
 sys.exit(1 if fail else 0)

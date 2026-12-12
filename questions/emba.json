@@ -875,7 +875,7 @@
     "category": "AOI 案例分享",
     "difficulty": 1,
     "type": "choice",
-    "question": "簡報中熱熔保險絲自動檢測系統主要抓哪些瑕疵？",
+    "question": "熱熔保險絲自動檢測系統主要抓哪些瑕疵？",
     "options": [
       "錫不足、空焊、錫橋、假焊",
       "缺角、崩邊、白點、彎腳",
@@ -915,7 +915,7 @@
     "category": "AOI 案例分享",
     "difficulty": 2,
     "type": "choice",
-    "question": "簡報的 Wire bonding 3D AOI 主要量測哪些項目？",
+    "question": "Wire bonding 3D AOI 主要量測哪些項目？",
     "options": [
       "金線線徑與銲點表面顏色差異",
       "晶片翹曲量與封膠厚度",
@@ -935,7 +935,7 @@
     "category": "AOI 案例分享",
     "difficulty": 1,
     "type": "choice",
-    "question": "簡報的精密鋼珠檢測，檢測項目包含下列何者？",
+    "question": "精密鋼珠的自動化外觀瑕疵檢測，檢測項目包含下列何者？",
     "options": [
       "圓度、真圓度、直徑、表面粗糙度",
       "鏽蝕、孔洞、平台、刮傷、髒污",
@@ -955,7 +955,7 @@
     "category": "AOI 案例分享",
     "difficulty": 1,
     "type": "choice",
-    "question": "簡報的玻璃瓶光學檢測，檢測項目包含下列何者？",
+    "question": "玻璃瓶光學檢測中，針對玻璃本體的檢測項目包含下列何者？",
     "options": [
       "異物、刮傷、燒傷、結石、破泡",
       "瓶口崩角、瓶身歪斜、容量不足",
@@ -975,7 +975,7 @@
     "category": "AOI 案例分享",
     "difficulty": 2,
     "type": "choice",
-    "question": "簡報的「自動六面檢測系統」主要是針對哪一類產品做外觀檢測？",
+    "question": "「自動六面檢測系統」主要是針對哪一類產品做外觀檢測？",
     "options": [
       "IC 封裝基板",
       "被動元件",
@@ -983,7 +983,7 @@
       "LED 晶粒"
     ],
     "answer": 1,
-    "explanation": "簡報寫明該機台「主要檢測被動元件六面之瑕疵」，案例清單中也列有 Chip Inductor Inspection；因 microcrack 不易檢出，才另外加入 DNN。",
+    "explanation": "該機台主要檢測被動元件六面之瑕疵，例如 Chip Inductor Inspection；因 microcrack 不易檢出，才另外加入 DNN。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -995,7 +995,7 @@
     "category": "AOI 案例分享",
     "difficulty": 1,
     "type": "choice",
-    "question": "簡報的自動化瓶蓋檢測系統會檢測瓶蓋的哪些面？",
+    "question": "自動化瓶蓋檢測系統針對髒污與印刷不良，會檢測瓶蓋的哪些面？",
     "options": [
       "正面、反面與側面",
       "只檢測正面與反面",
@@ -1075,7 +1075,7 @@
     "category": "AOI 案例分享",
     "difficulty": 1,
     "type": "choice",
-    "question": "簡報中的 RAVIS 指的是什麼系統？",
+    "question": "RAVIS 指的是什麼系統？",
     "options": [
       "機器人輔助視覺檢測系統",
       "快速自動視覺檢驗軟體",
@@ -1095,7 +1095,7 @@
     "category": "AOI 案例分享",
     "difficulty": 2,
     "type": "choice",
-    "question": "簡報指出 TSMC 現行 Probe Card 的量測方式為何？",
+    "question": "TSMC 現行 Probe Card 的量測方式為何？",
     "options": [
       "人工抽檢，用顯微鏡加光學尺判讀",
       "全檢，由自動探針台逐針自動量測",
@@ -1103,7 +1103,7 @@
       "全檢，以 3D 白光干涉儀掃描"
     ],
     "answer": 0,
-    "explanation": "簡報寫明廠內是人工抽檢，用 20 倍顯微鏡搭配光學尺，並由人工判定對焦準確度。",
+    "explanation": "廠內目前是人工抽檢，用 20 倍顯微鏡搭配光學尺，並由人工判定對焦準確度。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -1115,7 +1115,7 @@
     "category": "AOI 案例分享",
     "difficulty": 2,
     "type": "choice",
-    "question": "簡報的熱敏組檢測中，哪一項不良是靠 DNN 才突破的？",
+    "question": "熱敏組檢測中，哪一項不良是靠 DNN 才突破的？",
     "options": [
       "無晶片的判定",
       "晶片歪斜的判定",
@@ -1155,7 +1155,7 @@
     "category": "AOI 案例分享",
     "difficulty": 2,
     "type": "choice",
-    "question": "簡報中 Microcrack 瑕疵檢測（CNN）案的目的是什麼？",
+    "question": "Microcrack 瑕疵檢測（CNN）這個案子的目的是什麼？",
     "options": [
       "補足六面檢測機台看不到細微裂痕",
       "取代六面檢測機台的全部檢測項目",
@@ -1175,7 +1175,7 @@
     "category": "AOI 案例分享",
     "difficulty": 2,
     "type": "choice",
-    "question": "簡報指出一般 AOI 機台仍需大量人力介入在哪些環節？",
+    "question": "一般 AOI 機台仍需大量人力介入在哪些環節？",
     "options": [
       "光源選型、鏡頭採購與機構設計",
       "ROI 設定、編程修正與人工覆判",
@@ -1195,7 +1195,7 @@
     "category": "AOI 案例分享",
     "difficulty": 1,
     "type": "choice",
-    "question": "簡報的 PCBA 漏件及多件偵測採用哪一種模型？",
+    "question": "PCBA 漏件及多件偵測採用哪一種模型？",
     "options": [
       "YOLOv3",
       "ResNet50",
@@ -1215,7 +1215,7 @@
     "category": "AOI 案例分享",
     "difficulty": 3,
     "type": "choice",
-    "question": "簡報的電容定位案以 800x600 影像標記訓練、再以 1024x800 影像測試，簡報說明這代表什麼？",
+    "question": "電容定位案以 800x600 影像標記訓練、再以 1024x800 影像測試，這代表什麼？",
     "options": [
       "模型可容許不同尺度的影像做學習與測試",
       "訓練與測試影像的解析度必須完全一致",
@@ -1223,7 +1223,7 @@
       "標記影像越小訓練速度越快"
     ],
     "answer": 0,
-    "explanation": "簡報寫「以 800x600 標記作學習，另以 1024x800 之影像作測試，故可允許不同尺度之影像作學習及測試」。",
+    "explanation": "以 800x600 標記作學習，另以 1024x800 之影像作測試，故可允許不同尺度之影像作學習及測試。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -1275,7 +1275,7 @@
     "category": "AOI 案例分享",
     "difficulty": 1,
     "type": "choice",
-    "question": "簡報自承爭鮮案最大的缺點是什麼？",
+    "question": "爭鮮壽司辨識案最大的缺點是什麼？",
     "options": [
       "無法即時增加菜色，也不能自動學習",
       "辨識速度太慢，無法跟上迴轉台速度",
@@ -1283,7 +1283,7 @@
       "只能在光線充足的環境下正確辨識"
     ],
     "answer": 0,
-    "explanation": "簡報直言新菜色必須重新學習，且沒有自動學習功能，並自評這是該案的敗筆。",
+    "explanation": "新菜色必須重新學習，且沒有自動學習功能，這是該案的敗筆。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -1335,7 +1335,7 @@
     "category": "AOI 案例分享",
     "difficulty": 3,
     "type": "choice",
-    "question": "簡報的鋼珠亮傷檢測，用什麼取像技巧凸顯瑕疵？",
+    "question": "鋼珠亮傷檢測，用什麼取像技巧凸顯瑕疵？",
     "options": [
       "打背光，讓瑕疵形成黑色的剪影",
       "用同軸光，讓瑕疵反射出高亮點",
@@ -1355,7 +1355,7 @@
     "category": "AOI 案例分享",
     "difficulty": 2,
     "type": "choice",
-    "question": "簡報介紹的 DRAEM 由哪兩個子網路組成？",
+    "question": "DRAEM 由哪兩個子網路組成？",
     "options": [
       "生成子網路與對抗子網路",
       "編碼子網路與分割子網路",
@@ -1375,7 +1375,7 @@
     "category": "AOI 案例分享",
     "difficulty": 1,
     "type": "choice",
-    "question": "簡報用 SPADE 生成 PCB 瑕疵影像，是為了解決什麼問題？",
+    "question": "以 SPADE 生成 PCB 瑕疵影像，是為了解決什麼問題？",
     "options": [
       "瑕疵樣本數量不足",
       "檢測機台速度不夠",
@@ -1395,7 +1395,7 @@
     "category": "AOI 案例分享",
     "difficulty": 3,
     "type": "choice",
-    "question": "簡報中 SPADE 生成瑕疵影像時，輸入的是什麼？",
+    "question": "SPADE 生成瑕疵影像時，輸入的是什麼？",
     "options": [
       "不良品影像加上文字描述提示",
       "兩張良品影像做內插與混合",
@@ -1415,7 +1415,7 @@
     "category": "AOI 案例分享",
     "difficulty": 2,
     "type": "choice",
-    "question": "簡報用 Heatmap 分析生成影像後，發現 DNN 其實是看什麼？",
+    "question": "以 Heatmap 分析生成的瑕疵影像後，發現 DNN 其實是看什麼？",
     "options": [
       "瑕疵的邊緣輪廓，而不是內部紋理",
       "背景或其他特徵，而不是瑕疵本身",
@@ -1435,7 +1435,7 @@
     "category": "AOI 案例分享",
     "difficulty": 2,
     "type": "choice",
-    "question": "簡報用 Diffusion Model 生成瑕疵影像的做法是？",
+    "question": "用 Diffusion Model 生成瑕疵影像的做法是？",
     "options": [
       "Stable Diffusion 的超解析度放大",
       "Stable Diffusion 的影像風格轉換",
@@ -1455,7 +1455,7 @@
     "category": "AOI 案例分享",
     "difficulty": 2,
     "type": "choice",
-    "question": "簡報認為，為何要用深度學習取代商業定位軟體？",
+    "question": "為何要用深度學習取代商業定位軟體？",
     "options": [
       "安裝複雜、教育訓練久、售後服務不佳",
       "記憶體佔用大、當機頻繁、難以整合",
@@ -1463,7 +1463,7 @@
       "只支援彩色影像、無法處理金屬反光"
     ],
     "answer": 2,
-    "explanation": "簡報列出商業定位軟體的三個痛點：版權費高昂、適應性不足，以及多模型導致檢測效率低。",
+    "explanation": "商業定位軟體有三個痛點：版權費高昂、適應性不足，以及多模型導致檢測效率低。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -1475,7 +1475,7 @@
     "category": "AOI 案例分享",
     "difficulty": 2,
     "type": "choice",
-    "question": "簡報選用 RTMDet-R 做 Panel 定位的主要理由是什麼？",
+    "question": "選用 RTMDet-R 做 Panel 定位的主要理由是什麼？",
     "options": [
       "完全不需要標記資料即可訓練",
       "可直接輸出文字辨識的結果",
@@ -1483,7 +1483,7 @@
       "內建商業軟體的授權可免費用"
     ],
     "answer": 2,
-    "explanation": "簡報列的理由是模型設計較小、運算速度快、原始性能高，且部署簡單、開發容易。",
+    "explanation": "理由是模型設計較小、運算速度快、原始性能高，且部署簡單、開發容易。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -1495,7 +1495,7 @@
     "category": "AOI 案例分享",
     "difficulty": 2,
     "type": "choice",
-    "question": "簡報指出腳踏車車架編碼難以辨識，主要卡在什麼？",
+    "question": "腳踏車車架編碼難以辨識，主要卡在什麼？",
     "options": [
       "金屬材質、光線不均與污損",
       "編碼字元數量多達上百碼",
@@ -1515,7 +1515,7 @@
     "category": "AOI 案例分享",
     "difficulty": 2,
     "type": "choice",
-    "question": "簡報的無人機偵測案用了哪一組技術？",
+    "question": "無人機偵測案用了哪一組技術？",
     "options": [
       "Faster R-CNN 加上卡爾曼濾波追蹤",
       "YOLO11（簡報寫 Yolov11）加 Deep SORT 與 TensorRT",
@@ -1523,7 +1523,7 @@
       "OpenPose 加光流法做軌跡追蹤"
     ],
     "answer": 1,
-    "explanation": "該案以 YOLO（簡報寫 Yolov11，Ultralytics 官方名稱為 YOLO11）做偵測、Deep SORT 做跨影格追蹤，並以 TensorRT 加速，在 RTX 3060 上每秒 20~35 張。註：YOLO 系列版本更新快，此處指簡報製作當時採用的版本。",
+    "explanation": "該案以 YOLO（原始文件寫 Yolov11，Ultralytics 官方名稱為 YOLO11）做偵測、Deep SORT 做跨影格追蹤，並以 TensorRT 加速，在 RTX 3060 上每秒 20~35 張。註：YOLO 系列版本更新快，此處指該案開發當時採用的版本。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -1535,7 +1535,7 @@
     "category": "AOI 案例分享",
     "difficulty": 3,
     "type": "choice",
-    "question": "簡報的 MV Tools 系統校正模組包含哪些功能？",
+    "question": "MV Tools 的系統校正模組包含哪些功能？",
     "options": [
       "產能統計、良率分析與工單排程管理",
       "機械手臂校正與輸送帶速度同步",
@@ -1615,7 +1615,7 @@
     "category": "AOI 案例分享",
     "difficulty": 2,
     "type": "choice",
-    "question": "簡報用來生成 PCB 瑕疵影像的 SPADE（空間自適應標準化），原本是為了什麼任務而提出？",
+    "question": "用來生成 PCB 瑕疵影像的 SPADE（空間自適應標準化），原本是為了什麼任務而提出？",
     "options": [
       "由低解析度影像重建高解析度",
       "由語意分割圖合成照片級影像",
@@ -1663,7 +1663,7 @@
       "在不重新訓練的情況下直接提升模型準確率"
     ],
     "answer": 2,
-    "explanation": "Grad-CAM 用流入最後一層卷積層的梯度做出「粗略」的定位圖，只能看出模型關注哪些區域，不是精確分割，也不會改變模型效能；常被用來檢查模型是不是學到了資料集偏誤——正如簡報用 Heatmap 發現 DNN 其實在看背景。",
+    "explanation": "Grad-CAM 用流入最後一層卷積層的梯度做出「粗略」的定位圖，只能看出模型關注哪些區域，不是精確分割，也不會改變模型效能；常被用來檢查模型是不是學到了資料集偏誤——例如用 Heatmap 發現 DNN 其實在看背景。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -1675,7 +1675,7 @@
     "category": "美中競賽",
     "difficulty": 1,
     "type": "choice",
-    "question": "簡報開場引用的《日本第一》（Japan as Number One）作者是誰？",
+    "question": "《日本第一》（Japan as Number One）的作者是誰？",
     "options": [
       "杭亭頓（Samuel Huntington）",
       "佛里曼（Thomas Friedman）",
@@ -1683,7 +1683,7 @@
       "奈伊（Joseph Nye）"
     ],
     "answer": 2,
-    "explanation": "簡報以 1980 年代美國對日本的經濟施壓，作為理解今天美中科技競爭的歷史對照。",
+    "explanation": "1980 年代美國對日本的經濟施壓，是理解今天美中科技競爭的歷史對照。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -1735,7 +1735,7 @@
     "category": "美中競賽",
     "difficulty": 2,
     "type": "choice",
-    "question": "簡報指出 1987 年日本的 DRAM 產值約占全球多少？",
+    "question": "1987 年日本的 DRAM 產值約占全球多少？",
     "options": [
       "約 40%",
       "約 80%",
@@ -1755,7 +1755,7 @@
     "category": "美中競賽",
     "difficulty": 3,
     "type": "choice",
-    "question": "簡報提到 1995 年日本的人均 GDP 與美國相比如何？",
+    "question": "1995 年日本的人均 GDP 與美國相比如何？",
     "options": [
       "高出美國約 54%",
       "與美國大致相當",
@@ -1815,7 +1815,7 @@
     "category": "美中競賽",
     "difficulty": 2,
     "type": "choice",
-    "question": "簡報比較中美 AI 硬體時，指出兩者的製程差距大約是多少？",
+    "question": "比較中美的 AI 硬體，兩者的製程差距大約是多少？",
     "options": [
       "中國在先進製程上反而領先美國",
       "兩者製程已經完全同步",
@@ -1823,7 +1823,7 @@
       "中國約落後三個世代（3 奈米 vs 14 奈米）"
     ],
     "answer": 2,
-    "explanation": "簡報的判斷是：美國 4 奈米（NVIDIA GB200／NVL72，台積電 4NP）體積小、單位面積可放更多電晶體、耗能低；中國 7 奈米（中芯 N+2、華為昇騰）體積大、成本低、耗能高，約落後一個世代。",
+    "explanation": "美國 4 奈米（NVIDIA GB200／NVL72，台積電 4NP）體積小、單位面積可放更多電晶體、耗能低；中國 7 奈米（中芯 N+2、華為昇騰）體積大、成本低、耗能高，約落後一個世代。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -1855,7 +1855,7 @@
     "category": "美中競賽",
     "difficulty": 1,
     "type": "choice",
-    "question": "簡報歸納的「AI War 五大關鍵」是哪五項？",
+    "question": "「AI War 五大關鍵」是哪五項？",
     "options": [
       "晶片、能源、土地、法規、人口",
       "人才、算力、市場、資金、數據",
@@ -1863,7 +1863,7 @@
       "教育、國防、外交、貿易、金融"
     ],
     "answer": 1,
-    "explanation": "簡報也請學生自己給 1 到 10 分，比較中美在這五項上的相對強弱。",
+    "explanation": "可就這五項分別給 1 到 10 分，比較中美的相對強弱。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -1885,7 +1885,8 @@
     "answer": 1,
     "explanation": "中國那一欄則是政府與企業合力、擁有龐大用戶數據，兩邊的數據治理模式相當不同。",
     "fun_fact": "",
-    "region": "EMBA"
+    "region": "EMBA",
+    "inclass": true
   },
   {
     "id": "emba-US-12",
@@ -1895,7 +1896,7 @@
     "category": "美中競賽",
     "difficulty": 3,
     "type": "choice",
-    "question": "關於中美的 AI 人才，簡報的分析是什麼？",
+    "question": "關於中美的 AI 人才，下列哪一項分析正確？",
     "options": [
       "中國在論文數量與頂尖人才上都已超越美國",
       "美國在論文數量與頂尖人才上都仍大幅領先",
@@ -1915,7 +1916,7 @@
     "category": "美中競賽",
     "difficulty": 2,
     "type": "choice",
-    "question": "簡報列出的美國對中國三大手段，不包含下列何者？",
+    "question": "美國對中國的三大手段，不包含下列何者？",
     "options": [
       "晶片與 EDA、光刻機的出口管制",
       "禁止美國資金投入中國先進半導體與 AI",
@@ -1955,7 +1956,7 @@
     "category": "美中競賽",
     "difficulty": 1,
     "type": "choice",
-    "question": "面對美國的技術封鎖，簡報提到中國手上最關鍵的一張資源牌是什麼？",
+    "question": "面對美國的技術封鎖，中國手上最關鍵的一張資源牌是什麼？",
     "options": [
       "黃金儲備",
       "稀土出口管制",
@@ -1975,7 +1976,7 @@
     "category": "美中競賽",
     "difficulty": 3,
     "type": "choice",
-    "question": "簡報附註說明，稀土（Rare Earth Elements）指的是什麼？",
+    "question": "稀土（Rare Earth Elements）指的是什麼？",
     "options": [
       "地殼中含量極低的 7 種貴金屬",
       "鈧、釔與鑭系共 17 種金屬元素",
@@ -1995,7 +1996,7 @@
     "category": "美中競賽",
     "difficulty": 1,
     "type": "choice",
-    "question": "簡報列出的資料中心 GPU（H200、H100、H20、L20）中，記憶體最大的是哪一款？",
+    "question": "資料中心 GPU H200、H100、H20、L20 中，記憶體最大的是哪一款？",
     "options": [
       "H100（80GB HBM3）",
       "L20",
@@ -2035,7 +2036,7 @@
     "category": "美中競賽",
     "difficulty": 3,
     "type": "choice",
-    "question": "簡報認為，美國管制高階 AI 晶片時對 H20 相對寬鬆，主要理由是什麼？",
+    "question": "美國管制高階 AI 晶片時對 H20 相對寬鬆，主要理由是什麼？",
     "options": [
       "H20 無法用於訓練大模型，只能用於繪圖",
       "H20 的製程較舊，中國已有同級產品可以自製",
@@ -2043,7 +2044,7 @@
       "H20 算力低很多，但推論快、記憶體更大、價格約一半"
     ],
     "answer": 3,
-    "explanation": "簡報的理由是：H20 原始算力低很多（296 vs 1,979 TFLOPS，同口徑約 6.7 倍差距），但推論速度快、記憶體 96GB 大於 H100 的 80GB、功耗僅 400W、價格約一半（約 1.2～1.5 萬美元）。（史實補充：H100／H200 自 2023 年 10 月起即禁輸中國；H20 則在 2025 年 4 月被加上出口許可要求、7～8 月才恢復出貨。）",
+    "explanation": "理由是：H20 原始算力低很多（296 vs 1,979 TFLOPS，同口徑約 6.7 倍差距），但推論速度快、記憶體 96GB 大於 H100 的 80GB、功耗僅 400W、價格約一半（約 1.2～1.5 萬美元）。（史實補充：H100／H200 自 2023 年 10 月起即禁輸中國；H20 則在 2025 年 4 月被加上出口許可要求、7～8 月才恢復出貨。）",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -2095,7 +2096,7 @@
     "category": "美中競賽",
     "difficulty": 3,
     "type": "choice",
-    "question": "華為 CloudMatrix 384 與輝達 GB200 NVL72 相比，簡報的結論是什麼？",
+    "question": "華為 CloudMatrix 384 與輝達 GB200 NVL72 相比，算力與耗電的差異為何？",
     "options": [
       "算力約一半，但耗電只有四分之一",
       "算力與耗電都與 NVL72 相當",
@@ -2115,7 +2116,7 @@
     "category": "美中競賽",
     "difficulty": 1,
     "type": "choice",
-    "question": "簡報對「叢集運算（Cluster Computing）」的定義是什麼？",
+    "question": "「叢集運算（Cluster Computing）」指的是什麼？",
     "options": [
       "多台電腦連線協同工作，表現如同單一系統",
       "把多顆晶片堆疊封裝在同一個基板上",
@@ -2175,7 +2176,7 @@
     "category": "美中競賽",
     "difficulty": 2,
     "type": "choice",
-    "question": "簡報提到遊戲科學的代表作，是中國首款 3A 級遊戲，指的是哪一部？",
+    "question": "遊戲科學的代表作、也是中國首款 3A 級遊戲，指的是哪一部？",
     "options": [
       "《原神》",
       "《黑神話：悟空》",
@@ -2205,7 +2206,8 @@
     "answer": 3,
     "explanation": "常被引用的 557.6 萬美元其實是 DeepSeek-V3 技術報告揭露的最終一次預訓練 GPU 租用成本（不含前期研究與硬體購置），R1 的訓練成本官方從未公布。相較之下 GPT-4 的估計約 4,100 萬至 7,800 萬美元，甚至有一億美元以上的說法。",
     "fun_fact": "",
-    "region": "EMBA"
+    "region": "EMBA",
+    "inclass": true
   },
   {
     "id": "emba-US-28",
@@ -2235,7 +2237,7 @@
     "category": "美中競賽",
     "difficulty": 2,
     "type": "choice",
-    "question": "簡報把 AI War 的終極目標分成哪三個層面？",
+    "question": "AI War 的終極目標可分成哪三個層面？",
     "options": [
       "教育、產業、外交",
       "資金、人才、土地",
@@ -2255,7 +2257,7 @@
     "category": "美中競賽",
     "difficulty": 1,
     "type": "choice",
-    "question": "簡報把中美 AI 競賽的最終「聖杯」設定為什麼？",
+    "question": "中美 AI 競賽的最終「聖杯」是什麼？",
     "options": [
       "量子電腦商業化",
       "完全自主的晶片供應鏈",
@@ -2275,7 +2277,7 @@
     "category": "談台灣現狀與台灣病",
     "difficulty": 1,
     "type": "choice",
-    "question": "這份簡報的核心論點，用一句話說是什麼？",
+    "question": "關於台灣科技業的成功與社會制度的關係，下列哪一個判斷最站得住腳？",
     "options": [
       "只要半導體與 AI 持續領先，其他社會問題都會自然被解決",
       "台灣近年的經濟數據被高估，實際上並沒有真的變強",
@@ -2283,7 +2285,7 @@
       "台灣的產業升級其實失敗了，必須回頭重新發展傳統產業"
     ],
     "answer": 2,
-    "explanation": "簡報開宗明義：台灣的問題不是沒有成功產業，而是成功產業創造的紅利，能否支撐整個社會系統。",
+    "explanation": "台灣的問題不是沒有成功產業，而是成功產業創造的紅利，能否支撐整個社會系統。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -2295,7 +2297,7 @@
     "category": "談台灣現狀與台灣病",
     "difficulty": 2,
     "type": "choice",
-    "question": "簡報引用的資料中，台灣股市市值約 5.15 兆美元，已略高於哪一個經濟體？",
+    "question": "台灣股市市值約 5.15 兆美元，已略高於哪一個經濟體？",
     "options": [
       "香港",
       "南韓",
@@ -2303,7 +2305,7 @@
       "澳洲"
     ],
     "answer": 1,
-    "explanation": "簡報投影片 5 依影片畫面標示台灣股市市值約 5.15 兆美元，略高於南韓；此為影片畫面讀值，非官方統計，實際規模請以證交所／IMF 資料為準。",
+    "explanation": "台灣股市市值約 5.15 兆美元、略高於南韓，此為影片畫面讀值，非官方統計，實際規模請以證交所／IMF 資料為準。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -2315,7 +2317,7 @@
     "category": "談台灣現狀與台灣病",
     "difficulty": 2,
     "type": "choice",
-    "question": "台積電在 MSCI 新興市場指數中權重極高，簡報認為這帶來什麼後果？",
+    "question": "台積電在 MSCI 新興市場指數中權重極高，這會帶來什麼後果？",
     "options": [
       "台灣股市與全球被動資金的連動變得更緊密",
       "台灣企業獲利可以完全不受國際景氣影響",
@@ -2335,7 +2337,7 @@
     "category": "談台灣現狀與台灣病",
     "difficulty": 1,
     "type": "choice",
-    "question": "簡報指出台灣人均 GDP 從 2021 年的 33,111 美元升到 2025 年的 39,492 美元，逼近哪一個門檻？",
+    "question": "台灣人均 GDP 從 2021 年的 33,111 美元升到 2025 年的 39,492 美元，逼近哪一個門檻？",
     "options": [
       "3 萬美元",
       "4 萬美元",
@@ -2343,7 +2345,7 @@
       "6 萬美元"
     ],
     "answer": 1,
-    "explanation": "簡報同時提醒：人均 GDP 是總體平均，不等於每個職業的薪資都同步上升。",
+    "explanation": "須注意人均 GDP 是總體平均，不等於每個職業的薪資都同步上升。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -2355,7 +2357,7 @@
     "category": "談台灣現狀與台灣病",
     "difficulty": 1,
     "type": "choice",
-    "question": "依簡報整理，台灣 2025 年前五大出口品項不包含下列何者？",
+    "question": "台灣 2025 年前五大出口品項不包含下列何者？",
     "options": [
       "紡織與加工食品",
       "通訊視聽產品",
@@ -2403,7 +2405,7 @@
       "5 兆元產值與 15 萬個就業機會"
     ],
     "answer": 1,
-    "explanation": "簡報藉此指出：AI 建設越成功，人才重新分配的壓力就越大。",
+    "explanation": "AI 建設越成功，人才重新分配的壓力就越大。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -2415,7 +2417,7 @@
     "category": "談台灣現狀與台灣病",
     "difficulty": 1,
     "type": "choice",
-    "question": "簡報引用的職場缺工人數，從 2020 年低點約 55.4 萬，到 2026 年大約是多少？",
+    "question": "職場缺工人數從 2020 年低點約 55.4 萬，到 2026 年大約是多少？",
     "options": [
       "約 72.5 萬",
       "約 92.5 萬",
@@ -2435,7 +2437,7 @@
     "category": "談台灣現狀與台灣病",
     "difficulty": 3,
     "type": "choice",
-    "question": "上市櫃公司平均薪資排行榜上，簡報標示的榜首年薪大約是多少？",
+    "question": "上市櫃公司平均薪資排行榜上，榜首的年薪大約是多少？",
     "options": [
       "約 328.2 萬元",
       "約 428.2 萬元",
@@ -2455,7 +2457,7 @@
     "category": "談台灣現狀與台灣病",
     "difficulty": 3,
     "type": "choice",
-    "question": "對於「年輕人不願意投入公共服務」這個說法，簡報的看法是什麼？",
+    "question": "對於「年輕人不願意投入公共服務」這個說法，下列哪一個解讀較合理？",
     "options": [
       "確實是這一代年輕人缺乏服務熱忱",
       "不是不願意，是誘因結構把人推向高薪部門",
@@ -2475,7 +2477,7 @@
     "category": "談台灣現狀與台灣病",
     "difficulty": 2,
     "type": "choice",
-    "question": "簡報引用民國 112 年的數據，護理師的離職率與空缺率分別約為多少？",
+    "question": "依民國 112 年的數據，護理師的離職率與空缺率分別約為多少？",
     "options": [
       "離職率 9.05%、空缺率 12.61%",
       "離職率 12.61%、空缺率 9.05%",
@@ -2495,7 +2497,7 @@
     "category": "談台灣現狀與台灣病",
     "difficulty": 2,
     "type": "choice",
-    "question": "國軍志願役招募滿足率在簡報中呈現什麼趨勢？",
+    "question": "國軍志願役招募滿足率近年呈現什麼趨勢？",
     "options": [
       "由約 78.6% 上升到約 88.57%",
       "連續五年都維持在九成以上",
@@ -2503,7 +2505,7 @@
       "先下降後回升，已恢復到滿額"
     ],
     "answer": 2,
-    "explanation": "簡報指出，當年輕人口變少，國防、科技、照護與教育其實都在搶同一批人。",
+    "explanation": "當年輕人口變少，國防、科技、照護與教育其實都在搶同一批人。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -2515,7 +2517,7 @@
     "category": "談台灣現狀與台灣病",
     "difficulty": 2,
     "type": "choice",
-    "question": "簡報引用的調查顯示，社工的「重度過勞」比例大約是多少？",
+    "question": "調查顯示社工的「重度過勞」比例大約是多少？",
     "options": [
       "約 27.2%",
       "約 37.2%",
@@ -2535,7 +2537,7 @@
     "category": "談台灣現狀與台灣病",
     "difficulty": 3,
     "type": "choice",
-    "question": "簡報列出的三個直轄市中，社工缺額率最高的是哪一個？",
+    "question": "下列三個直轄市中，社工缺額率最高的是哪一個？",
     "options": [
       "新北市（36.9%）",
       "台北市（22.8%）",
@@ -2555,7 +2557,7 @@
     "category": "談台灣現狀與台灣病",
     "difficulty": 2,
     "type": "choice",
-    "question": "關於公務員離職率，簡報觀察到什麼現象？",
+    "question": "關於公務員離職率，近年可以觀察到什麼現象？",
     "options": [
       "只有中央政府上升，地方政府持平",
       "中央與地方都上升，地方政府更接近 15%",
@@ -2575,7 +2577,7 @@
     "category": "談台灣現狀與台灣病",
     "difficulty": 3,
     "type": "choice",
-    "question": "簡報列出的「教師荒」成因中，不包含下列何者？",
+    "question": "下列哪一項「不是」台灣「教師荒」的成因？",
     "options": [
       "薪資吸引力不足、調薪幅度有限",
       "師資培育名額遭到大幅刪減",
@@ -2583,7 +2585,7 @@
       "課綱與行政事務夾擊導致過勞"
     ],
     "answer": 1,
-    "explanation": "簡報列的四項成因是薪資、法律風險、行政負擔，以及重榜與報到流失；師培名額不在其中。",
+    "explanation": "四項成因是薪資、法律風險、行政負擔，以及重榜與報到流失；師培名額不在其中。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -2595,7 +2597,7 @@
     "category": "談台灣現狀與台灣病",
     "difficulty": 1,
     "type": "choice",
-    "question": "簡報引用的新生兒數從 2016 年的 208,440 人，到 2025 年畫面標示約多少？",
+    "question": "新生兒數從 2016 年的 208,440 人，到 2025 年約降到多少？",
     "options": [
       "約 187,000 人",
       "約 157,000 人",
@@ -2615,7 +2617,7 @@
     "category": "談台灣現狀與台灣病",
     "difficulty": 2,
     "type": "choice",
-    "question": "簡報把「結婚率下降」視為什麼樣的指標？",
+    "question": "「結婚率下降」可以視為什麼樣的指標？",
     "options": [
       "薪資、住房、工作壓力與社會信心的綜合指標",
       "單純是年輕人價值觀改變的結果",
@@ -2635,7 +2637,7 @@
     "category": "談台灣現狀與台灣病",
     "difficulty": 1,
     "type": "choice",
-    "question": "簡報引用的少年犯罪資料中，哪一類案件的年增率特別突出？",
+    "question": "少年犯罪資料中，哪一類案件的年增率特別突出？",
     "options": [
       "竊盜",
       "毒品",
@@ -2655,7 +2657,7 @@
     "category": "談台灣現狀與台灣病",
     "difficulty": 3,
     "type": "choice",
-    "question": "簡報推估全台約有多少青少年使用電子菸？",
+    "question": "全台推估約有多少青少年使用電子菸？",
     "options": [
       "約 1.4 萬名",
       "約 3.4 萬名",
@@ -2683,7 +2685,7 @@
       "約 12,569 件"
     ],
     "answer": 0,
-    "explanation": "簡報提醒這可能同時反映查緝加強與實際流通增加；包裹與線上交易讓毒品流通更隱蔽。",
+    "explanation": "這可能同時反映查緝加強與實際流通增加；包裹與線上交易讓毒品流通更隱蔽。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -2695,7 +2697,7 @@
     "category": "談台灣現狀與台灣病",
     "difficulty": 2,
     "type": "choice",
-    "question": "簡報引用 2025 年中央稅課收入預算約為多少？",
+    "question": "2025 年中央稅課收入預算約為多少？",
     "options": [
       "約 17,844 億元",
       "約 37,844 億元",
@@ -2703,7 +2705,7 @@
       "約 27,844 億元"
     ],
     "answer": 3,
-    "explanation": "稅收上升代表資本市場與企業獲利擴張；簡報的提問是這筆錢如何轉化為公共服務能力。",
+    "explanation": "稅收上升代表資本市場與企業獲利擴張；關鍵問題是這筆錢如何轉化為公共服務能力。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -2715,7 +2717,7 @@
     "category": "談台灣現狀與台灣病",
     "difficulty": 2,
     "type": "choice",
-    "question": "對於政府的穩物價措施，簡報的評價是什麼？",
+    "question": "對於政府的穩物價措施，下列哪一個評價較合理？",
     "options": [
       "有必要，但成本會轉由財政與國營事業承擔",
       "這些措施能同時解決短期壓力與長期的結構問題",
@@ -2735,7 +2737,7 @@
     "category": "談台灣現狀與台灣病",
     "difficulty": 2,
     "type": "choice",
-    "question": "簡報標示台電 2025 年的負債比大約是多少？",
+    "question": "台電 2025 年的負債比大約是多少？",
     "options": [
       "約 65.47%",
       "約 75.47%",
@@ -2755,7 +2757,7 @@
     "category": "談台灣現狀與台灣病",
     "difficulty": 3,
     "type": "choice",
-    "question": "簡報對「台灣是不是沒錢做公共投資」的判斷是什麼？",
+    "question": "關於「台灣是不是沒錢做公共投資」，下列哪一個判斷較站得住腳？",
     "options": [
       "不是沒錢，難在把科技紅利轉成公共服務能力",
       "確實沒有錢，必須先大幅舉債才有辦法投資",
@@ -2815,7 +2817,7 @@
     "category": "談台灣現狀與台灣病",
     "difficulty": 3,
     "type": "choice",
-    "question": "簡報認為台灣在移工議題上的角色正在如何轉變？",
+    "question": "台灣在移工議題上的角色正在如何轉變？",
     "options": [
       "從移工的輸出國，轉變為移工的輸入國",
       "從原本的開放政策，轉向全面限縮移工人數",
@@ -2855,7 +2857,7 @@
     "category": "談台灣現狀與台灣病",
     "difficulty": 1,
     "type": "choice",
-    "question": "對於校園霸凌通報件數上升（2024 年約 8,819 件），簡報的解讀是什麼？",
+    "question": "對於校園霸凌通報件數上升（2024 年約 8,819 件），下列哪一個解讀較合理？",
     "options": [
       "通報件數上升一定代表校園治安正在急速惡化",
       "數字上升主要是統計方式改變造成的，沒有太大實質意義",
@@ -3069,7 +3071,8 @@
     "answer": 0,
     "explanation": "Ponzo illusion 屬於「色彩／距離之錯覺」，說明的是大腦對尺寸與距離的誤判；鏡頭失真是光學設備的問題，色盲與眼睛疲勞也不是這張圖要說的事。",
     "fun_fact": "",
-    "region": "EMBA"
+    "region": "EMBA",
+    "inclass": true
   },
   {
     "id": "emba-MVBASE-17",
@@ -3128,7 +3131,8 @@
     "explanation": "人眼那一欄列出瑕疵判斷力，強調人對瑕疵的綜合判斷；另外三項都不在人眼那一欄。",
     "fun_fact": "",
     "region": "EMBA",
-    "excl": "eyevsmv"
+    "excl": "eyevsmv",
+    "inclass": true
   },
   {
     "id": "emba-MVBASE-20",
@@ -3146,7 +3150,7 @@
       "瑕疵判斷力"
     ],
     "answer": 2,
-    "explanation": "對照表在機器視覺那一欄列出「精準量測面積、長度、圓度」，所以這一項是機器視覺的優點；其餘三項都不在機器視覺那一欄。另外，這份對照是課堂上引用的版本，現今工業相機解析度已大幅提高。",
+    "explanation": "對照表在機器視覺那一欄列出「精準量測面積、長度、圓度」，所以這一項是機器視覺的優點；其餘三項都不在機器視覺那一欄。另外，這份對照是較早的版本，現今工業相機解析度已大幅提高。",
     "fun_fact": "",
     "region": "EMBA",
     "excl": "eyevsmv"
@@ -3290,7 +3294,8 @@
     "explanation": "對照表在機器視覺那一欄的第一項就寫速度，人眼那一欄並沒有列出這一項；其餘三個選項都不在機器視覺那一欄。",
     "fun_fact": "",
     "region": "EMBA",
-    "excl": "eyevsmv"
+    "excl": "eyevsmv",
+    "inclass": true
   },
   {
     "id": "emba-MVSYS-01",
@@ -3510,7 +3515,7 @@
       "必須搭配光纖才能傳輸，布線成本相當昂貴"
     ],
     "answer": 2,
-    "explanation": "在擷取傳輸之比較中，GigE 是最常使用之中、慢速擷取方式，低成本、無 cable 長度限制、1 Gbps；它不是最快的介面，也不需要光纖，更快速精準的是 10 GigE Vision。實務上要補充：以太網路單段仍有約 100 公尺的距離上限，這裡所說的「無 cable 長度限制」是課堂上引用的說法，只是相對於其他介面而言。",
+    "explanation": "在擷取傳輸之比較中，GigE 是最常使用之中、慢速擷取方式，低成本、無 cable 長度限制、1 Gbps；它不是最快的介面，也不需要光纖，更快速精準的是 10 GigE Vision。實務上要補充：以太網路單段仍有約 100 公尺的距離上限，這裡所說的「無 cable 長度限制」只是相對於其他介面而言。",
     "fun_fact": "",
     "region": "EMBA"
   },
@@ -5115,5 +5120,305 @@
     "explanation": "品質是製造出來的，不是檢測出來的。AOI 做的是把不良品攔下來、不讓它流到客戶端，它本身不會讓製程變好 —— 良率要真的提升，得靠檢測資料回頭找出不良的原因、改製程。只靠加強檢測來追品質，檢測成本會一直往上加，不良率卻不動。",
     "fun_fact": "這是品質管理的老命題：戴明（Deming）的十四項管理原則裡就有一條「停止靠檢驗來獲得品質」。",
     "excl": "qualitybuilt"
+  },
+  {
+    "id": "emba-AOI1213-01",
+    "topic": "emba",
+    "unit": "AOI1213",
+    "unit_name": "20261213 AOI 考題",
+    "category": "20261213 AOI 考題",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "導入 AOI 的四大理由，是下列哪一組？",
+    "options": [
+      "減少瑕疵產出、提高產能與良率、追蹤與追溯、符合法規",
+      "降低原料成本、縮短開發週期、減少庫存、提高售價",
+      "取代現場作業員、免除產線保養、省去出廠檢驗、降低用電",
+      "加快模具開發、簡化包裝流程、降低運費、延長保固"
+    ],
+    "answer": 0,
+    "explanation": "四個理由是 Reduce Defects（減少瑕疵產出）、Increase Yield（提高產能與良率）、Track and Trace（追蹤與追溯，每一件產品都留下檢測紀錄）、Comply with Regulations（符合法規，例如醫藥與食品業）。",
+    "fun_fact": "",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-AOI1213-02",
+    "topic": "emba",
+    "unit": "AOI1213",
+    "unit_name": "20261213 AOI 考題",
+    "category": "20261213 AOI 考題",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "棋盤錯覺裡，兩個橘點所在方格的灰階其實一樣，人眼卻看成一深一淺。這說明人眼有什麼限制？",
+    "options": [
+      "解析度不足，看不清細小的特徵",
+      "判讀會被周圍環境影響，不夠客觀",
+      "對顏色不敏感，只分辨得出黑白",
+      "無法分辨灰階，只能分辨顏色"
+    ],
+    "answer": 1,
+    "explanation": "人眼的解析度與辨識力其實很強，問題在於會疲勞、也會被周圍環境造成的錯覺影響，判定標準不容易一致；機器視覺的優勢正是不疲勞、速度快、標準一致。",
+    "fun_fact": "周圍的亮度會改變我們對同一個灰階的判讀，這和同時對比效應與亮度恆常性都有關。",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-AOI1213-03",
+    "topic": "emba",
+    "unit": "AOI1213",
+    "unit_name": "20261213 AOI 考題",
+    "category": "20261213 AOI 考題",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "AOI 系統從待測物進站到剔除不良品，資訊流的順序是？",
+    "options": [
+      "光源與相機取像 → 傳輸系統送件 → PLC 驅動剔除 → 軟體判定",
+      "軟體判定 → 光源與相機取像 → 傳輸系統送件 → PLC 驅動剔除",
+      "傳輸系統送件 → 光源與相機取像 → 軟體判定 → PLC 驅動剔除",
+      "傳輸系統送件 → PLC 驅動剔除 → 軟體判定 → 光源與相機取像"
+    ],
+    "answer": 2,
+    "explanation": "傳輸系統（conveyor）把待測物送進檢測站，光源照亮、相機取像，電腦上的軟體運算後把判定結果透過通訊傳給 PLC，PLC 再驅動剔除機構。光、相機、軟體、控制這四件事任何一環沒做好，整套系統都不會穩定。",
+    "fun_fact": "",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-AOI1213-04",
+    "topic": "emba",
+    "unit": "AOI1213",
+    "unit_name": "20261213 AOI 考題",
+    "category": "20261213 AOI 考題",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "影像擷取介面（例如擷取卡 frame grabber）負責什麼？",
+    "options": [
+      "決定光源的照射角度與亮度",
+      "把判定結果傳給 PLC 可程式控制器",
+      "把不良品從產線上推出去",
+      "把相機拍到的影像傳進電腦"
+    ],
+    "answer": 3,
+    "explanation": "擷取介面只做一件事:把影像從相機搬進電腦。決定打光是光源系統的事，判定是軟體的事，把不良品推出去是剔除機構的事。",
+    "fun_fact": "",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-AOI1213-05",
+    "topic": "emba",
+    "unit": "AOI1213",
+    "unit_name": "20261213 AOI 考題",
+    "category": "20261213 AOI 考題",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "工業相機依感光晶片與掃描方式，各自分成哪兩類？",
+    "options": [
+      "晶片分面掃描與線掃描；掃描分 CCD 與 CMOS",
+      "晶片分彩色與黑白；掃描分遠心與一般鏡頭",
+      "晶片分 CCD 與 CMOS；掃描分亮場與暗場",
+      "晶片分 CCD 與 CMOS；掃描分面掃描與線掃描"
+    ],
+    "answer": 3,
+    "explanation": "感光晶片分 CCD 與 CMOS，掃描方式分面掃描（Area scan）與線掃描（Line scan）。線掃描一次掃一條線再拼成影像，適合連續移動的捲材或玻璃基板。",
+    "fun_fact": "",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-AOI1213-06",
+    "topic": "emba",
+    "unit": "AOI1213",
+    "unit_name": "20261213 AOI 考題",
+    "category": "20261213 AOI 考題",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "下列打光方式與用途的配對，哪一個正確？",
+    "options": [
+      "同軸光用來量測物件的厚度",
+      "圓頂光用來製造強烈的方向性陰影",
+      "背光用來做剪影、量測外形尺寸",
+      "環形光用來做剪影、量測外形尺寸"
+    ],
+    "answer": 2,
+    "explanation": "背光讓物體變成剪影，輪廓最清楚，適合量外形尺寸；同軸光用於高反光表面，環形光是為了照得均勻，圓頂光則是用來消除陰影。",
+    "fun_fact": "",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-AOI1213-07",
+    "topic": "emba",
+    "unit": "AOI1213",
+    "unit_name": "20261213 AOI 考題",
+    "category": "20261213 AOI 考題",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "亮場（bright field）打光下，平整表面上的刮痕為什麼會變成暗線？",
+    "options": [
+      "刮痕的材質比較黑，把光吸收掉了",
+      "刮痕比較深，光根本照不進去",
+      "刮痕讓表面溫度下降，亮度跟著降低",
+      "刮痕的溝壁是斜的，把光反射到相機之外"
+    ],
+    "answer": 3,
+    "explanation": "亮場的光從正上方照下，平整表面把光反射進相機所以是亮的；刮痕的溝壁傾斜，光被反射到別處、相機收不到，就成了暗線。",
+    "fun_fact": "換成低角度光（暗場）時黑白會顛倒：背景變暗、刮痕變成亮線，關鍵都在光的角度。",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-AOI1213-08",
+    "topic": "emba",
+    "unit": "AOI1213",
+    "unit_name": "20261213 AOI 考題",
+    "category": "20261213 AOI 考題",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "要讓綠色 PCB 上的紅色標記在影像中更明顯，應該用哪一種顏色的光照射？",
+    "options": [
+      "紅光，相近的顏色會讓標記變亮",
+      "綠光，相近的顏色會讓標記變亮",
+      "藍光，波長最短所以對比最高",
+      "白光，含所有顏色所以最保險"
+    ],
+    "answer": 0,
+    "explanation": "用相近的顏色照射，物體會變亮；用相反的顏色照射，物體會變暗。紅光讓紅色標記變亮、綠色底板變暗，對比明顯高過白光。",
+    "fun_fact": "",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-AOI1213-09",
+    "topic": "emba",
+    "unit": "AOI1213",
+    "unit_name": "20261213 AOI 考題",
+    "category": "20261213 AOI 考題",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "數位影像裡，取樣（sampling）與量化（quantization）分別決定什麼？",
+    "options": [
+      "取樣決定灰階數，量化決定像素數",
+      "取樣決定像素數，量化決定灰階數",
+      "取樣決定曝光時間，量化決定增益",
+      "取樣決定鏡頭倍率，量化決定視野"
+    ],
+    "answer": 1,
+    "explanation": "數位影像是一個二維函數 f(x, y)，最小單位是像素（pixel）。取樣決定有多少個像素，量化決定每個像素能表示幾階灰度。",
+    "fun_fact": "",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-AOI1213-10",
+    "topic": "emba",
+    "unit": "AOI1213",
+    "unit_name": "20261213 AOI 考題",
+    "category": "20261213 AOI 考題",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "大津法（Otsu）在影像處理裡用來做什麼？",
+    "options": [
+      "自動對焦，讓影像最清晰",
+      "自動調整光源的亮度與照射角度",
+      "自動找出最能分開亮暗兩群的門檻",
+      "自動校正鏡頭造成的幾何變形"
+    ],
+    "answer": 2,
+    "explanation": "看直方圖（histogram）會看到暗的一群與亮的一群，大津法自動算出最能分開這兩群的灰階門檻；高於門檻設成白、低於設成黑，就完成二值化。",
+    "fun_fact": "",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-AOI1213-11",
+    "topic": "emba",
+    "unit": "AOI1213",
+    "unit_name": "20261213 AOI 考題",
+    "category": "20261213 AOI 考題",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "型態學（morphology）的斷開（opening），是哪兩個運算依序組成的？",
+    "options": [
+      "先膨脹再侵蝕",
+      "先二值化再侵蝕",
+      "先邊緣偵測再膨脹",
+      "先侵蝕再膨脹"
+    ],
+    "answer": 3,
+    "explanation": "斷開是先侵蝕再膨脹，可以把零星的小雜點清掉，主體大小大致維持。先膨脹再侵蝕是另一個運算，叫閉合（closing）。",
+    "fun_fact": "",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-AOI1213-12",
+    "topic": "emba",
+    "unit": "AOI1213",
+    "unit_name": "20261213 AOI 考題",
+    "category": "20261213 AOI 考題",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "中值濾波（median filter）很適合清除椒鹽雜訊，而且邊緣不會變模糊。原因是什麼？",
+    "options": [
+      "它取鄰近像素的中位數，用的是既有的像素值",
+      "它把鄰近像素平均起來，雜訊就被攤平了",
+      "它只處理影像的邊緣以外的區域",
+      "它會先把影像二值化，再去掉白色雜點"
+    ],
+    "answer": 0,
+    "explanation": "中值濾波取鄰近像素的中位數當作新值，用的是影像裡既有的像素值。平均濾波則會算出原圖裡不存在的新灰階值，邊緣因此被抹平。",
+    "fun_fact": "",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-AOI1213-13",
+    "topic": "emba",
+    "unit": "AOI1213",
+    "unit_name": "20261213 AOI 考題",
+    "category": "20261213 AOI 考題",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "一張混有椒鹽雜訊的影像，如果不先去雜訊就直接二值化，結果會怎樣？",
+    "options": [
+      "冒出大量零星的白色小區塊，大多是雜點",
+      "整張影像會變成全白或是全黑",
+      "門檻會自動變成 0，完全無法分割",
+      "邊緣被抹平，輪廓會完全消失"
+    ],
+    "answer": 0,
+    "explanation": "椒鹽雜訊裡的亮雜點灰階很高，二值化時會一起被判成白色，於是分割出一大堆零星的小區塊。先用中值濾波去雜訊，或改用型態學的斷開把雜點清掉，留下的才是真正要檢測的特徵。",
+    "fun_fact": "",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-AOI1213-14",
+    "topic": "emba",
+    "unit": "AOI1213",
+    "unit_name": "20261213 AOI 考題",
+    "category": "20261213 AOI 考題",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "區塊分析（Blob analysis）在一顆 IC 上數出 15 支接腳，標準規格應該有 16 支。系統要怎麼判斷缺的是哪一支？",
+    "options": [
+      "重新二值化，把門檻調低一點再數一次",
+      "把量到的接腳位置和標準位置逐一比對",
+      "改用邊緣偵測，邊緣數量就是接腳數量",
+      "把影像放大，直接看哪一支比較短"
+    ],
+    "answer": 1,
+    "explanation": "區塊分析把相連的白色像素標成一塊，算出數量、面積與位置。數量少一支只代表「缺腳」，要和標準位置比對，才知道缺的是哪一支。",
+    "fun_fact": "整條流程是取像、前處理、分割、特徵量測，最後判定。",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-AOI1213-15",
+    "topic": "emba",
+    "unit": "AOI1213",
+    "unit_name": "20261213 AOI 考題",
+    "category": "20261213 AOI 考題",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "把 AI 深度學習加進 AOI 之後，最主要的改變是什麼？",
+    "options": [
+      "檢測速度一定會比傳統 AOI 更快",
+      "不再需要光源與鏡頭，用軟體補償就好",
+      "電腦從資料學會分辨瑕疵，不必逐項設計規則",
+      "完全不需要良品與不良品的樣本"
+    ],
+    "answer": 2,
+    "explanation": "傳統 AOI 靠人設計規則，換一個產品就要重新調參數；深度學習讓電腦從資料學會分辨瑕疵，能處理更複雜的外觀。但不論模型多強，好的打光與光學仍然是基礎 —— 輸入影像不好，再強的模型也救不回來。",
+    "fun_fact": "",
+    "region": "EMBA"
   }
 ]

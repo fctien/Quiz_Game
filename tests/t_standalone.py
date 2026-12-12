@@ -16,6 +16,21 @@
 import pathlib, sys
 from playwright.sync_api import sync_playwright
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+CHAIN_PROBE = """async () => {
+  const pool = EMBEDDED_BANK['ml'].filter(q => q.chain === 'ml-KM-B')
+               .sort((a, b) => (a.chain_no || 0) - (b.chain_no || 0));
+  await startGame('ml', '', 'KM');
+  G.qs = pool; G.log = [];
+  const seen = [];
+  for (let i = 0; i < pool.length; i++){
+    G.st.i = i; G.picked = []; G.locked = false;
+    await showQuestion();
+    const card = document.querySelector('.mp-card');
+    seen.push({id: pool[i].id, has: !!card, text: card ? card.innerText.slice(0, 40) : ''});
+  }
+  return seen;
+}"""
+
 ok = fail = 0
 def ck(n, c, x=""):
     global ok, fail
@@ -65,6 +80,20 @@ with sync_playwright() as p:
         ck("題組整組出、而且連在一起", not bad, str(bad))
         ck("沒有 JS 錯誤", not errs, str(errs[:3]))
         pg.close()
+    # 題組的共用前提要印在每一題上 —— 使用者實際回報的缺陷:單機版第二、三題「沒頭沒尾」。
+    # 伺服器端一直都把 chain_intro 跟著每一題送出去,是單機版與主持台沒有印出來。
+    pg = b.new_page()
+    errs = []
+    pg.on("pageerror", lambda e: errs.append(str(e)))
+    pg.goto((ROOT / "standalone.html").as_uri())
+    pg.wait_for_selector(".cat", timeout=15000)
+    print("== 題組前提（單機版）")
+    res = pg.evaluate(CHAIN_PROBE)
+    for r in res:
+        ck("%s 印出了題組前提卡" % r["id"],
+           r["has"] and "題組" in r["text"] and "/ 3" in r["text"], str(r))
+    ck("前提卡沒有造成 JS 錯誤", not errs, str(errs[:2]))
+    pg.close()
     b.close()
 print(f"\n通過 {ok}／失敗 {fail}")
 sys.exit(1 if fail else 0)

@@ -499,6 +499,9 @@ window.EMBEDDED_CATS = [{"key": "geo", "name": "地理", "seal": "輿", "group":
  * ============================================================ */
 const LIVES = 3;
 const TIME_LIMIT = {choice: 15, order: 25};
+const CALC_TIME = 30;        // 計算題要動筆算,15 秒不夠,自動放寬到這個秒數
+// 這一題該給幾秒(和伺服器版的 app.q_limit 同一條規則)
+const qLimit = q => Math.max(TIME_LIMIT[q.type] || 15, q.calc ? CALC_TIME : 0);
 const SEAL = {python:'蟒', ai:'導', ml:'習', pytorch:'深', vba:'巨', emba:'商', geo:'輿', history:'史', human:'文', tech:'科', star:'星', fun:'奇', tt:'桌', news:'聞', mix:'雜'};
 const CAT_NAME = {python:'Python', ai:'AI 導論', ml:'機器學習', pytorch:'Deep Learning', vba:'VBA', emba:'EMBA', geo:'地理', history:'歷史', human:'人文', tech:'科技', star:'娛樂', fun:'趣聞', tt:'桌球', news:'即時新聞', mix:'綜合挑戰'};
 const TOP3 = ['滿格', '高峰', '躍升'];
@@ -568,7 +571,10 @@ const local = {
     let pool = (category === 'mix' ? Object.values(EMBEDDED_BANK).flat() : [...(EMBEDDED_BANK[category] || [])])
       .filter(q => !q.expires || q.expires >= today)    // 過期題目自動下架
       .filter(q => !region || q.region === region)
-      .filter(q => !unit || q.unit === unit);
+      .filter(q => !unit || q.unit === unit)
+      // 課堂題(inclass):題幹指向課堂上剛放過的動畫或圖表,只有老師在主持台單選那一個
+      // 單元時才出。單人練習看不到那張圖,一律不抽(和伺服器版的 drop_inclass 同一條規則)。
+      .filter(q => !q.inclass);
     // 抽題以「抽題單位」為單位:同一個 chain 的題目綁成一組、整組出或整組不出,
     // 組內順序照 chain_no,不可以被拆開(和伺服器版的 as_items 同一套規則)。
     const singles = [], chains = new Map();
@@ -622,7 +628,7 @@ const local = {
   async show(){ this.g.shown ??= Date.now(); return {ok: true}; },
   async answer(_, index, ans){
     const g = this.g, q = g.qs[index];
-    const limit = (TIME_LIMIT[q.type] || 15) + g.extra, elapsed = (Date.now() - g.shown) / 1000;
+    const limit = qLimit(q) + g.extra, elapsed = (Date.now() - g.shown) / 1000;
     const timed_out = ans === null || elapsed > limit + 1.5;
     const correct = !timed_out && JSON.stringify(ans) === JSON.stringify(q.answer);
     let gained = 0; g.answered++;
@@ -734,7 +740,7 @@ async function home(){
       <li>答得越快分數越高；連中 3 題 ×1.5、連中 5 題 ×2</li>
       <li>每局各有一次道具：刪去兩個選項、跳過此題、加時 10 秒</li>
       <li>依正確率評級：滿格、高峰、躍升、穩定、起跳；留下代號就能登上脈衝榜</li>
-    </ul><p class="sub" style="font-size:.78rem;margin-top:10px">脈衝 PULSE v6.6</p></div></div>
+    </ul><p class="sub" style="font-size:.78rem;margin-top:10px">脈衝 PULSE v6.9</p></div></div>
     <div id="multi" class="mp-panel" ${mode === 'multi' ? '' : 'hidden'}>${LOCAL ? `
       <div class="mp-card"><h3>多人對戰</h3><p>多人同場搶答需要執行 Python 伺服器版（app.py），這個單機版只能單人闖關。</p></div>` : `
       <form class="mp-card" id="joinf"><h3>加入考坊</h3><p>輸入主持人畫面上的四位數房號</p>
@@ -817,6 +823,11 @@ async function pickUnit(cat, region){
 /* ---------- 遊戲 ---------- */
 let G = null;
 
+/* 題組(連續題)的共用前提要跟著每一題顯示 —— 一次只顯示一題、玩家翻不回去,
+   只在第一題給前提，後面幾題就會變成「沒頭沒尾」。伺服器版在 multiplayer.py 的
+   public_question() 做這件事，單機版沒有伺服器，所以在這裡自己算組內題數。 */
+const chainLen = (q, qs) => q.chain ? qs.filter(x => x.chain === q.chain).length : 1;
+
 const setTopic = t => { document.body.dataset.topic = t || ''; };
 
 async function startGame(cat, region = '', unit = ''){
@@ -860,6 +871,10 @@ async function showQuestion(){
       <span class="tag">${typeLabel}</span><span class="tag">${'★'.repeat(q.difficulty || 1)}</span>
       ${q.asof && (q.expires || q.category === '時事') ? `<span class="tag">${esc(q.asof.replace('-', ' 年 ').replace(/ 0?(\d+)$/, ' $1'))} 月資料</span>` : ''}
       ${q.ai_generated ? '<span class="tag">AI 出題</span>' : ''}</div>
+    ${q.calc ? `<p class="sub center" style="margin:0 0 10px">計算題，這一題給 ${qLimit(q)} 秒</p>` : ''}
+    ${q.chain_intro ? `<div class="mp-card" style="margin:0 0 10px;padding:12px 14px">
+      <div class="sub" style="margin:0 0 6px">題組 ${q.chain_no || 1} / ${chainLen(q, G.qs)}　共用前提</div>
+      <div>${esc(q.chain_intro)}</div></div>` : ''}
     <div class="qbox"><div class="q pop">${esc(q.question)}</div></div>
     <div class="opts ${isTF ? 'tf' : ''}" id="opts">${opts}</div>
     ${q.type === 'order' ? `<p class="hint">依序點選，由最早到最晚</p>
@@ -906,7 +921,7 @@ async function showQuestion(){
   document.getElementById('pw-time').onclick = e => usePower('time', e.currentTarget);
 
   try { await api.show(G.session, i); } catch(e){ return fail(e); }
-  startTimer(TIME_LIMIT[q.type] || 15);
+  startTimer(qLimit(q));
 }
 
 function startTimer(sec){

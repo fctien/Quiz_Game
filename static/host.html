@@ -16,7 +16,7 @@
 <meta name="apple-mobile-web-app-title" content="脈衝 PULSE">
 <link rel="apple-touch-icon" href="/static/icons/icon-180.png">
 <link rel="icon" href="/static/icons/favicon.png" type="image/png">
-<link rel="stylesheet" href="/static/style.css?v=6.6">
+<link rel="stylesheet" href="/static/style.css?v=6.9">
 <!-- QR code 產生器：連不到網路時只會少了 QR code，輸入房號一樣能加入 -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
 <script>
@@ -92,7 +92,7 @@ async function setup(msg = ''){
   const [cats, lock] = await Promise.all([getJSON('/api/categories'), getJSON('/api/gate')]);
   if (!cats || !cats.length){
     $app.innerHTML = `<div class="masthead"><div><h1>主持台<span class="seal">試</span></h1>
-        <p class="sub">連不上題庫　<span style="opacity:.6">v6.6</span></p></div>
+        <p class="sub">連不上題庫　<span style="opacity:.6">v6.9</span></p></div>
         <a class="back" href="/">← 回首頁</a></div>
       <div class="mp-card"><h3>讀不到主題清單</h3>
         <p>伺服器可能還在啟動（題庫有三千多題，第一次要幾秒），或是已經停掉了。
@@ -119,7 +119,7 @@ async function setup(msg = ''){
   // 選中的主題如果不在這一頁（例如課程被鎖回去了），就退回綜合挑戰
   if (!cats.some(c => c.key === pick.category)) pick.category = 'mix';
   $app.innerHTML = `<div class="masthead"><div><h1>主持台<span class="seal">試</span></h1>
-      <p class="sub">開一間考坊，學生用手機輸入房號一起搶答　<span style="opacity:.6">v6.6</span></p></div>
+      <p class="sub">開一間考坊，學生用手機輸入房號一起搶答　<span style="opacity:.6">v6.9</span></p></div>
       <a class="back" href="/">← 回首頁</a></div>
     <div class="seg" id="grp" style="margin:0 0 14px">${tabs.map(t =>
       `<button data-g="${t.key}" aria-pressed="${t.key === pick.group}">${esc(t.name)}${t.locked ? (noCode ? '（未設定）' : '（需解鎖）') : ''}</button>`).join('')}</div>
@@ -687,6 +687,10 @@ function question(v, fresh){
         ${v.manual ? ' <span class="pill">手動計時・按「結束本題」公布答案</span>' : ''}</div>
       <div class="cd ${v.manual ? 'up' : ''}" id="cd">${v.manual ? Math.floor(v.elapsed) : Math.ceil(v.remaining)}</div></div>
     <div class="meta"><span class="tag">${esc(q.region)}</span><span class="tag">${esc(q.category)}</span><span class="tag">${'★'.repeat(q.difficulty)}</span></div>
+    ${v.calc && !v.manual ? `<p class="sub center" style="margin:0 0 10px">計算題，這一題給 ${v.limit} 秒</p>` : ''}
+    ${q.chain_intro ? `<div class="mp-card" style="margin:0 0 12px;padding:12px 16px">
+      <div class="sub" style="margin:0 0 6px">題組 ${q.chain_no} / ${q.chain_len}　共用前提</div>
+      <div>${esc(q.chain_intro)}</div></div>` : ''}
     <div class="hqtext">${esc(q.question)}</div>
     ${opts(q)}
     <div class="row" style="align-items:center"><span class="answered" id="acount">已作答 <b>${v.answered}</b> / ${v.players}</span>
@@ -727,6 +731,10 @@ function reveal(v, fresh){
   $app.innerHTML = bar(v) + `<div class="hq">
     <div class="hqtop"><span class="prog">第 ${q.index + 1} / ${q.total} 題 ・ ${rv.answered} 人作答</span>
       ${rv.fastest ? `<span class="fastest">最快答對：${esc(rv.fastest.name)}（${rv.fastest.secs} 秒）　加 ${rv.fastest.bonus} 分</span>` : '<span class="sub">這題沒有人答對</span>'}</div>
+    ${v.calc && !v.manual ? `<p class="sub center" style="margin:0 0 10px">計算題，這一題給 ${v.limit} 秒</p>` : ''}
+    ${q.chain_intro ? `<div class="mp-card" style="margin:0 0 12px;padding:12px 16px">
+      <div class="sub" style="margin:0 0 6px">題組 ${q.chain_no} / ${q.chain_len}　共用前提</div>
+      <div>${esc(q.chain_intro)}</div></div>` : ''}
     <div class="hqtext">${esc(q.question)}</div>
     <div class="hreveal"><div>${opts(q, rv)}
         <div class="fb ok"><p>${esc(rv.explanation)}</p>${rv.fun_fact ? `<p class="fun"><b>冷知識</b>${esc(rv.fun_fact)}</p>` : ''}</div></div>

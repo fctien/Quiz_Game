@@ -957,7 +957,8 @@
     "answer": 0,
     "explanation": "5=101、3=011，逐位 AND 得 001，即 1。",
     "fun_fact": "",
-    "region": "Python"
+    "region": "Python",
+    "calc": true
   },
   {
     "id": "py-W02-24",
@@ -1917,7 +1918,8 @@
     "answer": 2,
     "explanation": "1+2+4+5 = 12，i 等於 3 時被 continue 跳過",
     "fun_fact": "",
-    "region": "Python"
+    "region": "Python",
+    "calc": true
   },
   {
     "id": "py-W04-22",
@@ -2087,7 +2089,7 @@
     "category": "函式",
     "difficulty": 2,
     "type": "choice",
-    "question": "承上題，f(2, 4) 的結果是？",
+    "question": "def f(a, b=3): return a * b，f(2, 4) 的結果是？",
     "options": [
       "6",
       "8",
@@ -2095,7 +2097,7 @@
       "錯誤"
     ],
     "answer": 1,
-    "explanation": "傳入 b=4 覆蓋預設值，2 × 4 = 8",
+    "explanation": "傳了第二個引數 4，就不會用預設值 3，所以是 2 * 4 = 8",
     "fun_fact": "",
     "region": "Python"
   },
@@ -4277,7 +4279,8 @@
     "answer": 3,
     "explanation": "√(2×10000×50 / 4) = √250000 = 500",
     "fun_fact": "",
-    "region": "Python"
+    "region": "Python",
+    "calc": true
   },
   {
     "id": "py-W10-15",
@@ -6675,7 +6678,7 @@
       "不需要 CSS"
     ],
     "answer": 2,
-    "explanation": "單檔應用最容易在課堂上示範與部署到 GitHub Pages",
+    "explanation": "單檔應用拿到就能直接用瀏覽器打開執行，最方便展示與分享，也最容易部署到 GitHub Pages",
     "fun_fact": "",
     "region": "Python"
   },
@@ -6995,7 +6998,7 @@
       "與 ChatGPT 帳號無關"
     ],
     "answer": 2,
-    "explanation": "課程投影片已標註此限制，使用前請自行確認當時的官方條款",
+    "explanation": "免費使用有額度與時間窗限制，官方的學生額度方案也有地區限制，台灣學生不一定適用，使用前請自行確認當時的官方條款",
     "fun_fact": "",
     "region": "Python"
   },
@@ -8466,7 +8469,7 @@
       "寫好的程式無法儲存，關掉就不見了"
     ],
     "answer": 2,
-    "explanation": "Colab 是 Google 提供的雲端 Jupyter Notebook，運算在 Google 的機器上進行，筆記本會存到你的雲端硬碟，很適合課堂上快速練習。",
+    "explanation": "Colab 是 Google 提供的雲端 Jupyter Notebook，運算在 Google 的機器上進行，筆記本會存到你的雲端硬碟，很適合快速練習。",
     "fun_fact": "",
     "region": "Python"
   },
@@ -8781,7 +8784,8 @@
     "explanation": "複合指派要一步步跟著算：7 // 2 先變成 3，再 3 ** 2 得到 9。",
     "fun_fact": "",
     "region": "Python",
-    "verify_code": "a = 7\na //= 2\na **= 2\nprint(a)"
+    "verify_code": "a = 7\na //= 2\na **= 2\nprint(a)",
+    "calc": true
   },
   {
     "id": "py-W02-35",

@@ -47,13 +47,15 @@ MAX_TEAMS = 8
 pick_questions = None
 clean_name = None
 categories = {}
+q_limit = None          # app.q_limit:計算題自動放寬作答時間
 
 
-def init(app, pick, clean, cats, units_cleaner=None, max_units=3):
-    global pick_questions, clean_name, categories, clean_units, MAX_UNITS
+def init(app, pick, clean, cats, units_cleaner=None, max_units=3, limit_for=None):
+    global pick_questions, clean_name, categories, clean_units, MAX_UNITS, q_limit
     pick_questions, clean_name, categories = pick, clean, cats
     clean_units = units_cleaner or (lambda v: [v] if v else [])
     MAX_UNITS = max_units
+    q_limit = limit_for or (lambda q, base=None: base)
     app.register_blueprint(bp)
 
 
@@ -68,7 +70,8 @@ class Room:
         self.unit = unit                      # 課程週次,例如 W5
         self.unit_name = unit_name
         self.count = count
-        self.limit = limit
+        self.limit = limit                    # 老師設定的每題秒數(0 = 搶答模式,不限時)
+        self.q_lim = limit                    # 這一題實際給的秒數;計算題會自動放寬,見 q_limit
         self.mode = mode                      # solo(個人賽) / team(分組賽)
         self.teams = list(teams or [])
         self.class_code = class_code          # 課堂累積積分用
@@ -91,8 +94,11 @@ class Room:
 
     def new_round(self):
         # 依 25% 簡單 / 50% 中等 / 25% 較難的比例抽題,由易到難排好
+        # allow_inclass:考坊是老師在課堂上主持的,單選一個單元時可以出「課堂題」
+        # (題幹指向剛放過的動畫或圖表);複選或不分單元時 pick_questions 會自己擋掉。
         self.questions = pick_questions(self.category, self.count, self.region,
-                                        self.unit, only_choice=True)
+                                        self.unit, only_choice=True,
+                                        allow_inclass=True)
         self.state = "lobby"      # lobby → question → reveal → … → final
         self.qi = -1
         self.deadline = 0
@@ -150,11 +156,14 @@ class Room:
         self.answers = {}
         self.reveal = None
         self.q_started = time.time()
-        self.deadline = (self.q_started + self.limit) if self.limit else 0
+        # 計算題要動筆算,15 秒不夠 —— q_limit 會自動放寬到 30 秒(老師設更長就以老師的為準)。
+        # 時間是「逐題」算的,所以同一場裡計算題和觀念題可以有不同的秒數。
+        self.q_lim = q_limit(self.questions[self.qi], self.limit) if self.limit else 0
+        self.deadline = (self.q_started + self.q_lim) if self.q_lim else 0
         self.round_id += 1
-        if self.limit:                       # 限時模式:時間到自動公布
+        if self.q_lim:                       # 限時模式:時間到自動公布
             rid = self.round_id
-            t = threading.Timer(self.limit + GRACE, self._timeout, args=(rid,))
+            t = threading.Timer(self.q_lim + GRACE, self._timeout, args=(rid,))
             t.daemon = True
             t.start()
         self.bump()
@@ -168,12 +177,12 @@ class Room:
         if self.state != "question" or pid in self.answers:
             return False
         elapsed = time.time() - self.q_started
-        if self.limit and elapsed > self.limit + GRACE:
+        if self.q_lim and elapsed > self.q_lim + GRACE:
             return False
         self.answers[pid] = (choice, elapsed)
         online = [k for k, p in self.players.items() if p["online"]]
         if all(k in self.answers for k in online):
-            if self.limit:                      # 有計時:全班答完就直接公布
+            if self.q_lim:                      # 有計時:全班答完就直接公布
                 self.do_reveal()
             else:                               # 手動控題:等主持人按,但人數要立刻更新
                 self.bump()
@@ -204,7 +213,7 @@ class Room:
         dist = [0] * len(q["options"])
         fastest = fastest_pid = None
         mult = 2 if self.is_double() else 1
-        window = self.limit or MANUAL_WINDOW
+        window = self.q_lim or MANUAL_WINDOW     # 計算題的窗口跟著放寬,速度分才公平
         for pid, p in self.players.items():
             choice, elapsed = self.answers.get(pid, (None, None))
             if choice is not None and 0 <= choice < len(dist):
@@ -304,9 +313,11 @@ class Room:
              "players": len(self.players), "limit": self.limit, "total": len(self.questions)}
         if self.state in ("question", "reveal"):
             v["q"] = self.public_question(lang)
-            v["remaining"] = max(0.0, round(self.deadline - time.time(), 2)) if self.limit else None
+            v["limit"] = self.q_lim or self.limit    # 逐題:計算題會比老師設定的更長
+            v["calc"] = bool(self.questions[self.qi].get("calc"))
+            v["remaining"] = max(0.0, round(self.deadline - time.time(), 2)) if self.q_lim else None
             v["elapsed"] = round(time.time() - self.q_started, 1)
-            v["manual"] = not self.limit
+            v["manual"] = not self.q_lim
             v["answered"] = len(self.answers)
         if self.state == "reveal":
             v["reveal"] = self.reveal
@@ -720,6 +731,7 @@ def reconfig():
         r.unit = clean_units(b.get("unit"))
         r.unit_name = str(b.get("unit_name", ""))[:80]
         r.count, r.limit = count, limit
+        r.q_lim = limit            # 還沒出題,先跟老師設定一致;出題時 start_question 會逐題重算
         r.new_round()
         if not r.questions:                       # 抽不到題就整組還原
             (r.category, r.region, r.unit, r.unit_name, r.count, r.limit) = old

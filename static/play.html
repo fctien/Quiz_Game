@@ -16,7 +16,7 @@
 <meta name="apple-mobile-web-app-title" content="脈衝 PULSE">
 <link rel="apple-touch-icon" href="/static/icons/icon-180.png">
 <link rel="icon" href="/static/icons/favicon.png" type="image/png">
-<link rel="stylesheet" href="/static/style.css?v=6.6">
+<link rel="stylesheet" href="/static/style.css?v=6.9">
 <script>
 /* 註冊 Service Worker：加到主畫面後可全螢幕開啟、載入更快 */
 if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
@@ -269,6 +269,7 @@ function question(v, fresh){
   $app.innerHTML = header(v) + `
     ${v.manual ? '<p class="sub center">搶答中，答對最快的人加 0.5 分</p>' : '<div class="timer" id="timer"><i></i></div>'}
     <div class="meta"><span class="tag">第 ${q.index + 1} / ${q.total} 題</span>${q.double ? '<span class="double">分數加倍</span>' : ''}
+      ${v.calc && !v.manual ? `<span class="tag">計算題　${v.limit} 秒</span>` : ''}
       <button class="tag" id="langbtn" style="cursor:pointer;border:0">${LANG === 'en' ? '中文' : 'EN'}</button>
       ${LANG === 'en' && q.shown_lang === 'zh' ? '<span class="tag">not translated yet</span>' : ''}</div>
     ${q.chain_intro ? `<div class="mp-card" style="margin:0 0 10px;padding:12px 14px">
