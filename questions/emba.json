@@ -5129,6 +5129,26 @@
     "category": "20261213 AOI 考題",
     "difficulty": 1,
     "type": "choice",
+    "question": "AOI 的基本構想，是用什麼代替什麼？",
+    "options": [
+      "用機械手臂代替人手、用治具代替作業員",
+      "用相機代替人眼、用電腦代替大腦",
+      "用治具代替夾具、用電腦代替作業員",
+      "用雷射代替相機、用 PLC 代替電腦"
+    ],
+    "answer": 1,
+    "explanation": "AOI 是 Automated Optical Inspection（自動光學檢測），用相機代替人眼取像、用電腦代替大腦判斷，在產線上自動判定產品是好是壞。",
+    "fun_fact": "",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-AOI1213-02",
+    "topic": "emba",
+    "unit": "AOI1213",
+    "unit_name": "20261213 AOI 考題",
+    "category": "20261213 AOI 考題",
+    "difficulty": 1,
+    "type": "choice",
     "question": "導入 AOI 的四大理由，是下列哪一組？",
     "options": [
       "減少瑕疵產出、提高產能與良率、追蹤與追溯、符合法規",
@@ -5142,7 +5162,7 @@
     "region": "EMBA"
   },
   {
-    "id": "emba-AOI1213-02",
+    "id": "emba-AOI1213-03",
     "topic": "emba",
     "unit": "AOI1213",
     "unit_name": "20261213 AOI 考題",
@@ -5162,7 +5182,27 @@
     "region": "EMBA"
   },
   {
-    "id": "emba-AOI1213-03",
+    "id": "emba-AOI1213-04",
+    "topic": "emba",
+    "unit": "AOI1213",
+    "unit_name": "20261213 AOI 考題",
+    "category": "20261213 AOI 考題",
+    "difficulty": 1,
+    "type": "choice",
+    "question": "下列哪一種情況最適合導入 AOI？",
+    "options": [
+      "產品太小、速度太快、數量太多，人工全檢做不到",
+      "產品單價很高、每天只生產幾件，外觀規格寬鬆",
+      "瑕疵定義全由客戶口頭認定，沒有判定規格或樣本",
+      "產線還在規劃，尚未決定要生產哪一種產品"
+    ],
+    "answer": 0,
+    "explanation": "當產品太小、太快、數量太多，或是作業環境危險，人工全檢做不到的時候，就是導入 AOI 的時機。",
+    "fun_fact": "",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-AOI1213-05",
     "topic": "emba",
     "unit": "AOI1213",
     "unit_name": "20261213 AOI 考題",
@@ -5182,7 +5222,7 @@
     "region": "EMBA"
   },
   {
-    "id": "emba-AOI1213-04",
+    "id": "emba-AOI1213-06",
     "topic": "emba",
     "unit": "AOI1213",
     "unit_name": "20261213 AOI 考題",
@@ -5197,12 +5237,12 @@
       "把相機拍到的影像傳進電腦"
     ],
     "answer": 3,
-    "explanation": "擷取介面只做一件事:把影像從相機搬進電腦。決定打光是光源系統的事，判定是軟體的事，把不良品推出去是剔除機構的事。",
+    "explanation": "擷取介面只做一件事：把影像從相機搬進電腦。決定打光是光源系統的事，判定是軟體的事，把不良品推出去是剔除機構的事。",
     "fun_fact": "",
     "region": "EMBA"
   },
   {
-    "id": "emba-AOI1213-05",
+    "id": "emba-AOI1213-07",
     "topic": "emba",
     "unit": "AOI1213",
     "unit_name": "20261213 AOI 考題",
@@ -5217,12 +5257,72 @@
       "晶片分 CCD 與 CMOS；掃描分面掃描與線掃描"
     ],
     "answer": 3,
-    "explanation": "感光晶片分 CCD 與 CMOS，掃描方式分面掃描（Area scan）與線掃描（Line scan）。線掃描一次掃一條線再拼成影像，適合連續移動的捲材或玻璃基板。",
+    "explanation": "感光晶片分 CCD 與 CMOS，掃描方式分面掃描（Area scan）與線掃描（Line scan）。",
     "fun_fact": "",
     "region": "EMBA"
   },
   {
-    "id": "emba-AOI1213-06",
+    "id": "emba-AOI1213-08",
+    "topic": "emba",
+    "unit": "AOI1213",
+    "unit_name": "20261213 AOI 考題",
+    "category": "20261213 AOI 考題",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "線掃描相機（Line scan camera）最適合什麼場合？",
+    "options": [
+      "連續移動的捲材或玻璃基板",
+      "靜止不動的小零件，一次拍下整張畫面",
+      "需要同時取得彩色與深度資訊的場合",
+      "光線很暗、必須長時間曝光的場合"
+    ],
+    "answer": 0,
+    "explanation": "線掃描一次只掃一條線，再一條一條拼成完整影像，所以必須有待測物與相機之間的相對運動（產線上通常是待測物隨輸送帶連續移動），捲材、玻璃基板這類連續生產的產品最適合。",
+    "fun_fact": "",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-AOI1213-09",
+    "topic": "emba",
+    "unit": "AOI1213",
+    "unit_name": "20261213 AOI 考題",
+    "category": "20261213 AOI 考題",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "鹵素燈、螢光燈、LED、雷射這幾種光源裡，LED 成為目前主流的原因是什麼？",
+    "options": [
+      "亮度是四種光源裡最高的",
+      "壽命長，而且顏色與形狀的選擇多",
+      "只有它能發出單一波長的光",
+      "不需要電源控制器就能使用"
+    ],
+    "answer": 1,
+    "explanation": "LED 的壽命長，而且顏色（波長）與形狀的選擇多，容易配合不同待測物做打光，所以成為目前的主流光源。",
+    "fun_fact": "",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-AOI1213-10",
+    "topic": "emba",
+    "unit": "AOI1213",
+    "unit_name": "20261213 AOI 考題",
+    "category": "20261213 AOI 考題",
+    "difficulty": 2,
+    "type": "choice",
+    "question": "USB3、GigE、Camera Link、CoaXPress 這幾種相機的資料傳輸介面，選擇時主要在權衡什麼？",
+    "options": [
+      "相機的像素數與感光晶片大小",
+      "光源的顏色與照射角度",
+      "傳輸速度與可用的線材長度",
+      "軟體授權費用與作業系統"
+    ],
+    "answer": 2,
+    "explanation": "這幾種介面的差別在於傳輸速度與可以拉多長的線，兩者各有取捨，要看現場的相機位置與資料量來選。",
+    "fun_fact": "",
+    "region": "EMBA"
+  },
+  {
+    "id": "emba-AOI1213-11",
     "topic": "emba",
     "unit": "AOI1213",
     "unit_name": "20261213 AOI 考題",
@@ -5242,7 +5342,7 @@
     "region": "EMBA"
   },
   {
-    "id": "emba-AOI1213-07",
+    "id": "emba-AOI1213-12",
     "topic": "emba",
     "unit": "AOI1213",
     "unit_name": "20261213 AOI 考題",
@@ -5262,7 +5362,7 @@
     "region": "EMBA"
   },
   {
-    "id": "emba-AOI1213-08",
+    "id": "emba-AOI1213-13",
     "topic": "emba",
     "unit": "AOI1213",
     "unit_name": "20261213 AOI 考題",
@@ -5282,123 +5382,23 @@
     "region": "EMBA"
   },
   {
-    "id": "emba-AOI1213-09",
-    "topic": "emba",
-    "unit": "AOI1213",
-    "unit_name": "20261213 AOI 考題",
-    "category": "20261213 AOI 考題",
-    "difficulty": 1,
-    "type": "choice",
-    "question": "數位影像裡，取樣（sampling）與量化（quantization）分別決定什麼？",
-    "options": [
-      "取樣決定灰階數，量化決定像素數",
-      "取樣決定像素數，量化決定灰階數",
-      "取樣決定曝光時間，量化決定增益",
-      "取樣決定鏡頭倍率，量化決定視野"
-    ],
-    "answer": 1,
-    "explanation": "數位影像是一個二維函數 f(x, y)，最小單位是像素（pixel）。取樣決定有多少個像素，量化決定每個像素能表示幾階灰度。",
-    "fun_fact": "",
-    "region": "EMBA"
-  },
-  {
-    "id": "emba-AOI1213-10",
-    "topic": "emba",
-    "unit": "AOI1213",
-    "unit_name": "20261213 AOI 考題",
-    "category": "20261213 AOI 考題",
-    "difficulty": 1,
-    "type": "choice",
-    "question": "大津法（Otsu）在影像處理裡用來做什麼？",
-    "options": [
-      "自動對焦，讓影像最清晰",
-      "自動調整光源的亮度與照射角度",
-      "自動找出最能分開亮暗兩群的門檻",
-      "自動校正鏡頭造成的幾何變形"
-    ],
-    "answer": 2,
-    "explanation": "看直方圖（histogram）會看到暗的一群與亮的一群，大津法自動算出最能分開這兩群的灰階門檻；高於門檻設成白、低於設成黑，就完成二值化。",
-    "fun_fact": "",
-    "region": "EMBA"
-  },
-  {
-    "id": "emba-AOI1213-11",
-    "topic": "emba",
-    "unit": "AOI1213",
-    "unit_name": "20261213 AOI 考題",
-    "category": "20261213 AOI 考題",
-    "difficulty": 1,
-    "type": "choice",
-    "question": "型態學（morphology）的斷開（opening），是哪兩個運算依序組成的？",
-    "options": [
-      "先膨脹再侵蝕",
-      "先二值化再侵蝕",
-      "先邊緣偵測再膨脹",
-      "先侵蝕再膨脹"
-    ],
-    "answer": 3,
-    "explanation": "斷開是先侵蝕再膨脹，可以把零星的小雜點清掉，主體大小大致維持。先膨脹再侵蝕是另一個運算，叫閉合（closing）。",
-    "fun_fact": "",
-    "region": "EMBA"
-  },
-  {
-    "id": "emba-AOI1213-12",
-    "topic": "emba",
-    "unit": "AOI1213",
-    "unit_name": "20261213 AOI 考題",
-    "category": "20261213 AOI 考題",
-    "difficulty": 2,
-    "type": "choice",
-    "question": "中值濾波（median filter）很適合清除椒鹽雜訊，而且邊緣不會變模糊。原因是什麼？",
-    "options": [
-      "它取鄰近像素的中位數，用的是既有的像素值",
-      "它把鄰近像素平均起來，雜訊就被攤平了",
-      "它只處理影像的邊緣以外的區域",
-      "它會先把影像二值化，再去掉白色雜點"
-    ],
-    "answer": 0,
-    "explanation": "中值濾波取鄰近像素的中位數當作新值，用的是影像裡既有的像素值。平均濾波則會算出原圖裡不存在的新灰階值，邊緣因此被抹平。",
-    "fun_fact": "",
-    "region": "EMBA"
-  },
-  {
-    "id": "emba-AOI1213-13",
-    "topic": "emba",
-    "unit": "AOI1213",
-    "unit_name": "20261213 AOI 考題",
-    "category": "20261213 AOI 考題",
-    "difficulty": 2,
-    "type": "choice",
-    "question": "一張混有椒鹽雜訊的影像，如果不先去雜訊就直接二值化，結果會怎樣？",
-    "options": [
-      "冒出大量零星的白色小區塊，大多是雜點",
-      "整張影像會變成全白或是全黑",
-      "門檻會自動變成 0，完全無法分割",
-      "邊緣被抹平，輪廓會完全消失"
-    ],
-    "answer": 0,
-    "explanation": "椒鹽雜訊裡的亮雜點灰階很高，二值化時會一起被判成白色，於是分割出一大堆零星的小區塊。先用中值濾波去雜訊，或改用型態學的斷開把雜點清掉，留下的才是真正要檢測的特徵。",
-    "fun_fact": "",
-    "region": "EMBA"
-  },
-  {
     "id": "emba-AOI1213-14",
     "topic": "emba",
     "unit": "AOI1213",
     "unit_name": "20261213 AOI 考題",
     "category": "20261213 AOI 考題",
-    "difficulty": 2,
+    "difficulty": 1,
     "type": "choice",
-    "question": "區塊分析（Blob analysis）在一顆 IC 上數出 15 支接腳，標準規格應該有 16 支。系統要怎麼判斷缺的是哪一支？",
+    "question": "用 AOI 讀取產品上的字元、一維條碼與 QR code，屬於四大應用領域的哪一個？",
     "options": [
-      "重新二值化，把門檻調低一點再數一次",
-      "把量到的接腳位置和標準位置逐一比對",
-      "改用邊緣偵測，邊緣數量就是接腳數量",
-      "把影像放大，直接看哪一支比較短"
+      "量測 Measurement",
+      "解碼 Decoding",
+      "計數 Counting",
+      "定位 Location"
     ],
     "answer": 1,
-    "explanation": "區塊分析把相連的白色像素標成一塊，算出數量、面積與位置。數量少一支只代表「缺腳」，要和標準位置比對，才知道缺的是哪一支。",
-    "fun_fact": "整條流程是取像、前處理、分割、特徵量測，最後判定。",
+    "explanation": "解碼（Decoding）就是讀取字元（OCR）、一維條碼與 QR code。量測是量長度、半徑、真圓度與面積，計數是數數量，定位是找出物件的位置與方向。",
+    "fun_fact": "",
     "region": "EMBA"
   },
   {
